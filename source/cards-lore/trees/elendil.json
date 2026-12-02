@@ -8,12 +8,12 @@
   "Unfinished Tales, The Disaster of the Gladden Fields",
   "The Silmarillion, Akallabêth"
  ],
- "confidence": "medium",
+ "confidence": "high",
  "notes": [
-  "Isildur's three elder sons all die at the Gladden Fields; Valandil, the youngest, stays in Rivendell.",
-  "Eärnil II descends from a younger royal branch; Appendix A gives his line through Siriondil, Calimmacil and Arciryas.",
-  "Long runs of rulers without cards are shown as gaps, not as complete lists.",
-  "Castamir is shown only as Calmacil's grandson; his exact parentage is left unlisted."
+  "Isildur's three elder sons died with him at the Gladden Fields; Valandil, the youngest, was in Rivendell.",
+  "Eärnil II descends from Telumehtar through Arciryas, Calimmacil and Siriondil, as Appendix A states.",
+  "Castamir was a grandson of Calimehtar, Calmacil's younger son; his father is not named in Appendix A.",
+  "Long runs of rulers without cards are gaps; not every king in them succeeded his father."
  ],
  "roots": [
   {
@@ -28,7 +28,7 @@
       {
        "name": "Isildur",
        "id": "person:isildur",
-       "note": "High King of Arnor",
+       "note": "King of Arnor after Elendil",
        "dates": "died T.A. 2",
        "unions": [
         {
@@ -92,7 +92,7 @@
                            "name": "Aranarth",
                            "id": null,
                            "note": "First Chieftain of the Dúnedain",
-                           "dates": "T.A. 1975 to 2106",
+                           "dates": "Chieftain T.A. 1975 to 2106",
                            "unions": [
                             {
                              "spouse": null,
@@ -100,7 +100,7 @@
                               {
                                "name": "Chieftains Arahael to Arador",
                                "id": null,
-                               "note": "Fourteen Chieftains, father to son",
+                               "note": "Thirteen Chieftains, father to son",
                                "gap": true,
                                "unions": [
                                 {
@@ -169,7 +169,7 @@
           {
            "name": "Meneldil",
            "id": "person:meneldil",
-           "note": "Second King of Gondor, Anárion's son",
+           "note": "Third King of Gondor, Anárion's son",
            "unions": [
             {
              "spouse": null,
@@ -177,7 +177,7 @@
               {
                "name": "Kings Cemendur to Calmacil",
                "id": null,
-               "note": "Cemendur to Narmacil I and Calmacil",
+               "note": "Fifteen kings, Cemendur to Calmacil",
                "gap": true,
                "unions": [
                 {
@@ -186,7 +186,7 @@
                   {
                    "name": "Kings Rómendacil II to Tarondor",
                    "id": null,
-                   "note": "Valacar, Eldacar, Aldamir to Tarondor",
+                   "note": "Rómendacil II, Valacar, Eldacar, Aldamir to Tarondor",
                    "gap": true,
                    "unions": [
                     {
@@ -239,7 +239,7 @@
                           {
                            "name": "Arciryas, Calimmacil and Siriondil",
                            "id": null,
-                           "note": "Younger line from Telumehtar's family",
+                           "note": "Arciryas was Narmacil II's brother",
                            "gap": true,
                            "unions": [
                             {
@@ -277,7 +277,7 @@
                    ]
                   },
                   {
-                   "name": "Calimehtar, younger son of Calmacil",
+                   "name": "Calimehtar and his son",
                    "id": null,
                    "gap": true,
                    "unions": [
@@ -287,11 +287,12 @@
                       {
                        "name": "Castamir the Usurper",
                        "id": "person:castamir",
-                       "note": "Grandson of Calmacil; seized the throne"
+                       "note": "Grandson of Calimehtar; seized the throne"
                       }
                      ]
                     }
-                   ]
+                   ],
+                   "note": "Calmacil's younger son, then Castamir's father"
                   }
                  ]
                 }
@@ -307,7 +308,8 @@
       }
      ]
     }
-   ]
+   ],
+   "tree": "tree:elros"
   }
  ]
 }

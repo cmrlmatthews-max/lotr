@@ -10,7 +10,8 @@
  "confidence": "high",
  "notes": [
   "Eärendil and Elwing are listed once as parents; Elwing also appears as child of Dior.",
-  "Arwen and Aragorn's daughters are unnamed in Appendix A, so only Eldarion is shown."
+  "Arwen and Aragorn's daughters are unnamed in Appendix A, so only Eldarion is shown.",
+  "Beren appears as Lúthien's husband; his own line is in the tree of the Edain."
  ],
  "roots": [
   {
@@ -80,7 +81,7 @@
   {
    "name": "Tuor",
    "id": "person:tuor",
-   "note": "Of the House of Hador",
+   "note": "son of Huor, of the House of Hador",
    "unions": [
     {
      "spouse": {
@@ -163,7 +164,8 @@
       }
      ]
     }
-   ]
+   ],
+   "tree": "tree:edain"
   }
  ]
 }

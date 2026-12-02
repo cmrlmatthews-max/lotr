@@ -260,6 +260,10 @@ for it in items.values():   # place and battle cards may point to persons and th
     if it.get('related'): it['related'] = [r for r in it['related'] if r in items]
 print('expansion: new places', nplaces, '| persons', sum(1 for i in lore if i['type'] == 'person'), '| things', sum(1 for i in lore if i['type'] == 'thing'), '| places with links', sum(1 for i in items.values() if i.get('linked')))
 # ---- family trees, the War of the Ring timeline, read-along stops, film scenes (all optional files) ----
+for key, v in (json.load(open(R + '/source/art_map.json')) if os.path.exists(R + '/source/art_map.json') else {}).items():   # pictures by card id
+    t = items.get(v['id'])
+    if not t: warn.append(f'art_map: unknown id {v["id"]!r}'); continue
+    if key in art and not t.get('art'): t['art'] = key; t.update({'artNear': 1} if v.get('near') else {})
 opt = lambda p, default: json.load(open(p)) if os.path.exists(p) else default
 TREE_ORDER = ['finwe', 'half-elven', 'edain', 'elros', 'elendil', 'stewards', 'eorl', 'durin', 'hobbits', 'gamgee']
 trees = []
@@ -273,11 +277,21 @@ for n in TREE_ORDER:
     if not t: continue
     for r in t['roots']: tree_fix(r, t['id'])
     trees.append(t)
+MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
+def day_text(n, year=True):   # Shire calendar: 30-day months; day 1 is 2 Yule 3018
+    y, d = 3018 + (n - 1) // 365, (n - 1) % 365 + 1
+    t = '2 Yule' if d == 1 else f'{(d - 2) % 30 + 1} {MONTHS[(d - 2) // 30]}' if d <= 181 else ['1 Lithe', "Mid-year's Day", '2 Lithe'][d - 182] if d <= 184 else f'{(d - 185) % 30 + 1} {MONTHS[6 + (d - 185) // 30]}' if d <= 364 else '1 Yule'
+    return f'{t} {y}' if year else t
 TL = opt(R + '/source/cards/timeline.json', None)
 if TL:
+    for jid, L in TL.get('journeys', {}).items():   # the stage dates of the journey cards follow the reviewed timeline
+        it = items.get(jid)
+        if not it or len(it['stages']) != len(L): warn.append(f'timeline: {jid} has {len(L)} dates for {len(it["stages"]) if it else 0} stages'); continue
+        for stg, (a, l, ap) in zip(it['stages'], L):
+            stg['date'] = ('about ' if ap else '') + (day_text(a) if l == a else day_text(a, a // 366 != l // 366 or (a - 1) // 365 != (l - 1) // 365) + ' to ' + day_text(l))
     for jid, L in TL.get('journeys', {}).items():
         if jid not in items: warn.append('timeline: unknown journey ' + jid)
-    TL['battles'] = [b for b in TL.get('battles', []) if b['id'] in items]
+    TL['battles'] = [b for b in TL.get('battles', []) if b[0] in items]
     for e in TL.get('events', []):
         e['at'] = [i for i in e.get('at') or [] if i in items]; e['cards'] = [i for i in e.get('cards') or [] if i in items]
 nstops = 0

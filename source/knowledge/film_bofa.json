@@ -1,0 +1,635 @@
+{
+ "key": "bofa",
+ "title": "The Hobbit: The Battle of the Five Armies",
+ "year": 2014,
+ "edition": "extended",
+ "runtime_s": 9842,
+ "part2_from": null,
+ "part2_at": null,
+ "basis": "anchors",
+ "sources": [
+  "https://tolkiengateway.net/wiki/The_Hobbit:_The_Battle_of_the_Five_Armies",
+  "https://mail.dvdcompare.net/comparisons/film.php?fid=31321",
+  "https://www.theaterbyte.com/bluray-uhd-reviews/the-hobbit-the-battle-of-the-five-armies-extended-edition-blu-ray-review.html"
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "title": "Fire and Water",
+   "t": null,
+   "places": [
+    "TO053"
+   ],
+   "chapters": [
+    "lore:hob-14"
+   ],
+   "note": "Smaug descends on Lake-town and rains fire while the townsfolk flee and Bard hunts for a way to stop him."
+  },
+  {
+   "n": 2,
+   "title": "Bard the Dragon-slayer",
+   "t": 767,
+   "k": "i",
+   "ee": "longer",
+   "places": [
+    "TO053"
+   ],
+   "chapters": [
+    "lore:hob-14"
+   ],
+   "note": "Bard climbs the bell tower and fires the black arrow, killing the dragon as the burning town collapses."
+  },
+  {
+   "n": 3,
+   "title": "Dungeons of the Dark Lord",
+   "t": null,
+   "places": [
+    "FT008"
+   ],
+   "chapters": [],
+   "note": "Gandalf hangs captive in Dol Guldur while the enemy's power gathers and Sauron's presence grows."
+  },
+  {
+   "n": 4,
+   "title": "Shores of the Long Lake",
+   "t": null,
+   "places": [
+    "LA009",
+    "TO053"
+   ],
+   "chapters": [
+    "lore:hob-14"
+   ],
+   "note": "Survivors reach the shore, mourn the lost town, and Bard emerges as leader of the displaced people."
+  },
+  {
+   "n": 5,
+   "title": "Not at Home",
+   "t": null,
+   "places": [
+    "TO051"
+   ],
+   "chapters": [
+    "lore:hob-13"
+   ],
+   "note": "Thorin dwells in the halls of Erebor, restless among the treasure while the dragon's absence changes everything."
+  },
+  {
+   "n": 6,
+   "title": "\"Others Will Now Look to the Mountain\"",
+   "t": null,
+   "places": [
+    "TO051"
+   ],
+   "chapters": [
+    "lore:hob-13",
+    "lore:hob-15"
+   ],
+   "note": "Thorin, foreseeing that others will covet the treasure, drives his company to search the hoard for the lost Arkenstone."
+  },
+  {
+   "n": 7,
+   "title": "Legions of the Defiler",
+   "t": null,
+   "places": [
+    "realm:rhovanion"
+   ],
+   "chapters": [],
+   "invented": true,
+   "note": "Azog leads his army toward the mountain and sends Bolg north to Gundabad to bring a second host."
+  },
+  {
+   "n": 8,
+   "title": "The Mark of Gundabad",
+   "t": null,
+   "places": [
+    "LA009"
+   ],
+   "chapters": [],
+   "invented": true,
+   "note": "On the lake shore Legolas defies his father's order to return, and he and the banished Tauriel ride north toward Gundabad."
+  },
+  {
+   "n": 9,
+   "title": "Attack on Dol Guldur",
+   "t": 1653,
+   "k": "i",
+   "ee": "longer",
+   "places": [
+    "FT008"
+   ],
+   "chapters": [
+    "lore:hob-19"
+   ],
+   "note": "Galadriel, Elrond and Saruman confront the Nazgul and drive Sauron out of the fortress."
+  },
+  {
+   "n": 10,
+   "title": "\"Summon Our Friends\"",
+   "t": 2145,
+   "k": "i",
+   "ee": "longer",
+   "places": [
+    "TO051"
+   ],
+   "chapters": [
+    "lore:hob-15"
+   ],
+   "note": "Thorin, gripped by obsession, sends messages summoning dwarf allies to defend his reclaimed mountain."
+  },
+  {
+   "n": 11,
+   "title": "The King's Jewel",
+   "t": null,
+   "places": [
+    "TO051"
+   ],
+   "chapters": [
+    "lore:hob-13"
+   ],
+   "note": "Bilbo hides the Arkenstone as the king's greed deepens and he searches the halls for it."
+  },
+  {
+   "n": 12,
+   "title": "The Ruins of Dale",
+   "t": null,
+   "places": [
+    "TO024"
+   ],
+   "chapters": [
+    "lore:hob-15"
+   ],
+   "note": "Bard leads refugees into the ruined city of Dale to shelter from the cold."
+  },
+  {
+   "n": 13,
+   "title": "Erebor Fortified",
+   "t": null,
+   "places": [
+    "DO014"
+   ],
+   "chapters": [
+    "lore:hob-15"
+   ],
+   "note": "The company walls up the mountain's gates and prepares for a siege against those who demand a share."
+  },
+  {
+   "n": 14,
+   "title": "The Elven-king's Aid",
+   "t": 2591,
+   "k": "i",
+   "ee": "longer",
+   "places": [
+    "TO024"
+   ],
+   "chapters": [
+    "lore:hob-15"
+   ],
+   "note": "Thranduil arrives with his army, offers aid to the survivors, and then pursues his own claim."
+  },
+  {
+   "n": 15,
+   "title": "The Gathering of the Clouds",
+   "t": null,
+   "places": [
+    "DO014"
+   ],
+   "chapters": [
+    "lore:hob-15"
+   ],
+   "note": "Bard rides to the walled gate and asks Thorin to keep his promise, but Thorin refuses to share any of the treasure."
+  },
+  {
+   "n": 16,
+   "title": "A Token of Friendship",
+   "t": null,
+   "places": [
+    "TO024",
+    "TO051"
+   ],
+   "chapters": [
+    "lore:hob-13",
+    "lore:hob-15"
+   ],
+   "note": "Bard and Thranduil join forces in Dale, and in the mountain Thorin gives Bilbo a mithril shirt while his suspicion grows."
+  },
+  {
+   "n": 17,
+   "title": "The Shadow of Gundabad",
+   "t": null,
+   "places": [
+    "MT024"
+   ],
+   "chapters": [],
+   "invented": true,
+   "note": "Legolas and Tauriel reach the fortress of Gundabad and see a second orc army with giant bats readying for war."
+  },
+  {
+   "n": 18,
+   "title": "\"The Last Move in a Master Plan\"",
+   "t": null,
+   "places": [
+    "TO024"
+   ],
+   "chapters": [
+    "lore:hob-16"
+   ],
+   "note": "Gandalf reaches Dale and warns Thranduil and Bard of orc armies marching on the mountain, but the elf king dismisses him."
+  },
+  {
+   "n": 19,
+   "title": "Bolg of the North",
+   "t": null,
+   "places": [
+    "MT024"
+   ],
+   "chapters": [],
+   "invented": true,
+   "note": "Bolg leads the northern orc host and its swarms of giant bats out of Gundabad to join the war at the mountain."
+  },
+  {
+   "n": 20,
+   "title": "The Night Watch",
+   "t": 3626,
+   "k": "s",
+   "ee": "new",
+   "places": [
+    "DO014"
+   ],
+   "chapters": [
+    "lore:hob-16"
+   ],
+   "note": "On the walled gate of Erebor at night Bilbo keeps watch with Bofur and gets ready to slip away to Dale."
+  },
+  {
+   "n": 21,
+   "title": "A Thief in the Night",
+   "t": null,
+   "places": [
+    "DO014",
+    "TO024"
+   ],
+   "chapters": [
+    "lore:hob-16"
+   ],
+   "note": "Bilbo slips out to give the Arkenstone to Bard and Thranduil, trying to prevent a war."
+  },
+  {
+   "n": 22,
+   "title": "An Honest Burglar",
+   "t": 3970,
+   "k": "i",
+   "ee": "longer",
+   "places": [
+    "TO024",
+    "DO014"
+   ],
+   "chapters": [
+    "lore:hob-16",
+    "lore:hob-17"
+   ],
+   "note": "Gandalf praises Bilbo in Dale, and at dawn the Arkenstone is shown at the gate, where Thorin turns his fury on Bilbo."
+  },
+  {
+   "n": 23,
+   "title": "Dáin Ironfoot",
+   "t": 4343,
+   "k": "i",
+   "ee": "longer",
+   "places": [
+    "TO051",
+    "TO024"
+   ],
+   "chapters": [
+    "lore:hob-17"
+   ],
+   "note": "Dain arrives from the Iron Hills with his army, scorns the elves and men, and the two hosts come close to battle."
+  },
+  {
+   "n": 24,
+   "title": "The Clouds Burst",
+   "t": 4642,
+   "k": "i",
+   "ee": "longer",
+   "places": [
+    "TO024",
+    "TO051"
+   ],
+   "chapters": [
+    "lore:hob-17"
+   ],
+   "note": "The orc army arrives and the dwarves, elves and men cease their quarrel to face a common foe."
+  },
+  {
+   "n": 25,
+   "title": "The Battle at Dale",
+   "t": null,
+   "places": [
+    "TO024"
+   ],
+   "chapters": [
+    "lore:hob-17"
+   ],
+   "note": "Orcs and trolls break into Dale, and Bard and the townsfolk fight through the ruined streets to save their families."
+  },
+  {
+   "n": 26,
+   "title": "The Darkest Hour",
+   "t": 5097,
+   "k": "i",
+   "ee": "longer",
+   "places": [
+    "TO051",
+    "TO024"
+   ],
+   "chapters": [
+    "lore:hob-17"
+   ],
+   "note": "Thorin broods on his throne and refuses to help his kin, threatening Dwalin, while the battle outside turns desperate."
+  },
+  {
+   "n": 27,
+   "title": "Dragon Sickness",
+   "t": null,
+   "places": [
+    "TO051"
+   ],
+   "chapters": [
+    "lore:hob-17"
+   ],
+   "note": "Alone in the great hall, Thorin is haunted by visions of the dragon and his grandfather, then throws aside his crown."
+  },
+  {
+   "n": 28,
+   "title": "The Return of Thorin Oakenshield",
+   "t": null,
+   "places": [
+    "TO051",
+    "TO024"
+   ],
+   "chapters": [
+    "lore:hob-17"
+   ],
+   "note": "Thorin recovers his honor and joins his company to fight for the people of Dale."
+  },
+  {
+   "n": 29,
+   "title": "Sons of Durin",
+   "t": null,
+   "places": [
+    "TO051"
+   ],
+   "chapters": [
+    "lore:hob-17"
+   ],
+   "note": "Thorin rallies Fili, Kili and the others to ride out and join the battle against the orcs."
+  },
+  {
+   "n": 30,
+   "title": "\"To the King!\"",
+   "t": 5712,
+   "k": "i",
+   "ee": "longer",
+   "places": [
+    "TO051"
+   ],
+   "chapters": [
+    "lore:hob-17"
+   ],
+   "note": "The company assembles and Thorin leads them out of the mountain gates to charge the enemy."
+  },
+  {
+   "n": 31,
+   "title": "A Call to Arms",
+   "t": 5912,
+   "k": "i",
+   "ee": "longer",
+   "places": [
+    "TO024",
+    "TO051"
+   ],
+   "chapters": [
+    "lore:hob-17"
+   ],
+   "note": "Thorin's charge rallies Dain's dwarves on the field, and in Dale the townsfolk, women and elders among them, take up arms."
+  },
+  {
+   "n": 32,
+   "title": "Thorin's Plan",
+   "t": 5982,
+   "k": "i",
+   "ee": "longer",
+   "places": [
+    "HI042",
+    "TO051"
+   ],
+   "chapters": [
+    "lore:hob-17"
+   ],
+   "note": "Thorin proposes a strike at the enemy commanders on Ravenhill to break the orc army."
+  },
+  {
+   "n": 33,
+   "title": "The War Chariot",
+   "t": 6060,
+   "k": "s",
+   "ee": "new",
+   "places": [
+    "TO051",
+    "HI042"
+   ],
+   "chapters": [
+    "lore:hob-17"
+   ],
+   "note": "Balin drives a ram-drawn war chariot carrying Dwalin, Fili and Kili through orcs and trolls toward Ravenhill."
+  },
+  {
+   "n": 34,
+   "title": "Courage and Cowardice",
+   "t": 6303,
+   "k": "i",
+   "ee": "longer",
+   "places": [
+    "TO024"
+   ],
+   "chapters": [
+    "lore:hob-17"
+   ],
+   "note": "The battle grinds on through Dale, where Bard and Gandalf fight on while Alfrid looks for any way to escape."
+  },
+  {
+   "n": 35,
+   "title": "The Fifth Army",
+   "t": null,
+   "places": [
+    "TO024",
+    "HI042"
+   ],
+   "chapters": [
+    "lore:hob-17"
+   ],
+   "note": "Word comes of a second orc army from Gundabad closing on Ravenhill, and Bilbo sets out with the ring to warn Thorin."
+  },
+  {
+   "n": 36,
+   "title": "Scouting Ravenhill",
+   "t": null,
+   "places": [
+    "HI042"
+   ],
+   "chapters": [
+    "lore:hob-17"
+   ],
+   "note": "Thorin's party scouts the heights above and sees where Azog's command post stands."
+  },
+  {
+   "n": 37,
+   "title": "Blood of the Eldar",
+   "t": null,
+   "places": [
+    "TO024"
+   ],
+   "chapters": [],
+   "invented": true,
+   "note": "Tauriel defies Thranduil's order to withdraw his elves, and Legolas chooses to stand with her and leaves for Ravenhill."
+  },
+  {
+   "n": 38,
+   "title": "An Unforeseen Remedy",
+   "t": 6779,
+   "k": "s",
+   "ee": "new",
+   "places": [
+    "TO051"
+   ],
+   "chapters": [],
+   "invented": true,
+   "note": "In added footage Bifur loses the orc axe stuck in his head while fighting, and at once speaks plainly again."
+  },
+  {
+   "n": 39,
+   "title": "The Fallen",
+   "t": null,
+   "places": [
+    "HI042"
+   ],
+   "chapters": [
+    "lore:hob-17",
+    "lore:hob-18"
+   ],
+   "note": "Fili is killed by Azog and Thorin takes up the fight with fury and grief."
+  },
+  {
+   "n": 40,
+   "title": "The Battle at Ravenhill",
+   "t": 7035,
+   "k": "i",
+   "ee": "longer",
+   "places": [
+    "HI042"
+   ],
+   "chapters": [
+    "lore:hob-17"
+   ],
+   "note": "On Ravenhill Kili dies defending Tauriel from Bolg, Legolas slays Bolg, and Thorin duels Azog on the frozen falls."
+  },
+  {
+   "n": 41,
+   "title": "To the Death",
+   "t": null,
+   "ee": "longer",
+   "places": [
+    "HI042"
+   ],
+   "chapters": [
+    "lore:hob-17",
+    "lore:hob-18"
+   ],
+   "note": "Thorin kills Azog on the ice but is mortally wounded, as eagles and Beorn turn the wider battle."
+  },
+  {
+   "n": 42,
+   "title": "Parting in Friendship",
+   "t": null,
+   "places": [
+    "HI042"
+   ],
+   "chapters": [
+    "lore:hob-18"
+   ],
+   "note": "Thorin lies dying and makes peace with Bilbo, sorry for his past harsh words."
+  },
+  {
+   "n": 43,
+   "title": "The Sorrow of Elves",
+   "t": null,
+   "places": [
+    "HI042"
+   ],
+   "chapters": [],
+   "invented": true,
+   "note": "The elves mourn the dead while Legolas takes leave of Tauriel and goes north in search of Strider."
+  },
+  {
+   "n": 44,
+   "title": "Eyes That Fire and Sword Have Seen",
+   "t": null,
+   "places": [
+    "HI042"
+   ],
+   "chapters": [
+    "lore:hob-18"
+   ],
+   "note": "After the battle Gandalf sits beside the grieving Bilbo on Ravenhill as the survivors gather over the field."
+  },
+  {
+   "n": 45,
+   "title": "King Under the Mountain",
+   "t": 8407,
+   "k": "s",
+   "ee": "new",
+   "places": [
+    "TO051"
+   ],
+   "chapters": [
+    "lore:hob-18"
+   ],
+   "note": "Thorin, Fili and Kili lie on biers in the mountain while the company mourns, and Dain is crowned the new king."
+  },
+  {
+   "n": 46,
+   "title": "The Return Journey",
+   "t": null,
+   "places": [
+    "DO014",
+    "realm:the-shire"
+   ],
+   "chapters": [
+    "lore:hob-18",
+    "lore:hob-19"
+   ],
+   "note": "Bilbo bids farewell to the surviving dwarves at the gate, then rides with Gandalf back to the borders of the Shire."
+  },
+  {
+   "n": 47,
+   "title": "The Last Stage",
+   "t": null,
+   "places": [
+    "BU030",
+    "TO050"
+   ],
+   "chapters": [
+    "lore:hob-19"
+   ],
+   "note": "Bilbo returns to find his belongings sold at auction, keeps the ring hidden, and years later greets Gandalf on his birthday."
+  },
+  {
+   "n": 48,
+   "title": "Credits",
+   "t": null,
+   "places": [],
+   "chapters": [],
+   "note": "The closing credits roll after the story's end."
+  }
+ ]
+}

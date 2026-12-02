@@ -1,0 +1,655 @@
+{
+ "key": "dos",
+ "title": "The Desolation of Smaug",
+ "year": 2013,
+ "edition": "extended",
+ "runtime_s": 11194,
+ "part2_from": 24,
+ "part2_at": null,
+ "basis": "anchors",
+ "sources": [
+  "https://tolkiengateway.net/wiki/Film_Two",
+  "https://www.tolkiengateway.net/wiki/The_Hobbit:_The_Desolation_of_Smaug_(extended_edition)",
+  "https://www.theonering.net/torwp/2014/10/21/93175-the-hobbit-the-desolation-of-smaug-extended-edition-scene-guide/",
+  "https://mail.dvdcompare.net/comparisons/film.php?fid=27218",
+  "https://theaterbyte.com/hobbit-desolation-smaug-extended-edition-bluray-3d-review"
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "title": "The Quest for Erebor",
+   "t": 0,
+   "k": "s",
+   "ee": "longer",
+   "places": [
+    "TO011",
+    "BU009",
+    "battle:azanulbizar"
+   ],
+   "chapters": [],
+   "note": "At the Prancing Pony in Bree, Gandalf urges Thorin to retake Erebor; added footage recalls Thrain lost after the battle at Moria."
+  },
+  {
+   "n": 2,
+   "title": "Wilderland",
+   "t": null,
+   "places": [
+    "IS003",
+    "BU031"
+   ],
+   "chapters": [
+    "lore:hob-07"
+   ],
+   "note": "The company, chased by orcs and a great bear, hurries across the wild country toward Beorn's land."
+  },
+  {
+   "n": 3,
+   "title": "The Master Summons",
+   "t": null,
+   "places": [
+    "FT008"
+   ],
+   "chapters": [],
+   "invented": true,
+   "note": "At Dol Guldur the pale orc receives a call from the dark power and prepares to answer it."
+  },
+  {
+   "n": 4,
+   "title": "A Commander of Legions",
+   "t": null,
+   "places": [
+    "FT008"
+   ],
+   "chapters": [],
+   "invented": true,
+   "note": "The orc leader hands the pursuit of the dwarves to his son and goes to serve the master."
+  },
+  {
+   "n": 5,
+   "title": "Queer Lodgings",
+   "t": 955,
+   "k": "s",
+   "places": [
+    "BU031"
+   ],
+   "chapters": [
+    "lore:hob-07"
+   ],
+   "note": "Chased by the great bear, the company runs to a wooden house in the meadows and bars the door just in time."
+  },
+  {
+   "n": 6,
+   "title": "Last of the Skin-changers",
+   "t": null,
+   "ee": "new",
+   "places": [
+    "BU031"
+   ],
+   "chapters": [
+    "lore:hob-07"
+   ],
+   "note": "Beorn takes the shape of a man again, and in the morning the dwarves come out to meet their wary host a few at a time."
+  },
+  {
+   "n": 7,
+   "title": "Where the Shadows Lie",
+   "t": 1395,
+   "k": "s",
+   "ee": "new",
+   "places": [
+    "BU031"
+   ],
+   "chapters": [
+    "lore:hob-07"
+   ],
+   "note": "Over breakfast Beorn speaks of his hatred of orcs and of the evil gathering at Dol Guldur, and agrees to help the company."
+  },
+  {
+   "n": 8,
+   "title": "The Elven-Gate",
+   "t": 1552,
+   "k": "s",
+   "ee": "longer",
+   "places": [
+    "BU031",
+    "RD013"
+   ],
+   "chapters": [
+    "lore:hob-07"
+   ],
+   "note": "Beorn lends ponies and warns of the dead stirring; at the gate of the forest path Gandalf hears a warning and leaves the company."
+  },
+  {
+   "n": 9,
+   "title": "Mirkwood",
+   "t": 1799,
+   "k": "s",
+   "ee": "longer",
+   "places": [
+    "RD013",
+    "RI022"
+   ],
+   "chapters": [
+    "lore:hob-08"
+   ],
+   "note": "The company follows the elf-path into the sick forest; in added footage they cross the enchanted stream and Bombur falls asleep in it."
+  },
+  {
+   "n": 10,
+   "title": "Flies and Spiders",
+   "t": null,
+   "places": [
+    "FO018"
+   ],
+   "chapters": [
+    "lore:hob-08"
+   ],
+   "note": "Lost and fevered in the dark wood, Bilbo discovers giant spiders and finds a new use for the ring."
+  },
+  {
+   "n": 11,
+   "title": "The Woodland Realm",
+   "t": null,
+   "places": [
+    "FO018",
+    "TO031"
+   ],
+   "chapters": [
+    "lore:hob-08"
+   ],
+   "note": "Wood-elves drive off the spiders and capture the dwarves, taking them to the king's halls."
+  },
+  {
+   "n": 12,
+   "title": "The Elvenking",
+   "t": null,
+   "places": [
+    "TO031"
+   ],
+   "chapters": [
+    "lore:hob-08"
+   ],
+   "note": "The elf king questions Thorin, who refuses to share his purpose, and is left to a cell."
+  },
+  {
+   "n": 13,
+   "title": "King and Captain",
+   "t": null,
+   "places": [
+    "TO031"
+   ],
+   "chapters": [],
+   "invented": true,
+   "note": "The elf king and his captain of the guard clash over the realm's duty to outsiders."
+  },
+  {
+   "n": 14,
+   "title": "Feast of Starlight",
+   "t": null,
+   "places": [
+    "TO031"
+   ],
+   "chapters": [
+    "lore:hob-09"
+   ],
+   "note": "During the elves' starlight feast Tauriel talks with the captive Kili about the stars, while the guards drink in the cellars."
+  },
+  {
+   "n": 15,
+   "title": "Barrels Out of Bond",
+   "t": null,
+   "places": [
+    "TO031",
+    "RI027"
+   ],
+   "chapters": [
+    "lore:hob-09"
+   ],
+   "note": "Bilbo frees the dwarves and floats them out in barrels; orcs and elves fight along the river."
+  },
+  {
+   "n": 16,
+   "title": "The High Fells",
+   "t": null,
+   "places": [
+    "realm:rhudaur"
+   ],
+   "chapters": [],
+   "invented": true,
+   "note": "Gandalf and Radagast investigate the old tombs of the high moors and find them disturbed."
+  },
+  {
+   "n": 17,
+   "title": "Bard the Bowman",
+   "t": null,
+   "places": [
+    "LA009",
+    "TO053"
+   ],
+   "chapters": [
+    "lore:hob-10"
+   ],
+   "note": "The barrels reach a lake shore town where a boatman and his family come across the stowaways."
+  },
+  {
+   "n": 18,
+   "title": "The Nature of Evil",
+   "t": null,
+   "places": [
+    "TO031"
+   ],
+   "chapters": [],
+   "invented": true,
+   "note": "Thranduil questions the captured orc, learns of the hunt for Thorin, kills the prisoner and orders his borders sealed."
+  },
+  {
+   "n": 19,
+   "title": "Smuggled Cargo",
+   "t": null,
+   "places": [
+    "LA009",
+    "TO053"
+   ],
+   "chapters": [
+    "lore:hob-10"
+   ],
+   "note": "The bargeman hides the dwarves in his barrels and slips them past the town's guards."
+  },
+  {
+   "n": 20,
+   "title": "Lake-Town",
+   "t": null,
+   "places": [
+    "TO053"
+   ],
+   "chapters": [
+    "lore:hob-10"
+   ],
+   "note": "Bard leads the hidden dwarves through the canals of the watched town to his house, where they climb in through the privy."
+  },
+  {
+   "n": 21,
+   "title": "The Master of Lake-Town",
+   "t": 5109,
+   "k": "s",
+   "ee": "longer",
+   "places": [
+    "TO053"
+   ],
+   "chapters": [
+    "lore:hob-10"
+   ],
+   "note": "The scheming ruler and his clerk grumble about the troublesome bargeman and his popular standing."
+  },
+  {
+   "n": 22,
+   "title": "The World of Men",
+   "t": 5287,
+   "k": "s",
+   "ee": "longer",
+   "places": [
+    "TO053"
+   ],
+   "chapters": [
+    "lore:hob-10"
+   ],
+   "note": "In added footage townsfolk help Bard slip past the guards, and the dwarves warm themselves in his house beside his children."
+  },
+  {
+   "n": 23,
+   "title": "The Home of Bard",
+   "t": null,
+   "places": [
+    "TO053"
+   ],
+   "chapters": [
+    "lore:hob-10"
+   ],
+   "note": "In Bard's home the dwarves meet his children and learn of the old dragon-slayer line."
+  },
+  {
+   "n": 24,
+   "title": "\"It Is Our Fight\"",
+   "t": null,
+   "places": [
+    "realm:rhovanion"
+   ],
+   "chapters": [],
+   "invented": true,
+   "note": "Legolas catches up with Tauriel on the orcs' trail outside the forest, and she refuses to turn back while evil spreads."
+  },
+  {
+   "n": 25,
+   "title": "The Prophecy",
+   "t": 5855,
+   "k": "s",
+   "ee": "longer",
+   "places": [
+    "TO053"
+   ],
+   "chapters": [
+    "lore:hob-10"
+   ],
+   "note": "Townsfolk whisper about a returning king and a river of gold while the dwarves search the armory."
+  },
+  {
+   "n": 26,
+   "title": "A Warm Welcome",
+   "t": 6035,
+   "k": "s",
+   "ee": "longer",
+   "places": [
+    "TO053"
+   ],
+   "chapters": [
+    "lore:hob-10"
+   ],
+   "note": "Thorin promises the townspeople riches for their help, and Bilbo speaks up for him before the crowd."
+  },
+  {
+   "n": 27,
+   "title": "The Parting of the Company",
+   "t": 6316,
+   "k": "s",
+   "ee": "longer",
+   "places": [
+    "TO053",
+    "LA009"
+   ],
+   "chapters": [
+    "lore:hob-10"
+   ],
+   "note": "The town sends the company off by boat, while the sick Kili stays behind with Fili and Oin, and Bofur misses the boat."
+  },
+  {
+   "n": 28,
+   "title": "The Lonely Mountain",
+   "t": 6524,
+   "k": "s",
+   "ee": "longer",
+   "places": [
+    "MT029",
+    "TO024"
+   ],
+   "chapters": [
+    "lore:hob-11"
+   ],
+   "note": "The company crosses the lake to the ruins of Dale, and in added footage Bilbo notices a thrush on the mountain path."
+  },
+  {
+   "n": 29,
+   "title": "The Spell of Concealment",
+   "t": 6631,
+   "k": "s",
+   "ee": "longer",
+   "places": [
+    "FT008"
+   ],
+   "chapters": [],
+   "note": "Gandalf nears the southern fortress and breaks the illusion that hides its ruined walls."
+  },
+  {
+   "n": 30,
+   "title": "The Hidden Door",
+   "t": null,
+   "places": [
+    "MT029"
+   ],
+   "chapters": [
+    "lore:hob-11"
+   ],
+   "note": "On the mountain side the party searches for the secret door as the light fades."
+  },
+  {
+   "n": 31,
+   "title": "Son of Thrór",
+   "t": 6788,
+   "k": "s",
+   "ee": "new",
+   "places": [
+    "FT008"
+   ],
+   "chapters": [
+    "lore:hob-01"
+   ],
+   "note": "Gandalf enters the dungeon and is attacked by a prisoner, who proves to be Thorin's lost father."
+  },
+  {
+   "n": 32,
+   "title": "On the Doorstep",
+   "t": null,
+   "places": [
+    "MT029"
+   ],
+   "chapters": [
+    "lore:hob-11"
+   ],
+   "note": "Left alone at sunset, Bilbo works out the riddle as a thrush knocks and moonlight shows the keyhole, and Thorin opens the door."
+  },
+  {
+   "n": 33,
+   "title": "Kingsfoil",
+   "t": null,
+   "places": [
+    "TO053"
+   ],
+   "chapters": [],
+   "invented": true,
+   "note": "At Bard's house Kili's fever grows worse, and Bofur hurries out into the town to find kingsfoil for Oin."
+  },
+  {
+   "n": 34,
+   "title": "The Courage of Hobbits",
+   "t": null,
+   "places": [
+    "DO003",
+    "MT029"
+   ],
+   "chapters": [
+    "lore:hob-12"
+   ],
+   "note": "Bilbo is sent through the opened door into the dark halls to search for the jewel."
+  },
+  {
+   "n": 35,
+   "title": "The Enemy Revealed",
+   "t": 7762,
+   "k": "s",
+   "ee": "longer",
+   "places": [
+    "FT008"
+   ],
+   "chapters": [],
+   "note": "Gandalf faces the dark lord in the fortress; the old dwarf king is killed as the wizard is trapped."
+  },
+  {
+   "n": 36,
+   "title": "Inside Information",
+   "t": null,
+   "places": [
+    "BU047",
+    "TO051"
+   ],
+   "chapters": [
+    "lore:hob-12"
+   ],
+   "note": "Bilbo searches the vast treasure hall for the Arkenstone and uncovers the sleeping dragon beneath the gold."
+  },
+  {
+   "n": 37,
+   "title": "The Black Arrow",
+   "t": null,
+   "places": [
+    "TO053"
+   ],
+   "chapters": [
+    "lore:hob-14"
+   ],
+   "note": "Tremors from the mountain reach the town, and Bard takes the black arrow from its hiding place to use against the dragon."
+  },
+  {
+   "n": 38,
+   "title": "In the Dragon's Lair",
+   "t": null,
+   "places": [
+    "BU047",
+    "TO051"
+   ],
+   "chapters": [
+    "lore:hob-12"
+   ],
+   "note": "The waking dragon sweeps through the hoard after the unseen hobbit, and the two begin a tense exchange of words."
+  },
+  {
+   "n": 39,
+   "title": "Under Arrest",
+   "t": null,
+   "places": [
+    "TO053"
+   ],
+   "chapters": [],
+   "invented": true,
+   "note": "Bard gives the black arrow to his son to hide, then is chased by the guards and knocked down by the Master."
+  },
+  {
+   "n": 40,
+   "title": "Bilbo the Burglar",
+   "t": null,
+   "places": [
+    "TO051"
+   ],
+   "chapters": [
+    "lore:hob-12"
+   ],
+   "note": "Bilbo, hiding, uses his wits and flattery while the dragon boasts of his power."
+  },
+  {
+   "n": 41,
+   "title": "Smaug the Magnificent",
+   "t": null,
+   "places": [
+    "TO051"
+   ],
+   "chapters": [
+    "lore:hob-12"
+   ],
+   "note": "The dragon boasts of his armour and mocks Thorin's quest, but Bilbo sees the missing scale before escaping the flames."
+  },
+  {
+   "n": 42,
+   "title": "Orc Attack",
+   "t": null,
+   "places": [
+    "TO053"
+   ],
+   "chapters": [],
+   "invented": true,
+   "note": "Orcs raid the town by night, and elves fight them to protect the sick dwarf."
+  },
+  {
+   "n": 43,
+   "title": "Confrontations",
+   "t": null,
+   "places": [
+    "TO053",
+    "TO051"
+   ],
+   "chapters": [
+    "lore:hob-12"
+   ],
+   "note": "Tauriel stays to heal Kili as Legolas chases the orcs, and in the mountain Thorin turns his sword on Bilbo before the dragon appears."
+  },
+  {
+   "n": 44,
+   "title": "Elvish Medicine",
+   "t": null,
+   "places": [
+    "TO053"
+   ],
+   "chapters": [],
+   "invented": true,
+   "note": "The elf captain uses a herb to treat the dwarf's poisoned wound while his brother looks on."
+  },
+  {
+   "n": 45,
+   "title": "Hunter and Hunted",
+   "t": null,
+   "places": [
+    "TO051"
+   ],
+   "chapters": [
+    "lore:hob-12"
+   ],
+   "note": "Bilbo and the dwarves flee through the halls as the dragon hunts them, and Thorin resolves to fight him at the forges."
+  },
+  {
+   "n": 46,
+   "title": "\"She Walks in Starlight\"",
+   "t": null,
+   "places": [
+    "TO053"
+   ],
+   "chapters": [],
+   "invented": true,
+   "note": "The healed dwarf and the elf captain share a quiet moment of song and friendship."
+  },
+  {
+   "n": 47,
+   "title": "A Desperate Plan",
+   "t": null,
+   "places": [
+    "MT029"
+   ],
+   "chapters": [
+    "lore:hob-12"
+   ],
+   "note": "The dwarves race to reopen the mountain's forges in a plan to trap and kill the dragon."
+  },
+  {
+   "n": 48,
+   "title": "Duel in Lake-Town",
+   "t": null,
+   "places": [
+    "TO053"
+   ],
+   "chapters": [],
+   "invented": true,
+   "note": "Legolas fights Bolg in a town alley, is wounded, and rides after the orc when Bolg escapes on a warg."
+  },
+  {
+   "n": 49,
+   "title": "The Forges Relit",
+   "t": null,
+   "places": [
+    "MT029",
+    "TO051"
+   ],
+   "chapters": [
+    "lore:hob-12"
+   ],
+   "note": "The dwarves fire the great forges and lure the dragon into a trap of molten gold."
+  },
+  {
+   "n": 50,
+   "title": "Smaug the Golden",
+   "t": null,
+   "places": [
+    "TO051",
+    "TO053"
+   ],
+   "chapters": [
+    "lore:hob-12",
+    "lore:hob-14"
+   ],
+   "note": "The dragon bursts free of the golden statue and flies off, vowing to burn the lake town."
+  },
+  {
+   "n": 51,
+   "title": "End Credits",
+   "t": null,
+   "places": [],
+   "chapters": [],
+   "note": "The film's credits roll after the dragon sets out for the lake town."
+  }
+ ]
+}

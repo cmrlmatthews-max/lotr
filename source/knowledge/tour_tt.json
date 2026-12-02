@@ -1,0 +1,407 @@
+[
+ {
+  "id": "lore:tt-3-01",
+  "stops": [
+   {
+    "at": "HI004",
+    "note": "Aragorn climbs the Seat of Seeing and looks for Frodo, then hurries down toward the sound of the Orc horns."
+   },
+   {
+    "at": "FI021",
+    "note": "Aragorn finds the dying Boromir, who confesses his attempt on the Ring and tells of Merry and Pippin taken by Orcs."
+   },
+   {
+    "at": "FA007",
+    "note": "The three hunters set Boromir's body in a boat and send it over the Falls of Rauros."
+   },
+   {
+    "at": "HI022",
+    "note": "They choose to leave the Ring to its fate and hurry west to follow the Orcs through the Emyn Muil."
+   }
+  ]
+ },
+ {
+  "id": "lore:tt-3-02",
+  "stops": [
+   {
+    "at": "HI022",
+    "note": "Aragorn, Legolas and Gimli follow the Orc trail through the Emyn Muil and find five northern Orcs slain in a quarrel."
+   },
+   {
+    "at": "NP013",
+    "note": "They climb down the East Wall of Rohan, where Aragorn finds the brooch of a Lórien cloak and the footprints of a hobbit."
+   },
+   {
+    "at": "NP014",
+    "note": "After days of running on the plains, Éomer and his Riders surround them; Éomer lends them two horses."
+   },
+   {
+    "at": "FO012",
+    "note": "They camp at the eaves of Fangorn near the battlefield, where an old man appears by their fire and the horses vanish."
+   }
+  ]
+ },
+ {
+  "id": "lore:tt-3-03",
+  "stops": [
+   {
+    "at": "FI021",
+    "note": "Pippin wakes bound among the Orcs and remembers the fight in the woods near Parth Galen and the horn of Boromir."
+   },
+   {
+    "at": "HI022",
+    "note": "The Orcs quarrel and Uglúk prevails; Pippin frees his hands and drops his brooch as the band runs down out of the hills."
+   },
+   {
+    "at": "FI028",
+    "note": "The Orcs drive the hobbits west across the grasslands of Rohan day and night, with the Riders on their trail."
+   },
+   {
+    "at": "FO012",
+    "note": "The Riders surround the Orcs by the eaves of Fangorn; Grishnákh is slain, and Merry and Pippin crawl away into the forest."
+   }
+  ]
+ },
+ {
+  "id": "lore:tt-3-04",
+  "stops": [
+   {
+    "at": "FO012",
+    "note": "Merry and Pippin wander into the dim Fangorn Forest and drink from the Entwash."
+   },
+   {
+    "at": "NP023",
+    "note": "On a sunny shelf of rock on this hill the hobbits meet Treebeard, the oldest of the Ents."
+   },
+   {
+    "at": "BU086",
+    "note": "At Wellinghall Treebeard gives them Ent-draughts and tells of the Ents, the lost Entwives and the doings of Saruman."
+   },
+   {
+    "at": "FI005",
+    "note": "At Derndingle the Ents hold their Entmoot while the hobbits stay with Quickbeam, and on the third day they decide on war."
+   },
+   {
+    "at": "FT017",
+    "note": "The Ents march out with many trees behind them and come in sight of Isengard at nightfall."
+   }
+  ]
+ },
+ {
+  "id": "lore:tt-3-05",
+  "stops": [
+   {
+    "at": "FO012",
+    "note": "Aragorn finds cut cords and crumbs of lembas on the battlefield and follows the hobbits' tracks into Fangorn."
+   },
+   {
+    "at": "NP023",
+    "note": "On the hill inside the forest an old man throws off his grey cloak and shines in white; he is Gandalf returned."
+   },
+   {
+    "at": "BR003",
+    "note": "Gandalf tells how he fell with the Balrog from the bridge into deep water and fought it in the dark under Moria."
+   },
+   {
+    "at": "MT007",
+    "note": "He tells how he chased the Balrog to the peak of Celebdil, threw it down, died, and was sent back."
+   },
+   {
+    "at": "TO029",
+    "note": "Gandalf calls Shadowfax, the lost horses return, and the four ride for Edoras, where Théoden needs help."
+   }
+  ]
+ },
+ {
+  "id": "lore:tt-3-06",
+  "stops": [
+   {
+    "at": "TO029",
+    "note": "The four riders come to Edoras on its green hill, and the guards lead them up to the golden hall."
+   },
+   {
+    "at": "BU070",
+    "note": "Háma takes their weapons at the door; Gandalf rouses Théoden, Éomer is freed, and Gríma flees toward Isengard."
+   },
+   {
+    "at": "TO029",
+    "note": "Théoden rides west from Edoras with his Riders and his guests, and Éowyn stays to rule the people."
+   }
+  ]
+ },
+ {
+  "id": "lore:tt-3-07",
+  "stops": [
+   {
+    "at": "NP017",
+    "note": "Riding west through the Westfold, the king hears that the Riders at the Fords are beaten; Gandalf rides off alone, and the host turns aside."
+   },
+   {
+    "at": "FT014",
+    "note": "The Rohirrim reach Helm's Deep, where the people of the Westfold shelter, and make ready for Saruman's host."
+   },
+   {
+    "at": "WA002",
+    "note": "Orcs creep through the culvert and blast a breach in the Deeping Wall with the fire of Saruman."
+   },
+   {
+    "at": "FT016",
+    "note": "The defenders fall back to the Hornburg, and at dawn Théoden and Aragorn ride out from its gate."
+   },
+   {
+    "at": "VA003",
+    "note": "Gandalf comes with Erkenbrand, and the fleeing Orcs run into a strange forest in the coomb and are never seen again."
+   }
+  ]
+ },
+ {
+  "id": "lore:tt-3-08",
+  "stops": [
+   {
+    "at": "FT014",
+    "note": "After the battle the dead are buried, and Gandalf leads the king and a small company toward Isengard through the strange wood."
+   },
+   {
+    "at": "GR016",
+    "note": "At the Fords of Isen they find a mound over the fallen Riders; in the night a great mass of trees passes them."
+   },
+   {
+    "at": "VA014",
+    "note": "In the morning they ride up Nan Curunír, where water covers the ground and the road."
+   },
+   {
+    "at": "WA007",
+    "note": "At noon they reach Isengard: the Ring wall is torn down, the plain inside steams with flood, and Orthanc alone stands."
+   },
+   {
+    "at": "DO017",
+    "note": "On a heap of rubble by the broken gate Merry and Pippin greet the king as hosts; Gandalf and Théoden go to find Treebeard."
+   }
+  ]
+ },
+ {
+  "id": "lore:tt-3-09",
+  "stops": [
+   {
+    "at": "DO017",
+    "note": "Merry and Pippin share food and Shire pipe-weed with the three hunters in a guard-room by the ruined gate."
+   },
+   {
+    "at": "FI005",
+    "note": "Pippin tells how they met Treebeard and how the Ents held their moot at Derndingle and marched."
+   },
+   {
+    "at": "FT017",
+    "note": "Merry tells how the Ents broke the gates and walls of Isengard and turned the Isen into the ring to flood it."
+   },
+   {
+    "at": "BU021",
+    "note": "Merry tells how Saruman fled into Orthanc, and how Treebeard later let Wormtongue go up into the tower."
+   }
+  ]
+ },
+ {
+  "id": "lore:tt-3-10",
+  "stops": [
+   {
+    "at": "FT017",
+    "note": "Gandalf, Théoden and their company, with Merry and Pippin, cross the ruined circle of Isengard to the foot of Orthanc."
+   },
+   {
+    "at": "BU021",
+    "note": "Saruman speaks from a balcony of Orthanc and is refused; Gandalf breaks his staff, and Wormtongue hurls down a dark crystal that Pippin picks up."
+   }
+  ]
+ },
+ {
+  "id": "lore:tt-3-11",
+  "stops": [
+   {
+    "at": "FT017",
+    "note": "With the dark stone in Gandalf's keeping, the company leaves Isengard at sunset and rides south."
+   },
+   {
+    "at": "HI017",
+    "note": "At Dol Baran Pippin steals the stone and looks into it, and Sauron questions him; later a Nazgûl flies over the camp."
+   },
+   {
+    "at": "TO065",
+    "note": "Gandalf rides at once with Pippin on Shadowfax toward Minas Tirith and tells him of the seven palantíri on the way."
+   }
+  ]
+ },
+ {
+  "id": "lore:tt-4-01",
+  "stops": [
+   {
+    "at": "HI022",
+    "note": "Frodo and Sam climb down a cliff of the Emyn Muil with the Elven rope and capture Gollum, who swears to serve the master of the Ring."
+   },
+   {
+    "at": "SW002",
+    "note": "Gollum leads the hobbits down out of the hills by a gully toward the Dead Marshes."
+   }
+  ]
+ },
+ {
+  "id": "lore:tt-4-02",
+  "stops": [
+   {
+    "at": "HI022",
+    "note": "Gollum leads Frodo and Sam out of the Emyn Muil, travelling by night and hiding by day."
+   },
+   {
+    "at": "SW002",
+    "note": "In the Dead Marshes Sam sees dead faces in the pools, which Gollum says are those who fell in a great battle long ago."
+   },
+   {
+    "at": "FI006",
+    "note": "On the dead land before the Morannon Sam overhears Gollum argue with himself and hint at a she who might help."
+   }
+  ]
+ },
+ {
+  "id": "lore:tt-4-03",
+  "stops": [
+   {
+    "at": "FI006",
+    "note": "The hobbits creep across the wasteland and hide in a shallow place before the Black Gate."
+   },
+   {
+    "at": "FT005",
+    "note": "They watch the closed Gate of Mordor and decide to follow Gollum to another way."
+   }
+  ]
+ },
+ {
+  "id": "lore:tt-4-04",
+  "stops": [
+   {
+    "at": "FI006",
+    "note": "Frodo, Sam and Gollum leave the Black Gate at dusk and turn south."
+   },
+   {
+    "at": "RD048",
+    "note": "Gollum leads the hobbits south beside the road for several days into Ithilien, green and sweet with herbs."
+   },
+   {
+    "at": "NP032",
+    "note": "Sam stews rabbits with herbs; the smoke brings Faramir's Rangers, who ambush Southrons nearby while an oliphaunt crashes past."
+   }
+  ]
+ },
+ {
+  "id": "lore:tt-4-05",
+  "stops": [
+   {
+    "at": "NP032",
+    "note": "After the battle Faramir questions Frodo and tells how he saw Boromir's body pass down the Anduin in a grey boat."
+   },
+   {
+    "at": "CA008",
+    "note": "The Rangers lead the hobbits blindfolded to Henneth Annûn, a cave behind a waterfall, where the men face west before supper."
+   },
+   {
+    "at": "TO065",
+    "note": "After supper Faramir speaks of Minas Tirith, of Gondor and Rohan, and of the slow decline of his people."
+   },
+   {
+    "at": "CA008",
+    "note": "Sam blurts out that Boromir wanted the Ring, but Faramir keeps his word and will not take it."
+   }
+  ]
+ },
+ {
+  "id": "lore:tt-4-06",
+  "stops": [
+   {
+    "at": "CA008",
+    "note": "In the night Faramir wakes Frodo and leads him to the edge of the falls, where Gollum is seen fishing below."
+   },
+   {
+    "at": "NP028",
+    "note": "Frodo goes down to the Forbidden Pool and calls Gollum, the Rangers seize him, and Faramir spares his life."
+   },
+   {
+    "at": "VA034",
+    "note": "When Faramir hears that Gollum leads Frodo to Cirith Ungol, he warns him of the dark name of that pass."
+   }
+  ]
+ },
+ {
+  "id": "lore:tt-4-07",
+  "stops": [
+   {
+    "at": "CA008",
+    "note": "Faramir lets Frodo, Sam and Gollum go with food and staffs from the refuge."
+   },
+   {
+    "at": "NP032",
+    "note": "They walk through the woods and heights of Ithilien and see the road south."
+   },
+   {
+    "at": "NP027",
+    "note": "At the Cross-roads they see the king's head, once cast down, crowned with flowers of sunlight."
+   }
+  ]
+ },
+ {
+  "id": "lore:tt-4-08",
+  "stops": [
+   {
+    "at": "NP027",
+    "note": "The three travellers leave the Cross-roads and take the eastern road toward Minas Morgul."
+   },
+   {
+    "at": "VA013",
+    "note": "Gollum leads the hobbits into the Morgul Vale, where pale flowers reek beside the foul stream."
+   },
+   {
+    "at": "TO064",
+    "note": "Frodo is drawn toward the bridge of Minas Morgul; the gate opens and the Witch-king leads a great army out toward Gondor."
+   },
+   {
+    "at": "RD040",
+    "note": "The hobbits begin the climb of the Straight Stair on the dark cliff above the vale."
+   },
+   {
+    "at": "RD043",
+    "note": "At the top of the Winding Stair Frodo sleeps, Gollum almost repents, but Sam wakes and speaks harshly."
+   }
+  ]
+ },
+ {
+  "id": "lore:tt-4-09",
+  "stops": [
+   {
+    "at": "RD043",
+    "note": "Gollum urges Frodo and Sam up the Winding Stair toward the high pass of Cirith Ungol."
+   },
+   {
+    "at": "CA013",
+    "note": "Gollum leads the hobbits into Shelob's tunnel and abandons them to the spider."
+   },
+   {
+    "at": "VA034",
+    "note": "Frodo cuts through Shelob's web and is stung; Sam drives the spider off."
+   }
+  ]
+ },
+ {
+  "id": "lore:tt-4-10",
+  "stops": [
+   {
+    "at": "CA013",
+    "note": "Believing Frodo dead outside the tunnel, Sam takes the Ring, Sting and the Phial and walks toward the pass."
+   },
+   {
+    "at": "VA034",
+    "note": "Wearing the Ring in the pass, Sam overhears Shagrat and Gorbag and learns that Frodo is alive."
+   },
+   {
+    "at": "DO036",
+    "note": "The Orcs carry Frodo through the under-gate of the Tower of Cirith Ungol, and Sam falls senseless before the shut doors."
+   }
+  ]
+ }
+]

@@ -1,0 +1,465 @@
+[
+ {
+  "id": "lore:fotr-0-prologue",
+  "stops": [
+   {
+    "at": "realm:vales-of-anduin",
+    "note": "The Prologue tells how the ancestors of the hobbits once lived in the vales of the Anduin before moving west."
+   },
+   {
+    "at": "TO011",
+    "note": "Hobbits settle in Bree-land, the oldest hobbit land in the west, before the Shire is founded."
+   },
+   {
+    "at": "realm:the-shire",
+    "note": "Hobbits receive the Shire from the king and settle it, keeping its customs and records."
+   },
+   {
+    "at": "TO097",
+    "note": "The Tooks of Tuckborough, the greatest clan of the Shire, hold the office of the Thain."
+   },
+   {
+    "at": "TO059",
+    "note": "Tobold Hornblower grows the first pipe-weed in Longbottom, where the best leaf of the Shire is still made."
+   },
+   {
+    "at": "TO061",
+    "note": "Michel Delving is the seat of the Mayor and home of the Shire post and the Mathom-house."
+   }
+  ]
+ },
+ {
+  "id": "lore:fotr-1-01",
+  "stops": [
+   {
+    "at": "BU030",
+    "note": "Bilbo prepares his eleventy-first birthday in Bag End, with Gandalf and Frodo, and plans to vanish."
+   },
+   {
+    "at": "FI022",
+    "note": "The great party is held in the Party Field, with fireworks and Bilbo's speech before he vanishes with the Ring."
+   },
+   {
+    "at": "BU030",
+    "note": "After a quarrel with Gandalf, Bilbo leaves the Ring to Frodo and walks off into the night with three dwarves."
+   }
+  ]
+ },
+ {
+  "id": "lore:fotr-1-02",
+  "stops": [
+   {
+    "at": "BU004",
+    "note": "Sam argues with Ted Sandyman at the Green Dragon about elves and strange rumours."
+   },
+   {
+    "at": "BU030",
+    "note": "Gandalf returns to Bag End after long years and tests the Ring in the fire of Frodo's hearth."
+   },
+   {
+    "at": "SW006",
+    "note": "Gandalf tells how Gollum's cousin Déagol found the Ring in the Gladden Fields, and how Sméagol murdered him for it."
+   },
+   {
+    "at": "BU030",
+    "note": "Sam is caught listening under the window, and Gandalf sends him as companion to Frodo."
+   }
+  ]
+ },
+ {
+  "id": "lore:fotr-1-03",
+  "stops": [
+   {
+    "at": "BU030",
+    "note": "Frodo sells Bag End to the Sackville-Bagginses, and he, Sam and Pippin set out on foot by night."
+   },
+   {
+    "at": "HI027",
+    "note": "In the Green Hill Country a Black Rider comes sniffing along the road, and the hobbits hide beside the way."
+   },
+   {
+    "at": "FO037",
+    "note": "In the Woody End the hobbits hide from a Black Rider and are met by Gildor and his Elves."
+   }
+  ]
+ },
+ {
+  "id": "lore:fotr-1-04",
+  "stops": [
+   {
+    "at": "TO111",
+    "note": "The hobbits leave Woodhall and cut across country to avoid the road and the Riders."
+   },
+   {
+    "at": "NP001",
+    "note": "Farmer Maggot welcomes the hobbits at Bamfurlong, feeds them, and tells of a Rider asking for Baggins."
+   },
+   {
+    "at": "RD014",
+    "note": "Maggot drives the hobbits in his cart along the lane toward the river, and Merry meets them in the mist."
+   },
+   {
+    "at": "NP002",
+    "note": "The hobbits cross the Brandywine on the Bucklebury Ferry as a dark shape appears on the landing behind them."
+   }
+  ]
+ },
+ {
+  "id": "lore:fotr-1-05",
+  "stops": [
+   {
+    "at": "TO022",
+    "note": "Frodo settles at Crickhollow and learns that Merry, Pippin, Sam and Fatty know all about the Ring."
+   },
+   {
+    "at": "FO023",
+    "note": "Merry proposes a way through the Old Forest to avoid the Riders on the road."
+   }
+  ]
+ },
+ {
+  "id": "lore:fotr-1-06",
+  "stops": [
+   {
+    "at": "FO023",
+    "note": "The hobbits slip through the Hedge into the Old Forest, where the trees seem to shift against them."
+   },
+   {
+    "at": "RI083",
+    "note": "Old Man Willow by the Withywindle puts Merry and Pippin to sleep and traps them in his trunk."
+   },
+   {
+    "at": "NP041",
+    "note": "Tom Bombadil sings the willow quiet and leads the hobbits out toward his house."
+   }
+  ]
+ },
+ {
+  "id": "lore:fotr-1-07",
+  "stops": [
+   {
+    "at": "NP041",
+    "note": "The hobbits are sheltered by Tom Bombadil and Goldberry, and hear many tales and songs."
+   },
+   {
+    "at": "FO023",
+    "note": "Tom tells of the Old Forest and the old trees that hate other living things."
+   },
+   {
+    "at": "HI011",
+    "note": "Tom speaks of the barrows of the kings of old and the evil that lingers there."
+   }
+  ]
+ },
+ {
+  "id": "lore:fotr-1-08",
+  "stops": [
+   {
+    "at": "NP041",
+    "note": "The hobbits leave the house of Tom Bombadil and say farewell to Goldberry."
+   },
+   {
+    "at": "HI011",
+    "note": "Fog catches the hobbits on the Barrow-downs, where a wight seizes them and Tom saves them with his song."
+   },
+   {
+    "at": "HI012",
+    "note": "Tom escorts the hobbits to the East Road and leaves them, and they ride toward Bree-hill, with the town of Bree below."
+   }
+  ]
+ },
+ {
+  "id": "lore:fotr-1-09",
+  "stops": [
+   {
+    "at": "DO037",
+    "note": "The hobbits reach the West-gate of Bree after dark and are let in by the gate-keeper."
+   },
+   {
+    "at": "BU009",
+    "note": "In the Prancing Pony Frodo meets Butterbur and Strider, and the Ring slips onto his finger when he falls from the table after his song."
+   }
+  ]
+ },
+ {
+  "id": "lore:fotr-1-10",
+  "stops": [
+   {
+    "at": "BU009",
+    "note": "Strider talks with the hobbits in a parlour of the Prancing Pony and offers to guide them."
+   },
+   {
+    "at": "TO084",
+    "note": "Gandalf's letter, which Butterbur forgot to send, tells the hobbits to meet him in Rivendell."
+   },
+   {
+    "at": "BU009",
+    "note": "The hobbits agree to take Strider as guide, and Butterbur warns that dark things move at night."
+   }
+  ]
+ },
+ {
+  "id": "lore:fotr-1-11",
+  "stops": [
+   {
+    "at": "TO022",
+    "note": "Black Riders break into the house at Crickhollow, but Fatty Bolger has fled and the horns of Buckland sound."
+   },
+   {
+    "at": "BU009",
+    "note": "The Riders raid the hobbits' rooms at the Prancing Pony, finding only the dummies in the beds."
+   },
+   {
+    "at": "FO005",
+    "note": "Strider leads the hobbits out through the Chetwood, away from the road."
+   },
+   {
+    "at": "SW010",
+    "note": "The company struggles through the Midgewater Marshes, plagued by biting midges."
+   },
+   {
+    "at": "HI052",
+    "note": "On Weathertop the Black Riders attack, and the Witch-king stabs Frodo with a Morgul blade."
+   }
+  ]
+ },
+ {
+  "id": "lore:fotr-1-12",
+  "stops": [
+   {
+    "at": "HI052",
+    "note": "Strider tends the wounded Frodo and leads the company away from Weathertop into the wild south of the road."
+   },
+   {
+    "at": "BR008",
+    "note": "The company crosses the Last Bridge over the Hoarwell, where Strider finds an elf-stone, and then leaves the road."
+   },
+   {
+    "at": "NP006",
+    "note": "Strider shows the hobbits Bilbo's stone trolls; back on the road, Glorfindel rides up to meet them."
+   },
+   {
+    "at": "FJ006",
+    "note": "Frodo defies the Black Riders at the Ford of Bruinen, and the flood sweeps them away."
+   }
+  ]
+ },
+ {
+  "id": "lore:fotr-2-01",
+  "stops": [
+   {
+    "at": "TO084",
+    "note": "Frodo wakes in Rivendell to find Gandalf, and learns how the Riders were swept away."
+   },
+   {
+    "at": "BU054",
+    "note": "In the Hall of Fire Frodo meets Bilbo again, and they hear songs and tales."
+   }
+  ]
+ },
+ {
+  "id": "lore:fotr-2-02",
+  "stops": [
+   {
+    "at": "TO084",
+    "note": "The Council of Elrond meets in Rivendell to decide what to do with the Ring."
+   },
+   {
+    "at": "realm:erebor",
+    "note": "Glóin tells of messengers from Sauron seeking Bilbo's ring at Erebor and in Dale."
+   },
+   {
+    "at": "MT036",
+    "note": "Elrond tells how Isildur cut the Ring from Sauron and refused to destroy it on Mount Doom."
+   },
+   {
+    "at": "TO065",
+    "note": "Boromir tells of his dream and of the war of Gondor against Mordor, from Minas Tirith."
+   },
+   {
+    "at": "TO031",
+    "note": "Legolas tells how Gollum escaped from the halls of the Elvenking in Mirkwood."
+   },
+   {
+    "at": "BU021",
+    "note": "Gandalf tells how Saruman held him prisoner on the pinnacle of Orthanc."
+   },
+   {
+    "at": "TO084",
+    "note": "Frodo takes the Ring, and the Company of nine is chosen in Rivendell."
+   }
+  ]
+ },
+ {
+  "id": "lore:fotr-2-03",
+  "stops": [
+   {
+    "at": "TO084",
+    "note": "The Fellowship leaves Rivendell in December, heading south along the western side of the Misty Mountains."
+   },
+   {
+    "at": "HI036",
+    "note": "In Hollin the company sees flocks of crebain, spies of Saruman, flying overhead."
+   },
+   {
+    "at": "MT006",
+    "note": "On Caradhras the snow drives the Fellowship back, and Boromir and Aragorn force a path down through the drifts."
+   }
+  ]
+ },
+ {
+  "id": "lore:fotr-2-04",
+  "stops": [
+   {
+    "at": "HI036",
+    "note": "Below the mountains the Company accepts the road through Moria, and wolves attack at night until Gandalf drives them off with fire."
+   },
+   {
+    "at": "DO009",
+    "note": "At the Doors of Durin, Gandalf speaks the word of opening, but the Watcher in the Water seizes Frodo."
+   },
+   {
+    "at": "TO066",
+    "note": "The Company passes through the dark halls of Moria; Pippin drops a stone in a well, and Frodo hears footsteps behind."
+   },
+   {
+    "at": "BU082",
+    "note": "The Company reaches the Twenty-first Hall and looks about it in the grey morning light."
+   },
+   {
+    "at": "BU034",
+    "note": "In a side chamber lit by a shaft of light, the Company finds the tomb of Balin, Lord of Moria."
+   }
+  ]
+ },
+ {
+  "id": "lore:fotr-2-05",
+  "stops": [
+   {
+    "at": "BU034",
+    "note": "In the Chamber of Mazarbul Gandalf reads the book of Balin's folk, and orcs and a cave troll attack."
+   },
+   {
+    "at": "BU074",
+    "note": "The Fellowship flees down through the Second Hall, with the orcs behind."
+   },
+   {
+    "at": "BR003",
+    "note": "On the Bridge of Khazad-dûm Gandalf holds the Balrog, breaks the bridge, and falls into the abyss."
+   },
+   {
+    "at": "VA004",
+    "note": "The grieving Company flees out of the Great Gates and down into Dimrill Dale."
+   }
+  ]
+ },
+ {
+  "id": "lore:fotr-2-06",
+  "stops": [
+   {
+    "at": "LA012",
+    "note": "Gimli leads Frodo and Sam to look into the Mirrormere under Durin's Stone."
+   },
+   {
+    "at": "RI061",
+    "note": "The Company reaches the Nimrodel, where Legolas tells the tale of Nimrodel and Amroth."
+   },
+   {
+    "at": "RI014",
+    "note": "The Fellowship crosses the Silverlode on ropes with the help of Haldir and the Galadhrim."
+   },
+   {
+    "at": "NP010",
+    "note": "In the Naith of Lórien the whole Company is blindfolded, and they walk on toward the Elvish city."
+   },
+   {
+    "at": "HI014",
+    "note": "Aragorn stands lost in memory on Cerin Amroth, where Arwen once promised herself to him."
+   }
+  ]
+ },
+ {
+  "id": "lore:fotr-2-07",
+  "stops": [
+   {
+    "at": "TO018",
+    "note": "The Company reaches Caras Galadhon and meets Celeborn and Galadriel, who searches each heart with her eyes."
+   },
+   {
+    "at": "FO017",
+    "note": "The Company rests many days in the Golden Wood, mourning Gandalf, and Boromir is troubled by his thoughts."
+   },
+   {
+    "at": "TO018",
+    "note": "In the garden of Galadriel, Frodo and Sam look into the Mirror and Frodo offers her the Ring."
+   }
+  ]
+ },
+ {
+  "id": "lore:fotr-2-08",
+  "stops": [
+   {
+    "at": "TO018",
+    "note": "The Fellowship decides to go down the Great River, and Celeborn gives them boats and counsel."
+   },
+   {
+    "at": "RI014",
+    "note": "The boats go down the Silverlode, and Galadriel comes after them in a swan-ship."
+   },
+   {
+    "at": "NP010",
+    "note": "At a farewell feast on the green Tongue, Galadriel gives each member of the Company a gift."
+   },
+   {
+    "at": "RI003",
+    "note": "The Fellowship enters the Anduin and begins the journey southward as the Golden Wood falls behind."
+   }
+  ]
+ },
+ {
+  "id": "lore:fotr-2-09",
+  "stops": [
+   {
+    "at": "RI003",
+    "note": "The Fellowship travels down the Anduin for many days, and sees Gollum following on a log."
+   },
+   {
+    "at": "NP012",
+    "note": "At the rapids of Sarn Gebir orcs shoot from the east bank, Legolas shoots a winged shadow, and the Company portages around."
+   },
+   {
+    "at": "DO002",
+    "note": "The boats pass between the great statues of the Argonath, the pillars of the kings."
+   },
+   {
+    "at": "LA013",
+    "note": "The Company comes out onto the calm lake of Nen Hithoel beneath Tol Brandir."
+   },
+   {
+    "at": "FI021",
+    "note": "The Company camps on the green grass of Parth Galen to decide its road."
+   }
+  ]
+ },
+ {
+  "id": "lore:fotr-2-10",
+  "stops": [
+   {
+    "at": "FI021",
+    "note": "Frodo walks alone into the woods above Parth Galen, where Boromir tries to take the Ring from him."
+   },
+   {
+    "at": "HI004",
+    "note": "Frodo climbs the Seat of Seeing on Amon Hen, sees war in every land, and feels the searching Eye."
+   },
+   {
+    "at": "FI021",
+    "note": "The Company scatters in panic to search for Frodo, and Sam runs to the shore and guesses his plan."
+   },
+   {
+    "at": "LA013",
+    "note": "Frodo and Sam take a boat and paddle across the water toward the east shore."
+   }
+  ]
+ }
+]

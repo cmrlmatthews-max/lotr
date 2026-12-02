@@ -1,0 +1,772 @@
+[
+ {
+  "id": "lore:silm-ainulindale",
+  "stops": []
+ },
+ {
+  "id": "lore:silm-valaquenta",
+  "stops": [
+   {
+    "at": "a:MT02",
+    "note": "Manwë and Varda dwell on the summit of Taniquetil, highest of the mountains of the Pelóri, overlooking all of Arda."
+   },
+   {
+    "at": "a:BU05",
+    "note": "Aulë the smith has his mansions here, where he labors at crafts of every kind."
+   },
+   {
+    "at": "a:BU03",
+    "note": "Mandos keeps the Halls of Mandos, where the spirits of the slain Elves await their fate."
+   },
+   {
+    "at": "a:FO02",
+    "note": "Lórien dwells in his gardens, the fairest place in the world, and gives rest and dreams to the weary."
+   },
+   {
+    "at": "a:BU04",
+    "note": "Nienna the mourner lives in her halls on the western edge of the world, close to the outer sea."
+   },
+   {
+    "at": "a:FO01",
+    "note": "Oromë the hunter rides his great woods, where he fosters beasts and trees and sounds his horn Valaróma."
+   },
+   {
+    "at": "b:FT01",
+    "note": "The Valaquenta ends with Melkor, his Balrogs and Sauron; Angband, his later northern fortress, stands here for his dark realm in Middle-earth."
+   }
+  ]
+ },
+ {
+  "id": "lore:silm-qs-01",
+  "stops": [
+   {
+    "at": "a:MT01",
+    "note": "After Melkor throws down the Lamps, the Valar go west to Aman and raise the Pelóri on its eastern shore as a great wall."
+   },
+   {
+    "at": "a:MT02",
+    "note": "Manwë sets his throne on Taniquetil, the highest of the Pelóri, and Varda dwells with him there."
+   },
+   {
+    "at": "a:TO01",
+    "note": "The Valar build Valmar, the city of many bells, in the midst of the plain beyond the mountains."
+   },
+   {
+    "at": "a:HI02",
+    "note": "On the green mound of Ezellohar before the western gate, Yavanna sings the Two Trees into being, and they give light to Valinor."
+   },
+   {
+    "at": "a:BU06",
+    "note": "The Valar hold their councils in the Ring of Doom at Máhanaxar, near the golden gate of Valmar."
+   }
+  ]
+ },
+ {
+  "id": "lore:silm-qs-02",
+  "stops": [
+   {
+    "at": "a:BU05",
+    "note": "Aulë, lord of these mansions, secretly makes the Dwarves in a hall under the mountains of Middle-earth; rebuked by Eru, he offers to destroy them."
+   },
+   {
+    "at": "a:RG09",
+    "note": "Yavanna, lady of these pastures, learns of the Dwarves from Aulë and grieves that they will fell her trees."
+   },
+   {
+    "at": "a:MT02",
+    "note": "Yavanna goes to Manwë, and he foretells that the Eagles and the Shepherds of the Trees will guard her growing things."
+   }
+  ]
+ },
+ {
+  "id": "lore:silm-qs-03",
+  "stops": [
+   {
+    "at": "b:FT01",
+    "note": "The Valar overthrow Utumno, far north-east of here, and bind Melkor; his servants and Sauron hide in the deep vaults of Angband."
+   },
+   {
+    "at": "a:BU06",
+    "note": "Melkor is brought in chains to the Ring of Doom, lies before Manwë and begs pardon, but his prayer is denied."
+   },
+   {
+    "at": "a:BU03",
+    "note": "Melkor is shut in the halls of Mandos, from which none can escape, for three ages."
+   },
+   {
+    "at": "a:TO01",
+    "note": "Ingwë, Finwë and Elwë come to Valmar as ambassadors, see the light of the Trees, and persuade many Elves to march west."
+   },
+   {
+    "at": "b:FO05",
+    "note": "Elwë goes alone into Nan Elmoth, meets Melian under the stars and is lost, so many Teleri stay in Beleriand."
+   },
+   {
+    "at": "b:IS01",
+    "note": "Ulmo ferries the Vanyar and Noldor west on an island, and its eastern horn breaks off to become the Isle of Balar."
+   }
+  ]
+ },
+ {
+  "id": "lore:silm-qs-04",
+  "stops": [
+   {
+    "at": "a:FO02",
+    "note": "Melian, a Maia of Lórien, dwells in his gardens in Valinor, and her nightingales and songs fill the trees."
+   },
+   {
+    "at": "b:FO05",
+    "note": "Elwë wanders into Nan Elmoth, sees Melian beneath the stars, and stays enchanted for many years while his people search for him."
+   },
+   {
+    "at": "b:TO01",
+    "note": "Thingol and Melian rule the Sindar of Beleriand, and in after days their dwelling is Menegroth, the Thousand Caves, in Doriath."
+   }
+  ]
+ },
+ {
+  "id": "lore:silm-qs-05",
+  "stops": [
+   {
+    "at": "a:VA01",
+    "note": "The Valar make the Calacirya, a pass through the Pelóri, so that the light of the Trees reaches the Vanyar and Noldor by the sea."
+   },
+   {
+    "at": "a:TO02",
+    "note": "The Elves build Tirion upon the hill of Túna; later the Vanyar leave it for the plain of Valinor near the Valar."
+   },
+   {
+    "at": "a:IS01",
+    "note": "Ulmo carries the Teleri on an island to the bay of Eldamar, and they linger on Tol Eressëa for a long time."
+   },
+   {
+    "at": "a:HA01",
+    "note": "The Teleri finally cross to Aman and build Alqualondë, the Haven of the Swans, on the coast of Eldamar."
+   }
+  ]
+ },
+ {
+  "id": "lore:silm-qs-06",
+  "stops": [
+   {
+    "at": "a:TO02",
+    "note": "Fëanor is born in Tirion to Finwë and Míriel, and he grows to be the mightiest of the Noldor in craft and lore."
+   },
+   {
+    "at": "a:FO02",
+    "note": "Weary after bearing Fëanor, Míriel goes to rest in the gardens of Lórien, and her body sleeps there."
+   },
+   {
+    "at": "a:BU03",
+    "note": "The spirit of Míriel departs to the halls of Mandos, and Finwë later weds Indis, mother of Fingolfin and Finarfin."
+   },
+   {
+    "at": "a:BU06",
+    "note": "After three ages Melkor comes before the Valar, is pardoned at his plea, and dwells in Valmar under watch."
+   },
+   {
+    "at": "a:TO02",
+    "note": "Melkor feigns friendship and teaches the Noldor much, but Fëanor hates him above all others."
+   }
+  ]
+ },
+ {
+  "id": "lore:silm-qs-07",
+  "stops": [
+   {
+    "at": "a:TO02",
+    "note": "Fëanor makes the Silmarils in Tirion, and strife grows between him and his half-brothers Fingolfin and Finarfin."
+   },
+   {
+    "at": "a:BU06",
+    "note": "After Fëanor draws his sword on Fingolfin in Tirion, the Valar summon him to the Ring of Doom and banish him from Tirion for twelve years."
+   },
+   {
+    "at": "a:FT01",
+    "note": "Fëanor withdraws to Formenos in the north of Valinor, with his sons and his father Finwë, and locks the Silmarils away."
+   }
+  ]
+ },
+ {
+  "id": "lore:silm-qs-08",
+  "stops": [
+   {
+    "at": "a:RG05",
+    "note": "Melkor goes south to Avathar, the dark land by the sea, and finds Ungoliant in her lair."
+   },
+   {
+    "at": "a:MT03",
+    "note": "Melkor and Ungoliant climb Hyarmentir, the highest peak of the south, and look down upon Valinor."
+   },
+   {
+    "at": "a:MT02",
+    "note": "Manwë holds a great festival on Taniquetil, and Fëanor comes by command while Melkor and Ungoliant descend."
+   },
+   {
+    "at": "a:HI02",
+    "note": "Melkor stabs the Two Trees on Ezellohar, and Ungoliant drinks their sap, leaving Valinor in darkness."
+   },
+   {
+    "at": "a:BU06",
+    "note": "The Valar gather at the Ring of Doom, and Yavanna asks Fëanor to give up the Silmarils, which he refuses."
+   },
+   {
+    "at": "a:FT01",
+    "note": "Messengers tell that Melkor slew Finwë at the gates of Formenos and seized the Silmarils, then fled north."
+   }
+  ]
+ },
+ {
+  "id": "lore:silm-qs-09",
+  "stops": [
+   {
+    "at": "b:RG23",
+    "note": "Ungoliant demands the jewels of Morgoth in Lammoth and enwraps him, and his great cry echoes through the hills."
+   },
+   {
+    "at": "b:FT01",
+    "note": "Balrogs drive Ungoliant off; Morgoth rebuilds Angband, raises Thangorodrim and sets the Silmarils in an iron crown."
+   },
+   {
+    "at": "b:RG10",
+    "note": "Ungoliant flees south, is barred from Doriath by Melian, and settles in the valley later called Nan Dungortheb."
+   },
+   {
+    "at": "a:TO02",
+    "note": "In Tirion, Fëanor swears his terrible oath and rouses the Noldor to leave Valinor and pursue Morgoth."
+   },
+   {
+    "at": "a:HA01",
+    "note": "Fëanor demands ships from the Teleri at Alqualondë, they refuse, and the Noldor slay many Teleri in the first Kinslaying."
+   },
+   {
+    "at": "a:RG04",
+    "note": "In the far north of Aman, the Doom of Mandos is pronounced upon the Noldor, and Finarfin turns back."
+   },
+   {
+    "at": "b:HA01",
+    "note": "Fëanor lands at Losgar in Beleriand and burns the ships, abandoning those who follow Fingolfin."
+   },
+   {
+    "at": "a:RG07",
+    "note": "Fingolfin leads his host across the Helcaraxë, a terrible journey over grinding ice; many perish, and the rest reach Middle-earth at the first moonrise."
+   }
+  ]
+ },
+ {
+  "id": "lore:silm-qs-10",
+  "stops": [
+   {
+    "at": "b:TO09",
+    "note": "Dwarves of Belegost and Nogrod come over the Blue Mountains into Beleriand and begin to trade with the Sindar."
+   },
+   {
+    "at": "b:TO01",
+    "note": "Dwarves help Thingol delve Menegroth, the Thousand Caves, and the Sindar grow strong and skilled."
+   },
+   {
+    "at": "b:RG16",
+    "note": "Denethor leads the Nandor over the mountains into Ossiriand, and they live among the seven rivers."
+   },
+   {
+    "at": "b:HI04",
+    "note": "The Orcs come, and Denethor falls on the hill of Amon Ereb in the First Battle of Beleriand."
+   },
+   {
+    "at": "b:NP012",
+    "note": "Melian lays the Girdle around Doriath, so that no enemy may pass without Thingol's leave."
+   }
+  ]
+ },
+ {
+  "id": "lore:silm-qs-11",
+  "stops": [
+   {
+    "at": "a:BU06",
+    "note": "The Valar sit in mourning at the Ring of Doom, then take counsel to give new light to the world."
+   },
+   {
+    "at": "a:HI02",
+    "note": "Yavanna and Nienna sing over the dead Trees, which bear a last silver flower and golden fruit for the Moon and Sun."
+   },
+   {
+    "at": "b:RG23",
+    "note": "Newly come over the ice into these northern lands, the host of Fingolfin greets the first rising Moon with silver trumpets."
+   },
+   {
+    "at": "a:VA01",
+    "note": "In the Hiding of Valinor the Valar raise the Pelóri higher, leaving only the Calacirya open and guarded."
+   },
+   {
+    "at": "a:IS02",
+    "note": "The Valar set the Enchanted Isles in the Shadowy Seas to trap any ship that seeks Aman."
+   }
+  ]
+ },
+ {
+  "id": "lore:silm-qs-12",
+  "stops": []
+ },
+ {
+  "id": "lore:silm-qs-13",
+  "stops": [
+   {
+    "at": "b:battle:dagor-nuin-giliath",
+    "note": "Fëanor and his sons defeat the Orcs of Morgoth under the stars, and Fëanor is mortally wounded in pursuit of the fleeing host."
+   },
+   {
+    "at": "b:MT02",
+    "note": "Maedhros hangs by his wrist from a cliff of Thangorodrim until Fingon rescues him with the help of Thorondor."
+   },
+   {
+    "at": "b:LA01",
+    "note": "The Noldor reconcile at Lake Mithrim, and Maedhros gives up the kingship to Fingolfin."
+   },
+   {
+    "at": "b:LA04",
+    "note": "Fingolfin holds the Feast of Reuniting at the pools of Ivrin, where Noldor and Sindar meet in friendship."
+   },
+   {
+    "at": "b:TO02",
+    "note": "Finrod founds Nargothrond in caves beside the Narog, after seeing Menegroth."
+   },
+   {
+    "at": "b:battle:dagor-aglareb",
+    "note": "The Noldor and Sindar destroy the host of Morgoth in the Glorious Battle, and the long Siege of Angband begins."
+   },
+   {
+    "at": "b:battle:first-coming-of-glaurung",
+    "note": "Fingon and his archers drive back the young dragon Glaurung when he first comes out of Angband."
+   }
+  ]
+ },
+ {
+  "id": "lore:silm-qs-14",
+  "stops": [
+   {
+    "at": "b:MT02",
+    "note": "The great mountains of Thangorodrim stand above Angband, with the plain of Ard-galen to their south."
+   },
+   {
+    "at": "b:RG01",
+    "note": "Hithlum lies behind the Mountains of Shadow, a northwestern land under the rule of Fingolfin and his house."
+   },
+   {
+    "at": "b:RG11",
+    "note": "Dorthonion is a pine-clad highland in the north, and Angrod and Aegnor, sons of Finarfin, hold its northern slopes against Angband."
+   },
+   {
+    "at": "b:RG07",
+    "note": "Doriath is the guarded realm of Thingol and Melian, with Menegroth at its heart."
+   },
+   {
+    "at": "b:TO02",
+    "note": "Nargothrond, the hidden stronghold of Finrod, rules wide lands of West Beleriand between Sirion and the sea."
+   },
+   {
+    "at": "b:RG16",
+    "note": "Ossiriand lies beyond the river Gelion, the green land of the Laiquendi, between the river and the Blue Mountains."
+   },
+   {
+    "at": "b:FT04",
+    "note": "Maedhros holds the hill of Himring above the Pass of Aglon, guarding the eastern march of the sons of Fëanor."
+   }
+  ]
+ },
+ {
+  "id": "lore:silm-qs-15",
+  "stops": [
+   {
+    "at": "b:TO04",
+    "note": "Turgon dwells in Vinyamar and sends his people secretly to build; Ulmo bids him leave arms there for a future messenger."
+   },
+   {
+    "at": "b:TO03",
+    "note": "After fifty-two years of secret labor Gondolin stands on Amon Gwareth, and Turgon leaves Nevrast to dwell there."
+   },
+   {
+    "at": "b:TO01",
+    "note": "Galadriel talks with Melian; Thingol learns of the Kinslaying, confronts Finrod and his brothers, and bans the Noldorin tongue."
+   },
+   {
+    "at": "b:TO02",
+    "note": "At the feast for the completion of Nargothrond, Finrod tells Galadriel he foresees an oath that will take his life."
+   }
+  ]
+ },
+ {
+  "id": "lore:silm-qs-16",
+  "stops": [
+   {
+    "at": "b:TO03",
+    "note": "Aredhel grows restless in Gondolin and rides out of the hidden city against the wishes of her brother Turgon."
+   },
+   {
+    "at": "b:RG10",
+    "note": "Aredhel loses her escort in the shadows by Nan Dungortheb, and they return to Gondolin without her."
+   },
+   {
+    "at": "b:RG12",
+    "note": "Aredhel comes to Himlad and dwells there a while, waiting for the sons of Fëanor."
+   },
+   {
+    "at": "b:FO05",
+    "note": "Aredhel strays into Nan Elmoth, where Eöl takes her as wife, and their son Maeglin is born there."
+   },
+   {
+    "at": "b:TO03",
+    "note": "Aredhel and Maeglin flee to Gondolin; Eöl follows, kills Aredhel with a dart, is cast from the heights, and Maeglin rises in power."
+   }
+  ]
+ },
+ {
+  "id": "lore:silm-qs-17",
+  "stops": [
+   {
+    "at": "b:RI10",
+    "note": "Finrod finds the people of Bëor camped in Ossiriand near the springs of Thalos and becomes their friend."
+   },
+   {
+    "at": "b:RG17",
+    "note": "Many Men gather in Estolad, and Elves come to meet them, while Bëor goes to serve Finrod."
+   },
+   {
+    "at": "b:RG25",
+    "note": "Angrod and Aegnor give the House of Bëor the land of Ladros, on the north-east of Dorthonion."
+   },
+   {
+    "at": "b:RG15",
+    "note": "Orcs attack the Haladin in Thargelion, and Haleth holds out until Caranthir rescues her people."
+   },
+   {
+    "at": "b:FO04",
+    "note": "Haleth leads her people west into the forest of Brethil, where Thingol allows them to dwell."
+   },
+   {
+    "at": "b:RG02",
+    "note": "Hador receives the land of Dor-lómin from Fingolfin and gathers his people there."
+   }
+  ]
+ },
+ {
+  "id": "lore:silm-qs-18",
+  "stops": [
+   {
+    "at": "b:battle:dagor-bragollach",
+    "note": "Morgoth breaks the Siege of Angband with rivers of fire and drives the Noldor from the plain of Ard-galen."
+   },
+   {
+    "at": "b:SW01",
+    "note": "Barahir rescues Finrod in the Fen of Serech, and Finrod swears friendship and gives him his ring."
+   },
+   {
+    "at": "b:battle:duel-fingolfin-morgoth",
+    "note": "In despair, Fingolfin rides to Angband, challenges Morgoth to single combat at the gate, and falls after wounding him seven times."
+   },
+   {
+    "at": "b:NP006",
+    "note": "Thorondor bears the body of Fingolfin to the mountains north of Gondolin, and Turgon builds a cairn over him."
+   },
+   {
+    "at": "b:battle:fall-of-minas-tirith",
+    "note": "Sauron captures Finrod's tower on Tol Sirion and holds the Pass of Sirion."
+   },
+   {
+    "at": "b:TO03",
+    "note": "Eagles bring Húrin and Huor to Gondolin, where they stay for a year in the care of Turgon."
+   }
+  ]
+ },
+ {
+  "id": "lore:silm-qs-19",
+  "stops": [
+   {
+    "at": "b:battle:end-of-barahirs-outlaws",
+    "note": "Gorlim betrays Barahir's band at Tarn Aeluin, and only Beren escapes to avenge his father and recover the ring."
+   },
+   {
+    "at": "b:FO01",
+    "note": "Beren crosses into Doriath and first sees Lúthien dancing in the glades of Neldoreth."
+   },
+   {
+    "at": "b:TO01",
+    "note": "Thingol sets Beren the task of bringing a Silmaril from the crown of Morgoth as the price for Lúthien."
+   },
+   {
+    "at": "b:TO02",
+    "note": "Finrod keeps his oath to Barahir, gives up his crown, and leaves Nargothrond with Beren and ten companions."
+   },
+   {
+    "at": "b:battle:duel-at-tol-in-gaurhoth",
+    "note": "Finrod dies saving Beren in the dungeon, and Lúthien and Huan overcome Sauron and free Beren from Tol-in-Gaurhoth."
+   },
+   {
+    "at": "b:FT01",
+    "note": "Lúthien lulls Morgoth to sleep, Beren cuts a Silmaril from his crown, and Carcharoth bites off his hand at the gate."
+   },
+   {
+    "at": "b:battle:hunting-of-carcharoth",
+    "note": "Maddened by the Silmaril, Carcharoth ravages Doriath until Huan slays him, and Beren is mortally wounded."
+   },
+   {
+    "at": "a:BU03",
+    "note": "Lúthien sings before Mandos in his halls, and he grants that she and Beren may return to mortal life."
+   }
+  ]
+ },
+ {
+  "id": "lore:silm-qs-20",
+  "stops": [
+   {
+    "at": "b:FT04",
+    "note": "Maedhros gathers the Union of Maedhros, with Elves, Men and Dwarves, from his fortress at Himring."
+   },
+   {
+    "at": "b:FT02",
+    "note": "Fingon's host waits at Barad Eithel in Hithlum, looking out over the plain of Anfauglith."
+   },
+   {
+    "at": "b:battle:nirnaeth-arnoediad",
+    "note": "Morgoth's Orcs and Balrogs break the allied host, Fingon falls to Gothmog, and the treachery of Uldor seals their ruin."
+   },
+   {
+    "at": "b:SW01",
+    "note": "Húrin and Huor hold the rearguard for Turgon by the Fen of Serech; Huor falls and Húrin is taken alive."
+   },
+   {
+    "at": "b:TO03",
+    "note": "Turgon escapes with his army to Gondolin, which stays hidden and closed from the world."
+   },
+   {
+    "at": "b:GR01",
+    "note": "The Orcs pile the dead of the battle into Haudh-en-Ndengin, the Hill of Slain, on Anfauglith."
+   },
+   {
+    "at": "b:MT02",
+    "note": "Morgoth sets Húrin in a chair on Thangorodrim and curses him and his kin."
+   }
+  ]
+ },
+ {
+  "id": "lore:silm-qs-21",
+  "stops": [
+   {
+    "at": "b:RG02",
+    "note": "Túrin grows up in Dor-lómin, and after his father is lost Morwen sends him to Doriath for safety."
+   },
+   {
+    "at": "b:TO01",
+    "note": "Túrin is fostered in Menegroth by Thingol, and later he causes the death of Saeros and flees from Doriath."
+   },
+   {
+    "at": "b:HI03",
+    "note": "Túrin and his outlaw band take Amon Rûdh, where Mîm the Petty-dwarf betrays them to the Orcs."
+   },
+   {
+    "at": "b:FO08",
+    "note": "Beleg frees the captive Túrin in Taur-nu-Fuin, but Túrin slays him in the dark by mistake."
+   },
+   {
+    "at": "b:TO02",
+    "note": "Túrin comes to Nargothrond and wins the trust of Orodreth, but his advice leads to ruin."
+   },
+   {
+    "at": "b:battle:battle-of-tumhalad",
+    "note": "Orcs and Glaurung destroy the army of Nargothrond at Tumhalad, and the dragon sacks the city."
+   },
+   {
+    "at": "b:TO08",
+    "note": "Túrin, as Turambar, finds a home among the Haladin at Ephel Brandir in Brethil and weds Níniel."
+   },
+   {
+    "at": "b:battle:slaying-of-glaurung",
+    "note": "Túrin kills Glaurung at Cabed-en-Aras, learns that Níniel is his sister Nienor, and falls on his sword."
+   }
+  ]
+ },
+ {
+  "id": "lore:silm-qs-22",
+  "stops": [
+   {
+    "at": "b:MT08",
+    "note": "Released by Morgoth, Húrin cries out to Turgon in the Echoriath, and so Morgoth learns where Gondolin lies."
+   },
+   {
+    "at": "b:NP008",
+    "note": "Húrin finds Morwen dying beside the stone over the grave of Túrin and Nienor."
+   },
+   {
+    "at": "b:TO02",
+    "note": "Húrin slays Mîm in the ruins of Nargothrond and takes the Nauglamír from the dragon hoard."
+   },
+   {
+    "at": "b:TO01",
+    "note": "Húrin casts the Nauglamír at Thingol's feet; later the Dwarves set a Silmaril in it and slay Thingol in the Thousand Caves."
+   },
+   {
+    "at": "b:battle:sack-of-menegroth",
+    "note": "With Melian gone, the Dwarves of Nogrod sack Menegroth and carry off the Nauglamír with the Silmaril."
+   },
+   {
+    "at": "b:battle:battle-of-sarn-athrad",
+    "note": "Beren and the Green-elves ambush the Dwarves at Sarn Athrad and win back the Nauglamír and Silmaril."
+   },
+   {
+    "at": "b:battle:second-kinslaying",
+    "note": "The sons of Fëanor attack Doriath to take the Silmaril, and Dior and his wife are slain."
+   },
+   {
+    "at": "b:TO07",
+    "note": "Elwing, the daughter of Dior, escapes with the Silmaril to the Havens of Sirion."
+   }
+  ]
+ },
+ {
+  "id": "lore:silm-qs-23",
+  "stops": [
+   {
+    "at": "b:NP003",
+    "note": "Led by Ulmo, Tuor escapes thraldom in Dor-lómin through the Gate of the Noldor and follows the stream toward the sea."
+   },
+   {
+    "at": "b:TO04",
+    "note": "In Vinyamar Tuor takes the arms left by Turgon, Ulmo appears on the shore, and Voronwë becomes his guide."
+   },
+   {
+    "at": "b:DO01",
+    "note": "Tuor and Voronwë enter the hidden way by the Dry River and pass the guarded gates of Orfalch Echor."
+   },
+   {
+    "at": "b:TO03",
+    "note": "Tuor delivers Ulmo's warning, weds Idril and lives in Gondolin, while Maeglin plots in secret."
+   },
+   {
+    "at": "b:battle:fall-of-gondolin",
+    "note": "Maeglin betrays the city, and Morgoth's host of Balrogs, dragons and Orcs destroys Gondolin."
+   },
+   {
+    "at": "b:VA07",
+    "note": "The survivors escape by Idril's secret way, and Glorfindel falls fighting a Balrog at Cirith Thoronath."
+   },
+   {
+    "at": "b:FO09",
+    "note": "The refugees rest at Nan-tathren, the land of willows, before they go on."
+   },
+   {
+    "at": "b:TO07",
+    "note": "The survivors settle at the Havens of Sirion, and Eärendil grows up there."
+   }
+  ]
+ },
+ {
+  "id": "lore:silm-qs-24",
+  "stops": [
+   {
+    "at": "b:TO07",
+    "note": "Eärendil weds Elwing, then sails out from the Havens of Sirion in Vingilot seeking Valinor."
+   },
+   {
+    "at": "b:battle:third-kinslaying",
+    "note": "While Eärendil is away, the sons of Fëanor attack the Havens, and Elwing casts herself into the sea with the Silmaril."
+   },
+   {
+    "at": "a:VA01",
+    "note": "Reunited with Elwing, Eärendil reaches Eldamar and climbs through the Calacirya into the land of the Valar."
+   },
+   {
+    "at": "a:TO02",
+    "note": "Eärendil walks into the empty city of Tirion, finds no one there, and goes on."
+   },
+   {
+    "at": "a:TO01",
+    "note": "Eärendil comes before the Valar in Valmar and speaks for Elves and Men, and they grant his prayer."
+   },
+   {
+    "at": "b:battle:war-of-wrath",
+    "note": "The host of Valinor overthrows Morgoth in the War of Wrath, and Beleriand is broken."
+   },
+   {
+    "at": "b:MT02",
+    "note": "Eärendil slays Ancalagon, whose fall breaks Thangorodrim, and Morgoth is taken and chained."
+   },
+   {
+    "at": "a:DO02",
+    "note": "The Valar thrust Morgoth through the Door of Night into the Timeless Void."
+   }
+  ]
+ },
+ {
+  "id": "lore:silm-akallabeth",
+  "stops": [
+   {
+    "at": "n:MT01",
+    "note": "Elros becomes the first King of Númenor, and on the Meneltarma at the center of the island the Kings give thanks to Eru."
+   },
+   {
+    "at": "n:TO01",
+    "note": "Ar-Pharazôn rules from Armenelos and sails to Middle-earth, where he takes Sauron captive and brings him to Númenor."
+   },
+   {
+    "at": "n:BU02",
+    "note": "Sauron builds a temple in Armenelos and teaches the Númenóreans to worship Melkor with human sacrifice."
+   },
+   {
+    "at": "n:battle:burning-of-nimloth",
+    "note": "Sauron has the White Tree Nimloth felled and burned in the temple, but Isildur rescues a fruit."
+   },
+   {
+    "at": "n:HA01",
+    "note": "The Faithful gather at Rómenna; Amandil sails west to plead with the Valar, and Elendil readies nine ships there."
+   },
+   {
+    "at": "a:battle:downfall-of-ar-pharazon",
+    "note": "Ar-Pharazôn lands on the shores of Aman, and the Valar lay down their guardianship and call on Eru."
+   },
+   {
+    "at": "n:battle:downfall-of-numenor",
+    "note": "Eru changes the shape of the world, the island falls into the sea, and its people perish."
+   },
+   {
+    "at": "realm:gondor",
+    "note": "Elendil and his sons are cast ashore on Middle-earth and found the realms of Gondor and Arnor."
+   }
+  ]
+ },
+ {
+  "id": "lore:silm-rings",
+  "stops": [
+   {
+    "at": "TO079",
+    "note": "Sauron comes to Eregion as Annatar, and Celebrimbor and the Elven smiths of Ost-in-Edhil forge the Rings of Power."
+   },
+   {
+    "at": "MT036",
+    "note": "Sauron forges the One Ring in the fires of Mount Doom to rule all the others."
+   },
+   {
+    "at": "battle:sack-of-eregion",
+    "note": "Sauron attacks Eregion, destroys Ost-in-Edhil, and seizes the Nine Rings."
+   },
+   {
+    "at": "battle:dagorlad",
+    "note": "The Last Alliance of Elves and Men breaks the host of Sauron on Dagorlad and besieges Barad-dûr for seven years."
+   },
+   {
+    "at": "MT036",
+    "note": "Isildur takes the One Ring from Sauron on the slopes of Mount Doom and refuses to destroy it."
+   },
+   {
+    "at": "battle:gladden-fields",
+    "note": "Orcs ambush Isildur at the Gladden Fields, and the Ring slips from his finger into the river."
+   },
+   {
+    "at": "FT008",
+    "note": "Long after, in the Third Age, Sauron returns and builds his fortress at Dol Guldur in Mirkwood."
+   },
+   {
+    "at": "TO043",
+    "note": "When the One Ring is destroyed, the keepers of the Three sail from the Grey Havens, and the Third Age ends."
+   }
+  ]
+ }
+]

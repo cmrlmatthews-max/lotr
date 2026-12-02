@@ -8,11 +8,12 @@
   "The Silmarillion, Of the Coming of Men into Beleriand",
   "The Silmarillion, Of Túrin Turambar"
  ],
- "confidence": "medium",
+ "confidence": "high",
  "notes": [
-  "Early drafts give Hador a different father and place Húrin and Huor under a son named Gumlin; the published text is followed.",
-  "Chieftains between Baran and Bregor are left out because their order is not certain.",
-  "Túrin married his sister Nienor, who called herself Níniel; she is listed only as his sister."
+  "Early drafts put a lord named Gumlin between Hador and Húrin; the published Silmarillion is followed.",
+  "Hador is son of Hathol, son of Magor, son of Malach Aradan, as the Silmarillion states.",
+  "Túrin unknowingly wed his sister Nienor, who called herself Níniel; she is shown only as his sister.",
+  "Haldir of Brethil has no card; the Haldir card is the Elf of Lothlórien."
  ],
  "roots": [
   {
@@ -24,18 +25,40 @@
      "spouse": null,
      "children": [
       {
-       "name": "Lords of the House of Bëor",
+       "name": "Four lords of the House of Bëor",
        "id": null,
-       "note": "Baran down to Bregor",
+       "note": "Baran, Boron, Boromir and Bregor",
        "gap": true,
        "unions": [
         {
          "spouse": null,
          "children": [
           {
+           "name": "Bregolas",
+           "id": null,
+           "note": "Elder son of Bregor",
+           "unions": [
+            {
+             "spouse": null,
+             "children": [
+              {
+               "name": "Baragund",
+               "id": null,
+               "note": "Father of Morwen"
+              },
+              {
+               "name": "Belegund",
+               "id": null,
+               "note": "Father of Rían"
+              }
+             ]
+            }
+           ]
+          },
+          {
            "name": "Barahir",
            "id": "person:barahir",
-           "note": "Lord of the House of Bëor",
+           "note": "Younger son of Bregor, later lord",
            "unions": [
             {
              "spouse": {
@@ -49,40 +72,6 @@
                "id": "person:beren",
                "note": "Won Lúthien, took a Silmaril",
                "tree": "tree:half-elven"
-              }
-             ]
-            }
-           ]
-          },
-          {
-           "name": "Bregolas",
-           "id": null,
-           "note": "Younger son of Bregor",
-           "unions": [
-            {
-             "spouse": null,
-             "children": [
-              {
-               "name": "Baragund",
-               "id": null,
-               "note": "Father of Morwen",
-               "unions": [
-                {
-                 "spouse": null,
-                 "children": []
-                }
-               ]
-              },
-              {
-               "name": "Belegund",
-               "id": null,
-               "note": "Father of Rían",
-               "unions": [
-                {
-                 "spouse": null,
-                 "children": []
-                }
-               ]
               }
              ]
             }
@@ -113,69 +102,104 @@
          "spouse": null,
          "children": [
           {
-           "name": "Hador Lórindol",
-           "id": "person:hador",
-           "note": "Lord of Dor-lómin",
-           "dates": "fell in the Dagor Bragollach",
+           "name": "Magor",
+           "id": null,
+           "note": "Son of Malach",
            "unions": [
             {
              "spouse": null,
              "children": [
               {
-               "name": "Galdor",
-               "id": "person:galdor",
-               "note": "Called the Tall, lord of Dor-lómin",
+               "name": "Hathol",
+               "id": null,
+               "note": "Son of Magor",
                "unions": [
                 {
-                 "spouse": {
-                  "name": "Hareth",
-                  "id": null,
-                  "note": "daughter of Halmir of Haleth"
-                 },
+                 "spouse": null,
                  "children": [
                   {
-                   "name": "Húrin Thalion",
-                   "id": "person:hurin",
+                   "name": "Hador Lórindol",
+                   "id": "person:hador",
                    "note": "Lord of Dor-lómin",
+                   "dates": "died F.A. 455",
                    "unions": [
                     {
-                     "spouse": {
-                      "name": "Morwen",
-                      "id": "person:morwen",
-                      "note": "daughter of Baragund of Bëor"
-                     },
+                     "spouse": null,
                      "children": [
                       {
-                       "name": "Túrin Turambar",
-                       "id": "person:turin",
-                       "note": "Son of Húrin"
+                       "name": "Galdor",
+                       "id": "person:galdor",
+                       "note": "Called the Tall, lord of Dor-lómin",
+                       "unions": [
+                        {
+                         "spouse": {
+                          "name": "Hareth",
+                          "id": null,
+                          "note": "daughter of Halmir of Haleth"
+                         },
+                         "children": [
+                          {
+                           "name": "Húrin Thalion",
+                           "id": "person:hurin",
+                           "note": "Lord of Dor-lómin",
+                           "unions": [
+                            {
+                             "spouse": {
+                              "name": "Morwen",
+                              "id": "person:morwen",
+                              "note": "daughter of Baragund of Bëor"
+                             },
+                             "children": [
+                              {
+                               "name": "Túrin Turambar",
+                               "id": "person:turin",
+                               "note": "Son of Húrin"
+                              },
+                              {
+                               "name": "Urwen",
+                               "id": null,
+                               "note": "Called Lalaith; died as a child"
+                              },
+                              {
+                               "name": "Nienor",
+                               "id": "person:nienor",
+                               "note": "Daughter of Húrin, called Níniel"
+                              }
+                             ]
+                            }
+                           ]
+                          },
+                          {
+                           "name": "Huor",
+                           "id": "person:huor",
+                           "note": "Brother of Húrin",
+                           "unions": [
+                            {
+                             "spouse": {
+                              "name": "Rían",
+                              "id": "person:rian",
+                              "note": "daughter of Belegund of Bëor"
+                             },
+                             "children": [
+                              {
+                               "name": "Tuor",
+                               "id": "person:tuor",
+                               "note": "Husband of Idril, Eärendil's father",
+                               "tree": "tree:half-elven"
+                              }
+                             ]
+                            }
+                           ]
+                          }
+                         ]
+                        }
+                       ],
+                       "dates": "died F.A. 462"
                       },
                       {
-                       "name": "Nienor",
-                       "id": "person:nienor",
-                       "note": "Daughter of Húrin, called Níniel"
-                      }
-                     ]
-                    }
-                   ]
-                  },
-                  {
-                   "name": "Huor",
-                   "id": "person:huor",
-                   "note": "Brother of Húrin",
-                   "unions": [
-                    {
-                     "spouse": {
-                      "name": "Rían",
-                      "id": null,
-                      "note": "daughter of Belegund of Bëor"
-                     },
-                     "children": [
-                      {
-                       "name": "Tuor",
-                       "id": "person:tuor",
-                       "note": "Husband of Idril, Eärendil's father",
-                       "tree": "tree:half-elven"
+                       "name": "Gundor",
+                       "id": null,
+                       "note": "Younger son, slain with Hador"
                       }
                      ]
                     }
@@ -184,11 +208,6 @@
                  ]
                 }
                ]
-              },
-              {
-               "name": "Gundor",
-               "id": null,
-               "note": "Younger son, slain with Hador"
               }
              ]
             }
@@ -238,7 +257,7 @@
                    "name": "Haldir",
                    "id": null,
                    "note": "Lord of the Haladin",
-                   "dates": "fell in the Nirnaeth Arnoediad",
+                   "dates": "died F.A. 472",
                    "unions": [
                     {
                      "spouse": {

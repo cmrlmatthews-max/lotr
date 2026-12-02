@@ -1,0 +1,974 @@
+{
+ "key": "tt",
+ "title": "The Two Towers",
+ "year": 2002,
+ "edition": "extended",
+ "runtime_s": 14100,
+ "part2_from": 31,
+ "part2_at": 6386,
+ "basis": "lengths",
+ "sum_s": 14100,
+ "sources": [
+  "https://tolkiengateway.net/wiki/User:Pachyderminator/Scene_durations",
+  "https://tolkiengateway.net/wiki/The_Two_Towers_Extended_Edition",
+  "https://www.dvdtalk.com/reviews/review/8283"
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "title": "The Foundations of Stone",
+   "t": 0,
+   "k": "s",
+   "places": [
+    "BR003",
+    "HI022"
+   ],
+   "chapters": [
+    "lore:fotr-2-05",
+    "lore:tt-3-05"
+   ],
+   "note": "Gandalf struggles with the Balrog above the abyss, a flashback to his fall, then the dream breaks off and Frodo wakes."
+  },
+  {
+   "n": 2,
+   "title": "Elven Rope",
+   "t": 248,
+   "k": "s",
+   "ee": "new",
+   "places": [
+    "HI022"
+   ],
+   "chapters": [
+    "lore:tt-4-01"
+   ],
+   "note": "Frodo and Sam climb down a sheer cliff of the Emyn Muil with the Elven rope, which comes loose by itself."
+  },
+  {
+   "n": 3,
+   "title": "The Taming of Sméagol",
+   "t": 370,
+   "k": "s",
+   "ee": "longer",
+   "places": [
+    "HI022"
+   ],
+   "chapters": [
+    "lore:tt-4-01"
+   ],
+   "note": "Frodo and Sam capture Gollum on the rocks and bind him; Frodo takes pity and makes him swear to guide them."
+  },
+  {
+   "n": 4,
+   "title": "The Uruk-hai",
+   "t": 883,
+   "k": "s",
+   "ee": "longer",
+   "places": [
+    "NP014",
+    "realm:rohan"
+   ],
+   "chapters": [
+    "lore:tt-3-03"
+   ],
+   "note": "The captive hobbits are dragged across the plains by quarrelling Uruk-hai, who debate their orders and the prisoners' fate."
+  },
+  {
+   "n": 5,
+   "title": "The Three Hunters",
+   "t": 1024,
+   "k": "s",
+   "places": [
+    "NP014"
+   ],
+   "chapters": [
+    "lore:tt-3-02"
+   ],
+   "note": "Aragorn, Legolas and Gimli run across the grasslands, tracking the Uruk-hai by signs and urgency."
+  },
+  {
+   "n": 6,
+   "title": "The Burning of the Westfold",
+   "t": 1155,
+   "k": "s",
+   "ee": "longer",
+   "places": [
+    "FT017",
+    "NP017"
+   ],
+   "chapters": [
+    "lore:tt-3-04",
+    "lore:tt-3-07"
+   ],
+   "note": "Saruman sends wild men of Dunland and Orcs to burn the Westfold, and two children escape the ruined village on a horse."
+  },
+  {
+   "n": 7,
+   "title": "Massacre at the Fords of Isen",
+   "t": 1386,
+   "k": "s",
+   "ee": "new",
+   "places": [
+    "FJ008",
+    "battle:first-fords-of-isen"
+   ],
+   "chapters": [
+    "lore:tt-3-02",
+    "lore:tt-3-07"
+   ],
+   "note": "Éomer finds his cousin Théodred gravely wounded among the dead at the Fords of Isen and carries him back."
+  },
+  {
+   "n": 8,
+   "title": "The Banishment of Éomer",
+   "t": 1436,
+   "k": "s",
+   "ee": "longer",
+   "places": [
+    "TO029",
+    "BU070"
+   ],
+   "chapters": [
+    "lore:tt-3-06"
+   ],
+   "note": "Éomer defies Gríma's counsel and is banished from the court, vowing to gather loyal riders against Wormtongue's scheming."
+  },
+  {
+   "n": 9,
+   "title": "On the Trail of the Uruk-hai",
+   "t": 1627,
+   "k": "s",
+   "places": [
+    "NP014"
+   ],
+   "chapters": [
+    "lore:tt-3-02"
+   ],
+   "note": "The three hunters keep following the trail of the Uruk-hai across Rohan, their pursuit pressed by the hardest running."
+  },
+  {
+   "n": 10,
+   "title": "Night Camp at Fangorn",
+   "t": 1681,
+   "k": "s",
+   "ee": "longer",
+   "places": [
+    "FO012"
+   ],
+   "chapters": [
+    "lore:tt-3-03"
+   ],
+   "note": "Merry and Pippin escape toward Fangorn while the Uruk-hai camp at the forest's edge and quarrel over their captives."
+  },
+  {
+   "n": 11,
+   "title": "The Riders of Rohan",
+   "t": 1895,
+   "k": "s",
+   "places": [
+    "NP014",
+    "realm:rohan"
+   ],
+   "chapters": [
+    "lore:tt-3-02"
+   ],
+   "note": "The hunters meet Éomer's riders, who tell of the slain Orcs and let the three go on with spare horses."
+  },
+  {
+   "n": 12,
+   "title": "The Fate of Merry and Pippin",
+   "t": 2142,
+   "k": "s",
+   "places": [
+    "FO012"
+   ],
+   "chapters": [
+    "lore:tt-3-02",
+    "lore:tt-3-05"
+   ],
+   "note": "The hunters find the burnt pile of Orcs, and Aragorn reads in the trampled grass how the hobbits fled into Fangorn."
+  },
+  {
+   "n": 13,
+   "title": "Treebeard",
+   "t": 2294,
+   "k": "s",
+   "places": [
+    "FO012",
+    "realm:fangorn"
+   ],
+   "chapters": [
+    "lore:tt-3-04"
+   ],
+   "note": "Merry and Pippin flee into Fangorn, where an ancient tree-herder takes them up and considers what to do with them."
+  },
+  {
+   "n": 14,
+   "title": "The Passage of the Marshes",
+   "t": 2503,
+   "k": "s",
+   "ee": "longer",
+   "places": [
+    "HI022",
+    "SW002"
+   ],
+   "chapters": [
+    "lore:tt-4-02"
+   ],
+   "note": "Gollum leads the hobbits through the Dead Marshes, where Frodo is drawn toward the faces under the water."
+  },
+  {
+   "n": 15,
+   "title": "The White Rider",
+   "t": 3044,
+   "k": "s",
+   "ee": "longer",
+   "places": [
+    "FO012"
+   ],
+   "chapters": [
+    "lore:tt-3-05"
+   ],
+   "note": "Gandalf, returned in white after his battle, meets his friends in Fangorn and shows who he has become."
+  },
+  {
+   "n": 16,
+   "title": "The Song of the Entwives",
+   "t": 3493,
+   "k": "s",
+   "ee": "new",
+   "places": [
+    "BU086",
+    "FO012"
+   ],
+   "chapters": [
+    "lore:tt-3-04"
+   ],
+   "note": "At his home Treebeard recites a long Entish verse that sends the hobbits to sleep, then leaves to call the Ents."
+  },
+  {
+   "n": 17,
+   "title": "The Heir of Númenor",
+   "t": 3633,
+   "k": "s",
+   "ee": "new",
+   "places": [
+    "realm:rohan"
+   ],
+   "chapters": [
+    "lore:tt-3-05",
+    "lore:tt-3-06"
+   ],
+   "note": "Riding to Edoras, the company camps in Rohan, and Gandalf and Aragorn speak by night of the coming war and the quest of Frodo."
+  },
+  {
+   "n": 18,
+   "title": "The Black Gate Is Closed",
+   "t": 3761,
+   "k": "s",
+   "places": [
+    "FI006",
+    "FT005"
+   ],
+   "chapters": [
+    "lore:tt-4-03"
+   ],
+   "note": "Gollum brings Frodo and Sam to the Black Gate, where they see its guard and find no way inside."
+  },
+  {
+   "n": 19,
+   "title": "Ent Draft",
+   "t": 4078,
+   "k": "s",
+   "ee": "new",
+   "places": [
+    "FO012",
+    "BU086"
+   ],
+   "chapters": [
+    "lore:tt-3-04"
+   ],
+   "note": "The hobbits drink Ent water and grow taller, are caught by a tree, and Treebeard frees them and tells of the lost Entwives."
+  },
+  {
+   "n": 20,
+   "title": "The King of the Golden Hall",
+   "t": 4353,
+   "k": "s",
+   "ee": "longer",
+   "places": [
+    "TO029",
+    "BU070"
+   ],
+   "chapters": [
+    "lore:tt-3-06"
+   ],
+   "note": "Gandalf frees Théoden from Saruman's spell at Meduseld and drives Gríma out of the hall."
+  },
+  {
+   "n": 21,
+   "title": "The Funeral of Théodred",
+   "t": 5048,
+   "k": "s",
+   "ee": "new",
+   "places": [
+    "TO029",
+    "GR003"
+   ],
+   "chapters": [
+    "lore:tt-3-08"
+   ],
+   "note": "Rohan buries Théodred with a funeral song and Éowyn's lament while Théoden grieves for his heir."
+  },
+  {
+   "n": 22,
+   "title": "Simbelmynë on the Burial Mounds",
+   "t": 5132,
+   "k": "s",
+   "places": [
+    "GR003",
+    "TO029"
+   ],
+   "chapters": [
+    "lore:tt-3-06"
+   ],
+   "note": "Théoden mourns his son at the burial mounds with Gandalf, and two exhausted children from the burned Westfold arrive at Edoras."
+  },
+  {
+   "n": 23,
+   "title": "The King's Decision",
+   "t": 5244,
+   "k": "s",
+   "places": [
+    "TO029"
+   ],
+   "chapters": [
+    "lore:tt-3-06"
+   ],
+   "note": "Théoden rejects Gandalf's call to war and decides to lead his people to the refuge of Helm's Deep."
+  },
+  {
+   "n": 24,
+   "title": "Brego",
+   "t": 5435,
+   "k": "s",
+   "ee": "new",
+   "places": [
+    "TO029"
+   ],
+   "chapters": [],
+   "invented": true,
+   "note": "In the stables of Edoras Aragorn calms Brego, the horse of the dead Théodred, and sets him free."
+  },
+  {
+   "n": 25,
+   "title": "The Ring of Barahir",
+   "t": 5539,
+   "k": "s",
+   "ee": "new",
+   "places": [
+    "BU021",
+    "FT017"
+   ],
+   "chapters": [
+    "lore:tt-3-06"
+   ],
+   "note": "At Orthanc Gríma tells Saruman of Aragorn and the ring of Barahir, and Saruman plans to strike the people on the road."
+  },
+  {
+   "n": 26,
+   "title": "A Daughter of Kings",
+   "t": 5659,
+   "k": "s",
+   "ee": "longer",
+   "places": [
+    "TO029",
+    "BU070"
+   ],
+   "chapters": [
+    "lore:rotk-5-02"
+   ],
+   "note": "Éowyn practises with a sword in the hall; Aragorn calls her a daughter of kings and she confesses she fears a cage."
+  },
+  {
+   "n": 27,
+   "title": "Exodus from Edoras",
+   "t": 5745,
+   "k": "s",
+   "places": [
+    "TO029"
+   ],
+   "chapters": [
+    "lore:tt-3-06"
+   ],
+   "note": "The people of Edoras leave their city for Helm's Deep, while Gandalf rides away on Shadowfax to find Éomer."
+  },
+  {
+   "n": 28,
+   "title": "The Forests of Ithilien",
+   "t": 5810,
+   "k": "s",
+   "places": [
+    "NP032"
+   ],
+   "chapters": [
+    "lore:tt-4-04"
+   ],
+   "note": "Frodo, Sam and Gollum go through the woods of Ithilien, the green land that still holds the memory of Gondor."
+  },
+  {
+   "n": 29,
+   "title": "Gollum and Sméagol",
+   "t": 5911,
+   "k": "s",
+   "places": [
+    "NP032"
+   ],
+   "chapters": [
+    "lore:tt-4-02"
+   ],
+   "note": "At night Sméagol argues with his darker self Gollum and drives him away, rejoicing that his master trusts him."
+  },
+  {
+   "n": 30,
+   "title": "Of Herbs and Stewed Rabbit",
+   "t": 6062,
+   "k": "s",
+   "ee": "longer",
+   "places": [
+    "NP032"
+   ],
+   "chapters": [
+    "lore:tt-4-04"
+   ],
+   "note": "Sam cooks a stewed rabbit for Gollum, who refuses it, until Faramir's men ambush the party and capture the hobbits."
+  },
+  {
+   "n": 31,
+   "title": "Dwarf Women",
+   "t": 6386,
+   "k": "s",
+   "ee": "longer",
+   "places": [
+    "realm:rohan"
+   ],
+   "chapters": [
+    "lore:rotk-app-a3"
+   ],
+   "note": "On the road to Helm's Deep Gimli explains to Éowyn that dwarf women are seldom seen, then tumbles from his horse."
+  },
+  {
+   "n": 32,
+   "title": "One of the Dúnedain",
+   "t": 6428,
+   "k": "s",
+   "ee": "new",
+   "places": [
+    "realm:rohan"
+   ],
+   "chapters": [
+    "lore:rotk-app-aragorn-arwen"
+   ],
+   "note": "On the march Éowyn brings Aragorn a poor stew, learns that he is one of the Dúnedain, and hears his great age."
+  },
+  {
+   "n": 33,
+   "title": "The Evenstar",
+   "t": 6577,
+   "k": "s",
+   "ee": "longer",
+   "places": [
+    "realm:rohan",
+    "TO084"
+   ],
+   "chapters": [
+    "lore:rotk-app-aragorn-arwen"
+   ],
+   "note": "Resting on the march, Aragorn remembers Arwen in Rivendell, her promise to him, and Elrond asking him to let her go."
+  },
+  {
+   "n": 34,
+   "title": "The Wolves of Isengard",
+   "t": 6883,
+   "k": "s",
+   "places": [
+    "FT017",
+    "NP017"
+   ],
+   "chapters": [],
+   "invented": true,
+   "note": "Warg riders from Isengard attack the column on the road; Hama dies, and Aragorn is dragged over a cliff into the river."
+  },
+  {
+   "n": 35,
+   "title": "Helm's Deep",
+   "t": 7281,
+   "k": "s",
+   "ee": "longer",
+   "places": [
+    "FT014",
+    "FT016"
+   ],
+   "chapters": [
+    "lore:tt-3-07"
+   ],
+   "note": "The refugees reach Helm's Deep, where Théoden orders the fortress readied while his people mourn the loss of Aragorn."
+  },
+  {
+   "n": 36,
+   "title": "Isengard Unleashed",
+   "t": 7441,
+   "k": "s",
+   "places": [
+    "FT017",
+    "BU021"
+   ],
+   "chapters": [
+    "lore:tt-3-09"
+   ],
+   "note": "Saruman addresses a vast host of Uruk-hai from Orthanc and sends it marching out of Isengard to destroy Rohan."
+  },
+  {
+   "n": 37,
+   "title": "The Grace of the Valar",
+   "t": 7597,
+   "k": "s",
+   "places": [
+    "realm:rohan"
+   ],
+   "chapters": [
+    "lore:rotk-app-aragorn-arwen"
+   ],
+   "note": "Aragorn drifts senseless down a river, dreams of a kiss and blessing from Arwen, and wakes when Brego finds him."
+  },
+  {
+   "n": 38,
+   "title": "Arwen's Fate",
+   "t": 7694,
+   "k": "s",
+   "places": [
+    "TO084"
+   ],
+   "chapters": [
+    "lore:rotk-app-aragorn-arwen"
+   ],
+   "note": "Elrond tells Arwen that her path leads to sorrow, and she watches as Aragorn's fate appears before her."
+  },
+  {
+   "n": 39,
+   "title": "The Story Foreseen from Lórien",
+   "t": 7916,
+   "k": "s",
+   "places": [
+    "FO017",
+    "TO084"
+   ],
+   "chapters": [],
+   "invented": true,
+   "note": "Galadriel and Elrond speak across the distance of the rising Shadow and whether the Elves should leave Middle-earth to its fate."
+  },
+  {
+   "n": 40,
+   "title": "The Window on the West",
+   "t": 8061,
+   "k": "s",
+   "ee": "longer",
+   "places": [
+    "CA008",
+    "NP032"
+   ],
+   "chapters": [
+    "lore:tt-4-05"
+   ],
+   "note": "Faramir questions Frodo about Boromir and the Ring, and holds the party at a hidden refuge in Ithilien."
+  },
+  {
+   "n": 41,
+   "title": "Sons of the Steward",
+   "t": 8290,
+   "k": "s",
+   "ee": "new",
+   "places": [
+    "CA008",
+    "TO078"
+   ],
+   "chapters": [
+    "lore:tt-4-05",
+    "lore:rotk-5-04"
+   ],
+   "note": "Faramir remembers Boromir retaking Osgiliath and Denethor praising his elder son, then sending Boromir to Rivendell to bring the Ring."
+  },
+  {
+   "n": 42,
+   "title": "The Forbidden Pool",
+   "t": 8569,
+   "k": "s",
+   "ee": "longer",
+   "places": [
+    "NP028",
+    "CA008"
+   ],
+   "chapters": [
+    "lore:tt-4-06"
+   ],
+   "note": "Faramir's rangers watch Gollum fish at the pool, and Frodo saves him from the hunters' arrows."
+  },
+  {
+   "n": 43,
+   "title": "Aragorn's Return",
+   "t": 9010,
+   "k": "s",
+   "places": [
+    "FT014"
+   ],
+   "chapters": [
+    "lore:tt-3-07"
+   ],
+   "note": "Aragorn rides into Helm's Deep alive, warns Théoden of the great host coming from Isengard, and the defenders are readied."
+  },
+  {
+   "n": 44,
+   "title": "Entmoot",
+   "t": 9343,
+   "k": "s",
+   "places": [
+    "FI005"
+   ],
+   "chapters": [
+    "lore:tt-3-04"
+   ],
+   "note": "Ents gather at the entmoot and debate slowly whether the war of Men and Wizards concerns them."
+  },
+  {
+   "n": 45,
+   "title": "The Glittering Caves",
+   "t": 9423,
+   "k": "s",
+   "ee": "longer",
+   "places": [
+    "CA007",
+    "FT014"
+   ],
+   "chapters": [
+    "lore:tt-3-07"
+   ],
+   "note": "Women and children are sent into the caves while Aragorn arms the boys and old men, and quarrels with Legolas over the odds."
+  },
+  {
+   "n": 46,
+   "title": "Where Is the Horse and the Rider",
+   "t": 9611,
+   "k": "s",
+   "places": [
+    "FT014",
+    "FT016"
+   ],
+   "chapters": [
+    "lore:tt-3-06",
+    "lore:tt-3-07"
+   ],
+   "note": "Théoden is armed for battle and speaks a lament for the passing glory of Rohan as the Uruk-hai host nears."
+  },
+  {
+   "n": 47,
+   "title": "Don't Be Hasty, Master Meriadoc",
+   "t": 9715,
+   "k": "s",
+   "ee": "new",
+   "places": [
+    "FI005"
+   ],
+   "chapters": [
+    "lore:tt-3-04"
+   ],
+   "note": "At the Entmoot Treebeard tells the impatient Merry that the Ents have only just finished their morning greetings."
+  },
+  {
+   "n": 48,
+   "title": "The Host of the Eldar",
+   "t": 9765,
+   "k": "s",
+   "places": [
+    "FT014",
+    "FT016"
+   ],
+   "chapters": [],
+   "invented": true,
+   "note": "A host of Lórien Elves arrives at Helm's Deep and brings new hope to the beleaguered defenders."
+  },
+  {
+   "n": 49,
+   "title": "The Battle of the Hornburg",
+   "t": 9979,
+   "k": "s",
+   "ee": "longer",
+   "places": [
+    "FT014",
+    "WA002",
+    "battle:hornburg"
+   ],
+   "chapters": [
+    "lore:tt-3-07"
+   ],
+   "note": "The Uruk-hai assault the Deeping Wall and ladders go up as arrows fly and the first defenders fall."
+  },
+  {
+   "n": 50,
+   "title": "Old Entish",
+   "t": 10361,
+   "k": "s",
+   "places": [
+    "FI005"
+   ],
+   "chapters": [
+    "lore:tt-3-04"
+   ],
+   "note": "The Entmoot goes on slowly, and Treebeard tells the hobbits that the Ents have agreed they are not Orcs."
+  },
+  {
+   "n": 51,
+   "title": "The Breach of the Deeping Wall",
+   "t": 10458,
+   "k": "s",
+   "places": [
+    "WA002",
+    "FT014"
+   ],
+   "chapters": [
+    "lore:tt-3-07"
+   ],
+   "note": "The Uruk-hai blow open the Deeping Wall with explosive fire, and fierce fighting spreads along the breach."
+  },
+  {
+   "n": 52,
+   "title": "The Entmoot Decides",
+   "t": 10663,
+   "k": "s",
+   "places": [
+    "FI005",
+    "FO012"
+   ],
+   "chapters": [
+    "lore:tt-3-04"
+   ],
+   "note": "The Ents decide to keep out of the war, and a dismayed Merry argues with Pippin as Treebeard carries them away."
+  },
+  {
+   "n": 53,
+   "title": "The Retreat to the Hornburg",
+   "t": 10767,
+   "k": "s",
+   "ee": "longer",
+   "places": [
+    "FT014",
+    "FT016"
+   ],
+   "chapters": [
+    "lore:tt-3-07"
+   ],
+   "note": "The defenders fall back to the Hornburg as the enemy surges, and the keep's gates are blocked against the siege."
+  },
+  {
+   "n": 54,
+   "title": "Master Peregrin's Plan",
+   "t": 11129,
+   "k": "s",
+   "places": [
+    "FO012",
+    "FT017"
+   ],
+   "chapters": [
+    "lore:tt-3-04"
+   ],
+   "note": "Pippin asks Treebeard to go south past Isengard, where the Ent sees the felled forest and roars for his kin."
+  },
+  {
+   "n": 55,
+   "title": "Osgiliath",
+   "t": 11214,
+   "k": "s",
+   "places": [
+    "TO078"
+   ],
+   "chapters": [],
+   "invented": true,
+   "note": "Faramir brings Frodo, Sam and Gollum into embattled Osgiliath, where Orcs are assaulting the ruined city held by Gondor."
+  },
+  {
+   "n": 56,
+   "title": "The Last March of the Ents",
+   "t": 11248,
+   "k": "s",
+   "ee": "longer",
+   "places": [
+    "FO012",
+    "FT017"
+   ],
+   "chapters": [
+    "lore:tt-3-04",
+    "lore:tt-3-09"
+   ],
+   "note": "The Ents march on Isengard in an angry stream of moving trees, headed to Saruman's gate."
+  },
+  {
+   "n": 57,
+   "title": "The Nazgûl Attack",
+   "t": 11397,
+   "k": "s",
+   "places": [
+    "TO078"
+   ],
+   "chapters": [],
+   "invented": true,
+   "note": "A Nazgûl on a winged beast attacks above Osgiliath, and Frodo is tempted to put on the Ring."
+  },
+  {
+   "n": 58,
+   "title": "Forth Eorlingas",
+   "t": 11549,
+   "k": "s",
+   "places": [
+    "FT014",
+    "FT016",
+    "battle:hornburg"
+   ],
+   "chapters": [
+    "lore:tt-3-07"
+   ],
+   "note": "At dawn Gandalf returns with Éomer's riders, and the Rohirrim charge down the slope to crush the Uruk-hai."
+  },
+  {
+   "n": 59,
+   "title": "The Flooding of Isengard",
+   "t": 11827,
+   "k": "s",
+   "places": [
+    "FT017",
+    "BU021",
+    "battle:ents-of-isengard"
+   ],
+   "chapters": [
+    "lore:tt-3-09"
+   ],
+   "note": "The Ents break the dam and flood Isengard, driving out the Orcs and trapping Saruman in his tower."
+  },
+  {
+   "n": 60,
+   "title": "The Tales That Really Mattered",
+   "t": 11973,
+   "k": "s",
+   "places": [
+    "TO078"
+   ],
+   "chapters": [
+    "lore:tt-4-08",
+    "lore:tt-4-06"
+   ],
+   "note": "Sam speaks to the shaken Frodo of the great tales and the good worth fighting for, and Faramir lets them go."
+  },
+  {
+   "n": 61,
+   "title": "Fangorn Comes to Helm's Deep",
+   "t": 12258,
+   "k": "s",
+   "ee": "new",
+   "places": [
+    "FT014",
+    "FO012"
+   ],
+   "chapters": [
+    "lore:tt-3-08"
+   ],
+   "note": "The Huorns come out of Fangorn to Helm's Deep and consume the Uruk-hai who ran into the trees."
+  },
+  {
+   "n": 62,
+   "title": "The Final Tally",
+   "t": 12310,
+   "k": "s",
+   "ee": "new",
+   "places": [
+    "FT014"
+   ],
+   "chapters": [
+    "lore:tt-3-07"
+   ],
+   "note": "Legolas and Gimli compare the number of Orcs each has felled in the battle's end, in a tie-breaking contest."
+  },
+  {
+   "n": 63,
+   "title": "Flotsam and Jetsam",
+   "t": 12350,
+   "k": "s",
+   "ee": "new",
+   "places": [
+    "FT017",
+    "BU021"
+   ],
+   "chapters": [
+    "lore:tt-3-09"
+   ],
+   "note": "Merry and Pippin find a well-stocked larder amid the flooded ruins of Isengard, including barrels of pipe-weed from the Shire."
+  },
+  {
+   "n": 64,
+   "title": "Farewell to Faramir",
+   "t": 12473,
+   "k": "s",
+   "ee": "new",
+   "places": [
+    "TO078"
+   ],
+   "chapters": [
+    "lore:tt-4-06"
+   ],
+   "note": "Faramir shows Frodo and Sam a secret way out of Osgiliath, warns them against Cirith Ungol, and threatens Gollum."
+  },
+  {
+   "n": 65,
+   "title": "The Battle for Middle-earth Is About to Begin",
+   "t": 12622,
+   "k": "s",
+   "places": [
+    "FT014",
+    "TO078"
+   ],
+   "chapters": [
+    "lore:tt-4-08"
+   ],
+   "note": "At Helm's Deep Gandalf warns that Sauron will strike back, while Frodo and Sam go on wondering whether their tale will be told."
+  },
+  {
+   "n": 66,
+   "title": "Gollum's Plan",
+   "t": 12721,
+   "k": "s",
+   "places": [
+    "realm:ithilien"
+   ],
+   "chapters": [
+    "lore:tt-4-08",
+    "lore:tt-4-09"
+   ],
+   "note": "Walking behind the hobbits, Gollum talks to himself about leading them to her, so that he can take back the Ring."
+  },
+  {
+   "n": 67,
+   "title": "End Credits",
+   "t": 12865,
+   "k": "s",
+   "places": [],
+   "chapters": [],
+   "note": "The end credits roll over the closing music of the film."
+  },
+  {
+   "n": 68,
+   "title": "Fan Club Credits",
+   "t": 13401,
+   "k": "s",
+   "ee": "new",
+   "places": [],
+   "chapters": [],
+   "note": "A scrolling list of fan club members' names appears after the main credits of the extended edition."
+  }
+ ]
+}

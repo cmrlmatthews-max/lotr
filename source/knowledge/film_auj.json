@@ -1,0 +1,452 @@
+{
+ "key": "auj",
+ "title": "The Hobbit: An Unexpected Journey",
+ "year": 2012,
+ "edition": "extended",
+ "runtime_s": 10920,
+ "part2_from": 21,
+ "part2_at": 5943,
+ "basis": "anchors",
+ "sources": [
+  "https://www.framecaplib.com/lotrlib/html/episodes/indices/hauj/chapter.htm",
+  "https://www.tolkiengateway.net/wiki/The_Hobbit:_An_Unexpected_Journey_(extended_edition)",
+  "https://www.theaterbyte.com/hobbit-unexpected-journey-extended-edition-blu-ray-review",
+  "https://www.slashfilm.com/528805/read-about-all-the-new-scenes-in-the-hobbit-an-unexpected-journey-extended-edition/"
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "title": "Prologue: The Fall of Erebor",
+   "t": 0,
+   "k": "s",
+   "ee": "longer",
+   "places": [
+    "realm:erebor",
+    "TO024",
+    "MT029"
+   ],
+   "chapters": [
+    "lore:hob-01"
+   ],
+   "note": "Old Bilbo begins his tale: the dwarves' prosperous mountain kingdom, Smaug's attack on Erebor and Dale, and Thorin's exile."
+  },
+  {
+   "n": 2,
+   "title": "\"In a hole in the ground there lived a hobbit\"",
+   "t": null,
+   "places": [
+    "BU030",
+    "TO050"
+   ],
+   "chapters": [
+    "lore:hob-01"
+   ],
+   "note": "Old Bilbo and Frodo at Bag End on the morning of the birthday, before the tale returns to the past."
+  },
+  {
+   "n": 3,
+   "title": "Very Old Friends",
+   "t": null,
+   "places": [
+    "BU030",
+    "TO050"
+   ],
+   "chapters": [
+    "lore:hob-01"
+   ],
+   "note": "Gandalf arrives at Bag End, startles a fussy Bilbo and offers him an adventure he refuses."
+  },
+  {
+   "n": 4,
+   "title": "Mr. Baggins",
+   "t": 1047,
+   "k": "s",
+   "ee": "new",
+   "places": [
+    "TO050",
+    "RD020"
+   ],
+   "chapters": [
+    "lore:hob-01"
+   ],
+   "note": "Young Bilbo is shown with Gandalf, and the older Bilbo dodges the wizard in Hobbiton's market."
+  },
+  {
+   "n": 5,
+   "title": "An Unexpected Party",
+   "t": null,
+   "places": [
+    "BU030"
+   ],
+   "chapters": [
+    "lore:hob-01"
+   ],
+   "note": "The dwarves arrive at Bag End in small groups, raid the pantry and feast noisily while an exasperated Bilbo protests to Gandalf."
+  },
+  {
+   "n": 6,
+   "title": "\"Blunt the Knives\"",
+   "t": 1396,
+   "k": "s",
+   "ee": "longer",
+   "places": [
+    "BU030"
+   ],
+   "chapters": [
+    "lore:hob-01"
+   ],
+   "note": "The dwarves clear the table with a juggling song about blunted knives, and then Thorin arrives late at the door."
+  },
+  {
+   "n": 7,
+   "title": "A Map, a Key, and a Contract",
+   "t": null,
+   "places": [
+    "BU030"
+   ],
+   "chapters": [
+    "lore:hob-01"
+   ],
+   "note": "Gandalf shows the map and key, Thorin lays out the quest, and Bilbo faints over the contract's perils."
+  },
+  {
+   "n": 8,
+   "title": "\"Misty Mountains\"",
+   "t": null,
+   "places": [
+    "BU030"
+   ],
+   "chapters": [
+    "lore:hob-01"
+   ],
+   "note": "The dwarves sing of their lost home by the fire while Bilbo listens, moved, from his chair."
+  },
+  {
+   "n": 9,
+   "title": "\"...The World Ahead\"",
+   "t": null,
+   "places": [
+    "BU030",
+    "TO050"
+   ],
+   "chapters": [
+    "lore:hob-01"
+   ],
+   "note": "Bilbo wakes to an empty house, signs the contract and runs out to join the company."
+  },
+  {
+   "n": 10,
+   "title": "The Battle of Azanulbizar",
+   "t": null,
+   "places": [
+    "battle:azanulbizar",
+    "realm:khazad-dum",
+    "VA004"
+   ],
+   "chapters": [
+    "lore:hob-01"
+   ],
+   "note": "Around a night camp fire Balin tells how Azog killed Thror before the gates of Moria and how Thorin gained his name."
+  },
+  {
+   "n": 11,
+   "title": "Radagast the Brown",
+   "t": null,
+   "places": [
+    "BU073",
+    "FO018"
+   ],
+   "chapters": [],
+   "invented": true,
+   "note": "Radagast the Brown tends his Rhosgobel home and finds Mirkwood sickened, with giant spiders spreading darkness."
+  },
+  {
+   "n": 12,
+   "title": "Trollshaws",
+   "t": null,
+   "places": [
+    "FO033"
+   ],
+   "chapters": [
+    "lore:hob-02"
+   ],
+   "note": "At a burned farmhouse Gandalf quarrels with Thorin about going to Rivendell and rides off, and the dwarves find ponies missing."
+  },
+  {
+   "n": 13,
+   "title": "Roast Mutton",
+   "t": null,
+   "places": [
+    "NP006"
+   ],
+   "chapters": [
+    "lore:hob-02"
+   ],
+   "note": "Bilbo is caught trying to free the ponies, the dwarves are bagged by three trolls, and Gandalf brings the dawn that turns them to stone."
+  },
+  {
+   "n": 14,
+   "title": "A Troll-Hoard",
+   "t": null,
+   "places": [
+    "CA014"
+   ],
+   "chapters": [
+    "lore:hob-02"
+   ],
+   "note": "After the trolls turn to stone, the company searches their lair and takes swords and more."
+  },
+  {
+   "n": 15,
+   "title": "The Hill of Sorcery",
+   "t": null,
+   "places": [
+    "FO033",
+    "FT008"
+   ],
+   "chapters": [],
+   "invented": true,
+   "note": "Radagast finds Gandalf near the troll cave and tells how he went to Dol Guldur, met a spectre and took a Morgul blade."
+  },
+  {
+   "n": 16,
+   "title": "Warg-Scouts",
+   "t": null,
+   "places": [
+    "FO033"
+   ],
+   "chapters": [],
+   "invented": true,
+   "note": "Orcs on wargs hunt the company across the open country while Radagast draws them off, until the dwarves find a hidden path."
+  },
+  {
+   "n": 17,
+   "title": "Rivendell",
+   "t": 5096,
+   "k": "s",
+   "ee": "longer",
+   "places": [
+    "TO084"
+   ],
+   "chapters": [
+    "lore:hob-03"
+   ],
+   "note": "The company escapes into the valley of the elves; Lindir greets them as Elrond returns."
+  },
+  {
+   "n": 18,
+   "title": "A Short Rest",
+   "t": 5434,
+   "k": "s",
+   "ee": "longer",
+   "places": [
+    "TO084"
+   ],
+   "chapters": [
+    "lore:hob-03"
+   ],
+   "note": "At supper Elrond names the troll swords, the dwarves scorn the elvish food and music, and Bofur sings a tavern song on the table."
+  },
+  {
+   "n": 19,
+   "title": "Moon Runes",
+   "t": null,
+   "places": [
+    "TO084"
+   ],
+   "chapters": [
+    "lore:hob-03"
+   ],
+   "note": "Elrond reads the hidden moon-letters on the map, giving the company a door and the chance to find it."
+  },
+  {
+   "n": 20,
+   "title": "The Defiler",
+   "t": null,
+   "places": [
+    "HI052"
+   ],
+   "chapters": [],
+   "invented": true,
+   "note": "On the ruins of Weathertop, Azog throws a failed orc leader to the wargs and sets a price on Thorin's head."
+  },
+  {
+   "n": 21,
+   "title": "The Last Homely House",
+   "t": 5943,
+   "k": "s",
+   "ee": "new",
+   "places": [
+    "TO084"
+   ],
+   "chapters": [
+    "lore:hob-03"
+   ],
+   "note": "Bilbo wanders the elven house, passes the shards of a broken sword and talks with Elrond."
+  },
+  {
+   "n": 22,
+   "title": "The White Council",
+   "t": 6100,
+   "k": "s",
+   "ee": "longer",
+   "places": [
+    "TO084"
+   ],
+   "chapters": [],
+   "note": "Saruman, Galadriel, Elrond and Gandalf meet, debating the Necromancer, dragons and the mountain quest."
+  },
+  {
+   "n": 23,
+   "title": "\"Why the Halfling?\"",
+   "t": 6600,
+   "k": "i",
+   "places": [
+    "TO084"
+   ],
+   "chapters": [],
+   "note": "Galadriel asks Gandalf why he chose the halfling and promises her help, while the dwarves have already left Rivendell at dawn."
+  },
+  {
+   "n": 24,
+   "title": "Over Hill",
+   "t": null,
+   "places": [
+    "MT034",
+    "VA036"
+   ],
+   "chapters": [
+    "lore:hob-04"
+   ],
+   "note": "On the high pass a storm wakes stone giants fighting; the company clings to the cliff."
+  },
+  {
+   "n": 25,
+   "title": "Under Hill",
+   "t": null,
+   "places": [
+    "MT034",
+    "TO039"
+   ],
+   "chapters": [
+    "lore:hob-04"
+   ],
+   "note": "The dwarves shelter in a cave, then are dragged down through the floor to the goblins."
+  },
+  {
+   "n": 26,
+   "title": "The Great Goblin",
+   "t": 7437,
+   "k": "s",
+   "ee": "longer",
+   "places": [
+    "TO039"
+   ],
+   "chapters": [
+    "lore:hob-04"
+   ],
+   "note": "The captured company faces the Great Goblin, who sings and demands answers about their errand."
+  },
+  {
+   "n": 27,
+   "title": "Riddles in the Dark",
+   "t": null,
+   "places": [
+    "NP037"
+   ],
+   "chapters": [
+    "lore:hob-05"
+   ],
+   "note": "Fallen deep under the mountain, Bilbo pockets a lost ring, meets Gollum at his lake and plays a game of riddles for his life."
+  },
+  {
+   "n": 28,
+   "title": "Biter and Beater",
+   "t": null,
+   "places": [
+    "TO039"
+   ],
+   "chapters": [
+    "lore:hob-04"
+   ],
+   "note": "The Goblin King recognises the swords; Gandalf breaks in and the goblins' hall begins to fall."
+  },
+  {
+   "n": 29,
+   "title": "The Ring",
+   "t": null,
+   "places": [
+    "NP037",
+    "TO039"
+   ],
+   "chapters": [
+    "lore:hob-05"
+   ],
+   "note": "Gollum finds that his precious is gone and turns on Bilbo, who slips the ring on by chance and vanishes as he flees."
+  },
+  {
+   "n": 30,
+   "title": "Escape From Goblin Town",
+   "t": null,
+   "places": [
+    "TO039",
+    "DO028"
+   ],
+   "chapters": [
+    "lore:hob-04",
+    "lore:hob-05"
+   ],
+   "note": "The company fights through collapsing bridges and walkways in a chaotic flight from the goblins."
+  },
+  {
+   "n": 31,
+   "title": "The Pity of Bilbo",
+   "t": null,
+   "places": [
+    "TO039",
+    "DO028"
+   ],
+   "chapters": [
+    "lore:hob-05"
+   ],
+   "note": "Bilbo hesitates before striking Gollum, spares him, and escapes using the ring toward daylight."
+  },
+  {
+   "n": 32,
+   "title": "\"Home is Behind...\"",
+   "t": null,
+   "places": [
+    "MT034"
+   ],
+   "chapters": [
+    "lore:hob-06"
+   ],
+   "note": "Bilbo rejoins the dwarves, invisible, and explains to Thorin that he stayed to help them."
+  },
+  {
+   "n": 33,
+   "title": "Out of the Frying Pan",
+   "t": null,
+   "places": [
+    "MT034"
+   ],
+   "chapters": [
+    "lore:hob-06"
+   ],
+   "note": "Wargs and goblins corner the company in burning trees until Gandalf's moth call summons the eagles."
+  },
+  {
+   "n": 34,
+   "title": "A Good Omen",
+   "t": null,
+   "places": [
+    "IS003",
+    "MT029"
+   ],
+   "chapters": [
+    "lore:hob-06"
+   ],
+   "note": "The eagles set the company on the Carrock at dawn, where the Lonely Mountain appears in the distance."
+  }
+ ]
+}

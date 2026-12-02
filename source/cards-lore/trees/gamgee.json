@@ -1,33 +1,200 @@
-{"id":"tree:gamgee","title":"The family of Samwise Gamgee","sub":"Gamgees of Bagshot Row and the Cottons",
-"blurb":"The Gaffer and his children, Samwise and Rose Cotton with their thirteen children, and Rose's father, Farmer Cotton.",
-"sources":["The Lord of the Rings, Appendix C: Family Trees","The Lord of the Rings, Book VI"],"confidence":"medium",
-"notes":["Other Cotton children are omitted because their names are not certain here.",
-"Elanor married Fastred of Greenholm; Goldilocks married Faramir Took, son of Pippin."],
-"roots":[
-{"name":"Hamfast Gamgee","id":"person:hamfast-gamgee","note":"The Gaffer of Bagshot Row","unions":[
- {"spouse":{"name":"Bell Goodchild","id":null},"children":[
-  {"name":"Hamson Gamgee","id":null,"note":"Hamson, called Hamm"},
-  {"name":"Halfast Gamgee","id":null},
-  {"name":"Daisy, the Gaffer's daughter","id":null},
-  {"name":"May Gamgee","id":null},
-  {"name":"Samwise Gamgee","id":"person:samwise-gamgee","note":"Sam; Ring-bearer, later Mayor","unions":[
-   {"spouse":{"name":"Rose Cotton","id":"person:rose-cotton","note":"daughter of Tolman Cotton"},"children":[
-    {"name":"Elanor Gamgee","id":"person:elanor-gamgee","note":"Elanor the Fair","unions":[
-     {"spouse":{"name":"Fastred of Greenholm","id":null}, "children":[]}]},
-    {"name":"Frodo Gamgee","id":null},
-    {"name":"Rose Gamgee","id":null},
-    {"name":"Merry Gamgee","id":null},
-    {"name":"Pippin Gamgee","id":null},
-    {"name":"Goldilocks Gamgee","id":null,"unions":[
-     {"spouse":{"name":"Faramir Took","id":null,"note":"son of Pippin"},"children":[]}]},
-    {"name":"Hamfast Gamgee the younger","id":null},
-    {"name":"Daisy Gamgee","id":null},
-    {"name":"Primrose Gamgee","id":null},
-    {"name":"Bilbo Gamgee","id":null},
-    {"name":"Ruby Gamgee","id":null},
-    {"name":"Robin Gamgee","id":null},
-    {"name":"Tolman Gamgee","id":null,"note":"Called Tom"}]}]}]}]},
-{"name":"Tolman Cotton","id":"person:tolman-cotton","note":"Farmer Cotton of Bywater","unions":[
- {"spouse":null,"children":[
-  {"name":"Rose Cotton","id":"person:rose-cotton","note":"Wife of Samwise"}]}]}
-]}
+{
+ "id": "tree:gamgee",
+ "title": "The family of Samwise Gamgee",
+ "sub": "Gamgees of Bagshot Row and the Cottons",
+ "blurb": "The Gaffer and his children, Samwise and Rose Cotton with their thirteen children, and Farmer Cotton's family, joined to the Gamgees by two marriages.",
+ "sources": [
+  "The Lord of the Rings, Appendix C: Family Trees",
+  "The Lord of the Rings, Book VI"
+ ],
+ "confidence": "medium",
+ "notes": [
+  "Halfast, Sam's cousin of Overhill, is not a child of the Gaffer and is left out.",
+  "Marigold Gamgee married Tom Cotton; she is shown as his wife under the Cottons.",
+  "The birth order of the Cotton children after Tom is not certain.",
+  "Elanor married Fastred of Greenholm; Goldilocks married Faramir Took, son of Pippin."
+ ],
+ "roots": [
+  {
+   "name": "Hamfast Gamgee",
+   "id": "person:hamfast-gamgee",
+   "note": "The Gaffer of Bagshot Row",
+   "unions": [
+    {
+     "spouse": {
+      "name": "Bell Goodchild",
+      "id": null
+     },
+     "children": [
+      {
+       "name": "Hamson Gamgee",
+       "id": null,
+       "note": "Eldest son of the Gaffer"
+      },
+      {
+       "name": "Halfred Gamgee",
+       "id": null,
+       "note": "Second son of the Gaffer"
+      },
+      {
+       "name": "Daisy Gamgee",
+       "id": null,
+       "note": "Elder daughter of the Gaffer"
+      },
+      {
+       "name": "May Gamgee",
+       "id": null,
+       "note": "Daughter of the Gaffer"
+      },
+      {
+       "name": "Samwise Gamgee",
+       "id": "person:samwise-gamgee",
+       "note": "Sam; Ring-bearer, later Mayor",
+       "unions": [
+        {
+         "spouse": {
+          "name": "Rose Cotton",
+          "id": "person:rose-cotton",
+          "note": "daughter of Tolman Cotton"
+         },
+         "children": [
+          {
+           "name": "Elanor Gamgee",
+           "id": "person:elanor-gamgee",
+           "note": "Elanor the Fair",
+           "unions": [
+            {
+             "spouse": {
+              "name": "Fastred of Greenholm",
+              "id": null
+             },
+             "children": []
+            }
+           ]
+          },
+          {
+           "name": "Frodo Gamgee",
+           "id": null
+          },
+          {
+           "name": "Rose Gamgee",
+           "id": null
+          },
+          {
+           "name": "Merry Gamgee",
+           "id": null
+          },
+          {
+           "name": "Pippin Gamgee",
+           "id": null
+          },
+          {
+           "name": "Goldilocks Gamgee",
+           "id": null,
+           "unions": [
+            {
+             "spouse": {
+              "name": "Faramir Took",
+              "id": null,
+              "note": "son of Pippin"
+             },
+             "children": []
+            }
+           ]
+          },
+          {
+           "name": "Hamfast Gamgee the younger",
+           "id": null
+          },
+          {
+           "name": "Daisy",
+           "id": null,
+           "note": "daughter of Sam and Rose"
+          },
+          {
+           "name": "Primrose Gamgee",
+           "id": null
+          },
+          {
+           "name": "Bilbo Gamgee",
+           "id": null
+          },
+          {
+           "name": "Ruby Gamgee",
+           "id": null
+          },
+          {
+           "name": "Robin Gamgee",
+           "id": null
+          },
+          {
+           "name": "Tolman Gamgee",
+           "id": null,
+           "note": "called Tom, youngest child"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "name": "Marigold Gamgee",
+       "id": null,
+       "note": "Sam's younger sister"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Tolman Cotton",
+   "id": "person:tolman-cotton",
+   "note": "Farmer Cotton of Bywater",
+   "unions": [
+    {
+     "spouse": {
+      "name": "Lily Brown",
+      "id": null,
+      "note": "wife of Farmer Cotton"
+     },
+     "children": [
+      {
+       "name": "Tom Cotton",
+       "id": null,
+       "note": "Young Tom, eldest son",
+       "unions": [
+        {
+         "spouse": {
+          "name": "Marigold Gamgee",
+          "id": null,
+          "note": "Sam's sister"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "name": "Rose Cotton",
+       "id": "person:rose-cotton",
+       "note": "Wife of Samwise"
+      },
+      {
+       "name": "Wilcome Cotton",
+       "id": null,
+       "note": "called Jolly"
+      },
+      {
+       "name": "Bowman Cotton",
+       "id": null,
+       "note": "called Nick"
+      },
+      {
+       "name": "Carl Cotton",
+       "id": null,
+       "note": "called Nibs"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -9,16 +9,17 @@
  ],
  "confidence": "high",
  "notes": [
-  "Gil-galad is Fingon's son in the published Silmarillion; later texts make him a son of Orodreth.",
-  "Amrod and Amras are twins; Maedhros through Curufin follow the published table order.",
-  "Celebrimbor's mother is not named in the published texts, so the spouse of Curufin is left blank."
+  "Gil-galad is Fingon's son in the published Silmarillion; later writings make him a son of Orodreth.",
+  "The published Silmarillion makes Orodreth a son of Finarfin; later writings make him a son of Angrod.",
+  "Anairë, Fingolfin's wife, is named only in later writings, not in the published Silmarillion.",
+  "Amrod and Amras are twins; the seven sons follow the order of the published Silmarillion.",
+  "Celebrimbor's mother is not named in the published texts."
  ],
  "roots": [
   {
    "name": "Finwë",
    "id": "person:finwe",
    "note": "First King of the Noldor",
-   "dates": "died Y.T. 1495",
    "unions": [
     {
      "spouse": {
@@ -108,7 +109,7 @@
          "spouse": {
           "name": "Anairë",
           "id": null,
-          "note": "wife of Fingolfin"
+          "note": "wife of Fingolfin, stayed in Aman"
          },
          "children": [
           {
@@ -153,7 +154,7 @@
           {
            "name": "Aredhel",
            "id": "person:aredhel",
-           "note": "the White Lady of Gondolin",
+           "note": "the White Lady of the Noldor",
            "unions": [
             {
              "spouse": {
@@ -202,7 +203,7 @@
              "children": [
               {
                "name": "Finduilas",
-               "id": null,
+               "id": "person:finduilas",
                "note": "daughter of Orodreth"
               }
              ]
@@ -245,7 +246,8 @@
                  },
                  "children": []
                 }
-               ]
+               ],
+               "tree": "tree:half-elven"
               }
              ]
             }

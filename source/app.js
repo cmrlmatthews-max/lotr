@@ -6,6 +6,9 @@ import { LineMaterial } from 'three/examples/jsm/lines/LineMaterial.js';
 import { LineSegments2 } from 'three/examples/jsm/lines/LineSegments2.js';
 import { LineSegmentsGeometry } from 'three/examples/jsm/lines/LineSegmentsGeometry.js';
 import { initChat } from './chat.js';
+import { initTimeline } from './timeline.js';
+import { initTour } from './tour.js';
+import { initTrees } from './trees.js';
 
 const $ = (s, el = document) => el.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -575,14 +578,18 @@ function spline(P) {
   }
   out.push(pts[pts.length - 1]); return out;
 }
-function startJourney(id) {
-  const it = ITEMS[id]; if (!it || !it.stages || it.stages.length < 2) return;
-  if (MODE) MODE.stop(); stopJourney(true); showBarPart('journey');
+function journeyPath(it) {   // the drawn path of a journey: points in km, the length up to each point, and the point index of each stage
   const raw = it.path && it.path.length > 3 ? it.path : spline(it.stages.map(s => [s.x, s.y]));
   const pts = densify(raw, 1.5).map(p => [clamp(p[0], 1, W - 1), clamp(p[1], 1, H - 1)]); const cum = [0];
   for (let i = 1; i < pts.length; i++) cum.push(cum[i - 1] + Math.hypot(pts[i][0] - pts[i - 1][0], pts[i][1] - pts[i - 1][1]));
   let last = 0; const sp = it.stages.map(s => { let bi = last, bd = 1e9; for (let i = last; i < pts.length; i++) { const d = Math.hypot(pts[i][0] - s.x, pts[i][1] - s.y); if (d < bd) { bd = d; bi = i; } } last = bi; return bi; });
   sp[0] = 0; sp[sp.length - 1] = pts.length - 1;
+  return { pts, cum, sp };
+}
+function startJourney(id) {
+  const it = ITEMS[id]; if (!it || !it.stages || it.stages.length < 2) return;
+  if (MODE) MODE.stop(); stopJourney(true); showBarPart('journey');
+  const { pts, cum, sp } = journeyPath(it);
   J = { it, pts, cum, total: cum[cum.length - 1], sp, i: 0, k: 0, playing: false, stage: 0, quiet: true };
   J.ghost = makeLine(pts, 0x8e2f1f, 2.2, { dash: [1, 0.8], opacity: 0.6, order: 3, lift: 0.09 });
   J.done = makeLine(pts, 0xb3261a, 4, { opacity: 0.95, order: 4, lift: 0.1 }); J.done.geometry.instanceCount = 0;
@@ -985,7 +992,7 @@ function resumeMode() { if (!MODE || !MODE.suspended) return; MODE.suspended = f
 const MOD = {
   THREE, scene, camera, renderer, controls, canvas, terrain, D, ITEMS, S, hooks, params, bar, card,
   $, esc, clamp, tryRun, say, kbify, hAt, wx, wz, project, densify, spline, makeLine, dropLine, TYPE_NAME,
-  flyTo, select, closeCard, setHighlight, setLand, home, openMode, closeMode, PHONE0,
+  flyTo, select, closeCard, setHighlight, setLand, home, openMode, closeMode, PHONE0, journeyPath, startJourney, stopJourney, isLore,
   get LAND() { return LAND; }, get W() { return W; }, get H() { return H; }, get EX() { return EX; }, get VF() { return VF; },
   get PHONE() { return PHONE; }, get LANDSCAPE() { return LANDSCAPE; }, get RM() { return RM; }, get vw() { return vw; }, get vh() { return vh; },
   get J() { return J; }, get MODE() { return MODE; }, get tween() { return tween; }, get booting() { return booting; },
@@ -997,6 +1004,9 @@ const MOD = {
   },
 };
 /* MODULES: each module exports init<Name>(MOD) and is started here, before boot() */
+const TIMELINE = initTimeline(MOD);
+const TOUR = initTour(MOD);
+const TREES = initTrees(MOD);
 const CHAT = initChat({ ITEMS, D, S, TYPE_NAME, ROLE_NAME, esc, fold, select, showPlaces, landId: () => (LAND ? LAND.id : null), onLayout: () => { dirty = true; } });
-window.__api = { MOD, get MODE() { return MODE; }, get RM() { return RM; }, get tween() { return tween; }, syncUrl, finishTween, S, ITEMS, D, CHAT, showPlaces, setSnap, showHint, get PHONE() { return PHONE; }, get VF() { return VF; }, setLand, get LAND() { return LAND; }, select, flyTo, startJourney, stopJourney, setPlaying, gotoStage, home, get J() { return J; }, camera, controls, labels };
+window.__api = { MOD, TIMELINE, TOUR, TREES, get MODE() { return MODE; }, get RM() { return RM; }, get tween() { return tween; }, syncUrl, finishTween, S, ITEMS, D, CHAT, showPlaces, setSnap, showHint, get PHONE() { return PHONE; }, get VF() { return VF; }, setLand, get LAND() { return LAND; }, select, flyTo, startJourney, stopJourney, setPlaying, gotoStage, home, get J() { return J; }, camera, controls, labels };
 boot().catch(e => { document.body.classList.add('ready'); $('#loading').textContent = 'The map did not load: ' + e.message; console.error(e); });

@@ -7,11 +7,11 @@
   "The Lord of the Rings, Appendix A (III): Durin's Folk",
   "The Hobbit"
  ],
- "confidence": "medium",
+ "confidence": "high",
  "notes": [
-  "Four generations from Thorin I to Náin II are grouped in a gap node, since only some have cards.",
-  "Durin the Deathless is said to return as each later Durin; those kings are not listed.",
-  "Borin is shown as Dáin I's brother, which places Balin, Dwalin, Óin, Glóin and Gimli as kin of the royal line."
+  "Thorin I, Glóin, Óin and Náin II have no cards and are grouped in one gap node.",
+  "Durin the Deathless was held to return as later kings named Durin; Durin VII is not shown.",
+  "Appendix A makes Borin a younger son of Náin II, so Balin, Dwalin, Óin, Glóin and Gimli are kin of the kings."
  ],
  "roots": [
   {
@@ -23,9 +23,9 @@
      "spouse": null,
      "children": [
       {
-       "name": "Heirs bearing the name Durin",
+       "name": "Kings of Durin's line",
        "id": null,
-       "note": "Durin II to Durin V",
+       "note": "many generations, including Durin II to V",
        "gap": true,
        "unions": [
         {
@@ -69,7 +69,7 @@
                           {
                            "name": "Dáin I",
                            "id": null,
-                           "note": "King of Durin's Folk, slain by dragons",
+                           "note": "King, slain by a cold-drake",
                            "dates": "died T.A. 2589",
                            "unions": [
                             {
@@ -100,7 +100,8 @@
                                       {
                                        "name": "Frerin",
                                        "id": "person:frerin",
-                                       "note": "Slain at Azanulbizar"
+                                       "note": "Slain at Azanulbizar",
+                                       "dates": "died T.A. 2799"
                                       },
                                       {
                                        "name": "Dís",
@@ -187,7 +188,7 @@
                           {
                            "name": "Borin",
                            "id": null,
-                           "note": "Brother of Dáin I",
+                           "note": "Younger son of Náin II",
                            "unions": [
                             {
                              "spouse": null,
@@ -219,7 +220,9 @@
                                       }
                                      ]
                                     }
-                                   ]
+                                   ],
+                                   "note": "Slain at Azanulbizar",
+                                   "dates": "died T.A. 2799"
                                   },
                                   {
                                    "name": "Gróin",
@@ -256,7 +259,8 @@
                                   }
                                  ]
                                 }
-                               ]
+                               ],
+                               "note": "Son of Borin"
                               }
                              ]
                             }

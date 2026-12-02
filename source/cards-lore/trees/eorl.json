@@ -9,10 +9,10 @@
  ],
  "confidence": "high",
  "notes": [
-  "Fréaláf Hildeson, Helm's nephew through his sister Hild, begins the second line after Helm's sons died.",
-  "Brego's son Baldor died entering the Paths of the Dead, so Aldor became king.",
-  "Elfwine is named in Appendix A as Éomer's son and heir.",
-  "Helm's sons Háleth and Háma are named in Appendix A; the Háma of Edoras is a different man."
+  "Fréaláf Hildeson, son of Helm's sister Hild, began the second line after Helm and his sons died.",
+  "Brego's elder son Baldor was lost on the Paths of the Dead, so the younger son Aldor became king.",
+  "Thengel also had daughters older than Théodwyn; they are not named and are left out.",
+  "Helm's sons Haleth and Háma are not Háma the doorward of Théoden, who has the Háma card."
  ],
  "roots": [
   {
@@ -80,7 +80,7 @@
                               {
                                "name": "Gram",
                                "id": null,
-                               "note": "Eighth King, slain by Dunlendings",
+                               "note": "Eighth King, father of Helm",
                                "dates": "died T.A. 2741",
                                "unions": [
                                 {
@@ -96,14 +96,14 @@
                                      "spouse": null,
                                      "children": [
                                       {
-                                       "name": "Háleth",
+                                       "name": "Haleth",
                                        "id": null,
-                                       "note": "Son of Helm, died in the Long Winter"
+                                       "note": "Helm's elder son, fell defending Edoras"
                                       },
                                       {
                                        "name": "Háma",
                                        "id": null,
-                                       "note": "Son of Helm, died in the Long Winter"
+                                       "note": "Helm's younger son, lost in the Long Winter"
                                       }
                                      ]
                                     }
@@ -136,7 +136,7 @@
                                               {
                                                "name": "Walda",
                                                "id": null,
-                                               "note": "Twelfth King, slain by hillmen",
+                                               "note": "Twelfth King, slain by Orcs",
                                                "unions": [
                                                 {
                                                  "spouse": null,
@@ -203,8 +203,7 @@
                                                                   {
                                                                    "name": "Théodwyn",
                                                                    "id": null,
-                                                                   "note": "Sister of Théoden",
-                                                                   "dates": "died T.A. 3014",
+                                                                   "note": "Youngest child of Thengel",
                                                                    "unions": [
                                                                     {
                                                                      "spouse": {
@@ -222,13 +221,13 @@
                                                                          "spouse": {
                                                                           "name": "Lothíriel",
                                                                           "id": null,
-                                                                          "note": "of Dol Amroth"
+                                                                          "note": "daughter of Imrahil of Dol Amroth"
                                                                          },
                                                                          "children": [
                                                                           {
                                                                            "name": "Elfwine",
                                                                            "id": null,
-                                                                           "note": "The Fair, nineteenth King"
+                                                                           "note": "The Fair, Éomer's son and heir"
                                                                           }
                                                                          ]
                                                                         }

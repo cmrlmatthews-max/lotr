@@ -8,11 +8,12 @@
   "The Silmarillion, Akallabêth",
   "The Lord of the Rings, Appendix A"
  ],
- "confidence": "medium",
+ "confidence": "high",
  "notes": [
-  "Unfinished Tales names every Lord of Andúnië; the run between Valandil and Amandil is summarised as a gap.",
-  "Ar-Pharazôn, nephew of Tar-Palantir through Gimilkhâd, married his cousin Tar-Míriel and took the sceptre by force.",
-  "Dates and the exact order of the middle rulers follow Unfinished Tales; the Akallabêth lists fewer names."
+  "Unfinished Tales does not name every Lord of Andúnië, so the lords after Valandil are a gap.",
+  "Ar-Pharazôn, son of Gimilkhâd, forced his cousin Tar-Míriel to wed him and took the sceptre.",
+  "The fourteen rulers in the gap did not always pass the sceptre from parent to child.",
+  "Vardamir Nólimon is counted as second king though he passed the sceptre at once to his son."
  ],
  "roots": [
   {
@@ -25,9 +26,9 @@
      "spouse": null,
      "children": [
       {
-       "name": "Tar-Vardamir",
+       "name": "Vardamir Nólimon",
        "id": null,
-       "note": "Second King of Númenor",
+       "note": "Second King, gave the sceptre to his son",
        "unions": [
         {
          "spouse": null,
@@ -54,7 +55,11 @@
                    "note": "Eldest child of Tar-Elendil",
                    "unions": [
                     {
-                     "spouse": null,
+                     "spouse": {
+                      "name": "Elatan of Andúnië",
+                      "id": null,
+                      "note": "her husband"
+                     },
                      "children": [
                       {
                        "name": "Valandil",
@@ -67,7 +72,7 @@
                           {
                            "name": "Lords of Andúnië",
                            "id": null,
-                           "note": "after Valandil, down to Amandil",
+                           "note": "later lords between Valandil and Amandil",
                            "gap": true,
                            "unions": [
                             {
@@ -155,7 +160,7 @@
                              },
                              "children": [
                               {
-                               "name": "Rulers of Númenor",
+                               "name": "Fourteen rulers of Númenor",
                                "id": null,
                                "note": "Tar-Anárion to Ar-Sakalthôr",
                                "gap": true,
@@ -166,7 +171,7 @@
                                   {
                                    "name": "Ar-Gimilzôr",
                                    "id": null,
-                                   "note": "Twenty-third ruler, foe of the Faithful",
+                                   "note": "Twenty-second ruler, foe of the Faithful",
                                    "unions": [
                                     {
                                      "spouse": {
@@ -178,7 +183,7 @@
                                       {
                                        "name": "Tar-Palantir",
                                        "id": "person:tar-palantir",
-                                       "note": "Twenty-fourth ruler, penitent king",
+                                       "note": "Twenty-third ruler, the penitent king",
                                        "unions": [
                                         {
                                          "spouse": null,
@@ -247,7 +252,8 @@
       }
      ]
     }
-   ]
+   ],
+   "tree": "tree:half-elven"
   }
  ]
 }

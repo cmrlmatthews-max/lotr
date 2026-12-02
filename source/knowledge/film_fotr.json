@@ -1,0 +1,680 @@
+{
+ "key": "fotr",
+ "title": "The Fellowship of the Ring",
+ "year": 2001,
+ "edition": "extended",
+ "runtime_s": 12480,
+ "part2_from": 28,
+ "part2_at": 6329,
+ "basis": "lengths",
+ "sum_s": 12480,
+ "sources": [
+  "https://tolkiengateway.net/wiki/User:Pachyderminator/Scene_durations",
+  "https://www.dvdtalk.com/reviews/review/4893"
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "title": "Prologue: One Ring to Rule Them All",
+   "t": 0,
+   "k": "s",
+   "places": [
+    "MT036",
+    "battle:gladden-fields",
+    "NP037"
+   ],
+   "chapters": [
+    "lore:fotr-0-prologue",
+    "lore:fotr-1-02",
+    "lore:fotr-2-02"
+   ],
+   "note": "The history of the Ring: forging, the last alliance against Sauron, Isildur's fall, and Bilbo's chance finding of it."
+  },
+  {
+   "n": 2,
+   "title": "Concerning Hobbits",
+   "t": 456,
+   "k": "s",
+   "ee": "new",
+   "places": [
+    "BU030",
+    "realm:the-shire"
+   ],
+   "chapters": [
+    "lore:fotr-0-prologue"
+   ],
+   "note": "Bilbo begins writing his book at Bag End and describes the life of hobbits in the Shire, then wonders where Frodo is."
+  },
+  {
+   "n": 3,
+   "title": "The Shire",
+   "t": 634,
+   "k": "s",
+   "places": [
+    "TO050",
+    "BU030"
+   ],
+   "chapters": [
+    "lore:fotr-1-01"
+   ],
+   "note": "Gandalf's cart rolls into the Shire, greeting Frodo and delighting children before heading to Bag End."
+  },
+  {
+   "n": 4,
+   "title": "Very Old Friends",
+   "t": 938,
+   "k": "s",
+   "places": [
+    "BU030",
+    "TO050"
+   ],
+   "chapters": [
+    "lore:fotr-1-01"
+   ],
+   "note": "Bilbo and Gandalf talk over tea and pipes while preparations for the great birthday begin."
+  },
+  {
+   "n": 5,
+   "title": "A Long-Expected Party",
+   "t": 1196,
+   "k": "s",
+   "places": [
+    "FI022",
+    "TO050"
+   ],
+   "chapters": [
+    "lore:fotr-1-01"
+   ],
+   "note": "Bilbo's eleventy-first birthday feast with fireworks, games, and a speech that ends in his vanishing."
+  },
+  {
+   "n": 6,
+   "title": "Farewell Dear Bilbo",
+   "t": 1530,
+   "k": "s",
+   "places": [
+    "BU030"
+   ],
+   "chapters": [
+    "lore:fotr-1-01"
+   ],
+   "note": "Bilbo wrestles with leaving his ring behind; Gandalf persuades him, then he departs on his journey."
+  },
+  {
+   "n": 7,
+   "title": "Keep It Secret, Keep It Safe",
+   "t": 1794,
+   "k": "s",
+   "places": [
+    "BU030"
+   ],
+   "chapters": [
+    "lore:fotr-1-01",
+    "lore:fotr-1-02"
+   ],
+   "note": "Gandalf hands Frodo the ring and warns him to guard it, then rides off to seek answers."
+  },
+  {
+   "n": 8,
+   "title": "The Account of Isildur",
+   "t": 1927,
+   "k": "s",
+   "places": [
+    "TO065"
+   ],
+   "chapters": [
+    "lore:fotr-1-02",
+    "lore:fotr-2-02"
+   ],
+   "note": "Gandalf searches ancient records in Gondor and reads Isildur's own record of the ring."
+  },
+  {
+   "n": 9,
+   "title": "At the Green Dragon",
+   "t": 2088,
+   "k": "s",
+   "ee": "new",
+   "places": [
+    "BU004",
+    "TO016"
+   ],
+   "chapters": [
+    "lore:fotr-1-02"
+   ],
+   "note": "At the inn Ted Sandyman and other hobbits scoff at tales of strange folk abroad, and Sam admires Rosie Cotton from afar."
+  },
+  {
+   "n": 10,
+   "title": "The Shadow of the Past",
+   "t": 2174,
+   "k": "s",
+   "places": [
+    "BU030"
+   ],
+   "chapters": [
+    "lore:fotr-1-02"
+   ],
+   "note": "Gandalf tests the ring in the fire, reveals its true nature, and tells Frodo he must leave."
+  },
+  {
+   "n": 11,
+   "title": "The Passing of the Elves",
+   "t": 2699,
+   "k": "s",
+   "ee": "new",
+   "places": [
+    "FO037"
+   ],
+   "chapters": [
+    "lore:fotr-1-03"
+   ],
+   "note": "At night in the woods Frodo and Sam watch a company of Elves pass by on their way to the Havens."
+  },
+  {
+   "n": 12,
+   "title": "Saruman the White",
+   "t": 2799,
+   "k": "s",
+   "places": [
+    "FT017",
+    "BU021"
+   ],
+   "chapters": [
+    "lore:fotr-2-02"
+   ],
+   "note": "Gandalf visits Orthanc and learns that Saruman now serves Sauron; he is imprisoned atop the tower."
+  },
+  {
+   "n": 13,
+   "title": "A Shortcut to Mushrooms",
+   "t": 3075,
+   "k": "s",
+   "places": [
+    "NP001"
+   ],
+   "chapters": [
+    "lore:fotr-1-03",
+    "lore:fotr-1-04"
+   ],
+   "note": "Frodo and Sam collide with Merry and Pippin fleeing Farmer Maggot, then all four hide under a root from a Black Rider."
+  },
+  {
+   "n": 14,
+   "title": "Bucklebury Ferry",
+   "t": 3306,
+   "k": "s",
+   "places": [
+    "NP002"
+   ],
+   "chapters": [
+    "lore:fotr-1-04",
+    "lore:fotr-1-05"
+   ],
+   "note": "Chased to the river, the four hobbits race for the ferry as a Black Rider closes in."
+  },
+  {
+   "n": 15,
+   "title": "At the Sign of the Prancing Pony",
+   "t": 3443,
+   "k": "s",
+   "places": [
+    "BU009",
+    "TO011"
+   ],
+   "chapters": [
+    "lore:fotr-1-09",
+    "lore:fotr-1-10"
+   ],
+   "note": "At the Bree inn they meet Strider; Frodo slips and vanishes, drawing attention to the ring."
+  },
+  {
+   "n": 16,
+   "title": "The Nazgul",
+   "t": 3804,
+   "k": "s",
+   "places": [
+    "TO011",
+    "BU009"
+   ],
+   "chapters": [
+    "lore:fotr-1-10",
+    "lore:fotr-1-11"
+   ],
+   "note": "Strider leads the hobbits away while the Nine stab at their empty beds in the inn."
+  },
+  {
+   "n": 17,
+   "title": "The Midgewater Marshes",
+   "t": 4028,
+   "k": "s",
+   "ee": "longer",
+   "places": [
+    "SW010"
+   ],
+   "chapters": [
+    "lore:fotr-1-11"
+   ],
+   "note": "Strider leads the hobbits through the stinging marshes, and at night he sings softly of Beren and the elf maiden Lúthien."
+  },
+  {
+   "n": 18,
+   "title": "The Spoiling of Isengard",
+   "t": 4125,
+   "k": "s",
+   "places": [
+    "FT017",
+    "BU021"
+   ],
+   "chapters": [
+    "lore:fotr-2-02",
+    "lore:tt-3-04"
+   ],
+   "note": "Saruman watches orcs fell trees and dig below Isengard, raising an army with fire and forges."
+  },
+  {
+   "n": 19,
+   "title": "A Knife in the Dark",
+   "t": 4227,
+   "k": "s",
+   "places": [
+    "HI052",
+    "battle:weathertop-3018"
+   ],
+   "chapters": [
+    "lore:fotr-1-11"
+   ],
+   "note": "On Weathertop the Nazgul attack, and Frodo is badly wounded while Strider fights them with fire."
+  },
+  {
+   "n": 20,
+   "title": "The Caverns of Isengard",
+   "t": 4506,
+   "k": "s",
+   "places": [
+    "FT017"
+   ],
+   "chapters": [
+    "lore:tt-3-04"
+   ],
+   "note": "Saruman breeds the first Uruk-hai underground, as Gandalf's imprisonment and wider events press on."
+  },
+  {
+   "n": 21,
+   "title": "Flight to the Ford",
+   "t": 4657,
+   "k": "s",
+   "ee": "longer",
+   "places": [
+    "NP006",
+    "FJ006",
+    "battle:ford-of-bruinen"
+   ],
+   "chapters": [
+    "lore:fotr-1-12"
+   ],
+   "note": "The company passes the stone trolls of Bilbo, then Arwen carries the failing Frodo to the ford and her flood sweeps away the Riders."
+  },
+  {
+   "n": 22,
+   "title": "Rivendell",
+   "t": 5041,
+   "k": "s",
+   "places": [
+    "TO084"
+   ],
+   "chapters": [
+    "lore:fotr-2-01"
+   ],
+   "note": "Frodo wakes in Rivendell, recovering, and finds Gandalf at his bedside."
+  },
+  {
+   "n": 23,
+   "title": "Many Meetings",
+   "t": 5161,
+   "k": "s",
+   "places": [
+    "TO084"
+   ],
+   "chapters": [
+    "lore:fotr-2-01"
+   ],
+   "note": "Frodo is reunited with Sam, Merry, Pippin and Bilbo, who shows him his book and briefly craves the Ring again."
+  },
+  {
+   "n": 24,
+   "title": "The Fate of the Ring",
+   "t": 5370,
+   "k": "s",
+   "places": [
+    "TO084",
+    "MT036"
+   ],
+   "chapters": [
+    "lore:fotr-2-01",
+    "lore:fotr-2-02"
+   ],
+   "note": "Gandalf and Elrond discuss what to do with the Ring as the council is prepared."
+  },
+  {
+   "n": 25,
+   "title": "The Sword That Was Broken",
+   "t": 5582,
+   "k": "s",
+   "places": [
+    "TO084"
+   ],
+   "chapters": [
+    "lore:fotr-2-02",
+    "lore:rotk-app-aragorn-arwen"
+   ],
+   "note": "Aragorn visits the shards of Narsil and speaks with Boromir about the king's line."
+  },
+  {
+   "n": 26,
+   "title": "The Evenstar",
+   "t": 5741,
+   "k": "s",
+   "places": [
+    "TO084"
+   ],
+   "chapters": [
+    "lore:rotk-app-aragorn-arwen"
+   ],
+   "note": "Arwen offers Aragorn her pendant and urges him to take his destiny, in a quiet private moment."
+  },
+  {
+   "n": 27,
+   "title": "The Council of Elrond",
+   "t": 5839,
+   "k": "s",
+   "ee": "longer",
+   "places": [
+    "TO084"
+   ],
+   "chapters": [
+    "lore:fotr-2-02"
+   ],
+   "note": "Delegates argue over the Ring; Frodo volunteers to carry it, and companions come forward to join him."
+  },
+  {
+   "n": 28,
+   "title": "Gilraen's Memorial",
+   "t": 6329,
+   "k": "s",
+   "ee": "new",
+   "places": [
+    "TO084"
+   ],
+   "chapters": [
+    "lore:rotk-app-aragorn-arwen"
+   ],
+   "note": "Aragorn stands at the memorial of his mother Gilraen, and Elrond reminds him of his lineage and the choice facing him."
+  },
+  {
+   "n": 29,
+   "title": "Bilbo's Gifts",
+   "t": 6404,
+   "k": "s",
+   "places": [
+    "TO084"
+   ],
+   "chapters": [
+    "lore:fotr-2-03"
+   ],
+   "note": "Bilbo gives Frodo his sword and mithril shirt before the Fellowship departs."
+  },
+  {
+   "n": 30,
+   "title": "The Departure of the Fellowship",
+   "t": 6507,
+   "k": "s",
+   "places": [
+    "TO084"
+   ],
+   "chapters": [
+    "lore:fotr-2-03"
+   ],
+   "note": "The nine companions leave Rivendell as Elrond sends them off with a final blessing."
+  },
+  {
+   "n": 31,
+   "title": "The Ring Goes South",
+   "t": 6584,
+   "k": "s",
+   "places": [
+    "realm:eregion",
+    "HI036"
+   ],
+   "chapters": [
+    "lore:fotr-2-03"
+   ],
+   "note": "The company marches through Eregion; crows from Dunland scout overhead and the Fellowship hides."
+  },
+  {
+   "n": 32,
+   "title": "The Pass of Caradhras",
+   "t": 6769,
+   "k": "s",
+   "places": [
+    "MT006"
+   ],
+   "chapters": [
+    "lore:fotr-2-03"
+   ],
+   "note": "Snow blocks the mountain pass, Saruman's voice brings down an avalanche, and they turn toward Moria."
+  },
+  {
+   "n": 33,
+   "title": "Moria",
+   "t": 7055,
+   "k": "s",
+   "ee": "longer",
+   "places": [
+    "DO009",
+    "TO066"
+   ],
+   "chapters": [
+    "lore:fotr-2-04"
+   ],
+   "note": "At the sealed western door, Frodo solves the riddle while a creature in the lake attacks them."
+  },
+  {
+   "n": 34,
+   "title": "A Journey in the Dark",
+   "t": 7440,
+   "k": "s",
+   "ee": "longer",
+   "places": [
+    "TO066",
+    "BU082"
+   ],
+   "chapters": [
+    "lore:fotr-2-04"
+   ],
+   "note": "The Fellowship crosses the dark halls of Moria and sees the scale of the dwarf-city."
+  },
+  {
+   "n": 35,
+   "title": "Balin's Tomb",
+   "t": 7830,
+   "k": "s",
+   "ee": "longer",
+   "places": [
+    "GR001",
+    "BU034"
+   ],
+   "chapters": [
+    "lore:fotr-2-04",
+    "lore:fotr-2-05"
+   ],
+   "note": "They find Balin's tomb, read the record of his fall, and are ambushed by orcs and a cave troll."
+  },
+  {
+   "n": 36,
+   "title": "The Bridge of Khazad-dum",
+   "t": 8394,
+   "k": "s",
+   "places": [
+    "BR003",
+    "battle:mazarbul-khazad-dum"
+   ],
+   "chapters": [
+    "lore:fotr-2-05"
+   ],
+   "note": "Pursued through the mines, they meet a Balrog, and Gandalf holds the bridge and falls into the abyss."
+  },
+  {
+   "n": 37,
+   "title": "Lothlorien",
+   "t": 8975,
+   "k": "s",
+   "places": [
+    "VA004",
+    "FO017",
+    "NP010"
+   ],
+   "chapters": [
+    "lore:fotr-2-06"
+   ],
+   "note": "The grieving company flees Moria into Dimrill Dale and enters the golden wood, where Haldir and his Elves stop them."
+  },
+  {
+   "n": 38,
+   "title": "Caras Galadhon",
+   "t": 9167,
+   "k": "s",
+   "ee": "longer",
+   "places": [
+    "TO018"
+   ],
+   "chapters": [
+    "lore:fotr-2-06",
+    "lore:fotr-2-07"
+   ],
+   "note": "Celeborn and Galadriel receive the Fellowship, and Galadriel quietly tests each member's heart."
+  },
+  {
+   "n": 39,
+   "title": "The Mirror of Galadriel",
+   "t": 9603,
+   "k": "s",
+   "places": [
+    "TO018"
+   ],
+   "chapters": [
+    "lore:fotr-2-07"
+   ],
+   "note": "Galadriel shows Frodo visions in her mirror and refuses the Ring when he offers it."
+  },
+  {
+   "n": 40,
+   "title": "The Fighting Uruk-hai",
+   "t": 9943,
+   "k": "s",
+   "places": [
+    "FT017"
+   ],
+   "chapters": [
+    "lore:tt-3-03"
+   ],
+   "note": "Saruman's Uruk-hai are sent to hunt the Ring, marching out of Isengard in force."
+  },
+  {
+   "n": 41,
+   "title": "Farewell to Lorien",
+   "t": 10044,
+   "k": "s",
+   "ee": "longer",
+   "places": [
+    "FO017",
+    "RI003"
+   ],
+   "chapters": [
+    "lore:fotr-2-08"
+   ],
+   "note": "Galadriel gives each traveler a parting gift, and the company departs in boats."
+  },
+  {
+   "n": 42,
+   "title": "The Great River",
+   "t": 10366,
+   "k": "s",
+   "places": [
+    "RI003",
+    "DO002"
+   ],
+   "chapters": [
+    "lore:fotr-2-09"
+   ],
+   "note": "The boats drift down the Anduin past the Argonath while orcs and Gollum trail them."
+  },
+  {
+   "n": 43,
+   "title": "Parth Galen",
+   "t": 10658,
+   "k": "s",
+   "places": [
+    "FI021",
+    "HI004"
+   ],
+   "chapters": [
+    "lore:fotr-2-10"
+   ],
+   "note": "On the shore, Boromir presses Frodo for the Ring and Frodo realises the danger."
+  },
+  {
+   "n": 44,
+   "title": "The Breaking of the Fellowship",
+   "t": 11045,
+   "k": "s",
+   "places": [
+    "FI021",
+    "battle:parth-galen",
+    "HI004"
+   ],
+   "chapters": [
+    "lore:fotr-2-10",
+    "lore:tt-3-01"
+   ],
+   "note": "Uruk-hai attack, Merry and Pippin are taken, and Frodo decides to go on alone."
+  },
+  {
+   "n": 45,
+   "title": "The Departure of Boromir",
+   "t": 11480,
+   "k": "s",
+   "places": [
+    "HI004"
+   ],
+   "chapters": [
+    "lore:tt-3-01"
+   ],
+   "note": "Boromir, fatally wounded defending the hobbits, confesses to Aragorn, who promises to protect Gondor."
+  },
+  {
+   "n": 46,
+   "title": "The Road Goes Ever On",
+   "t": 11642,
+   "k": "s",
+   "places": [
+    "HI004",
+    "LA013",
+    "HI022"
+   ],
+   "chapters": [
+    "lore:fotr-2-10",
+    "lore:tt-3-01"
+   ],
+   "note": "Frodo and Sam cross the river and leave toward Mordor while the others set out to pursue."
+  },
+  {
+   "n": 47,
+   "title": "Credits",
+   "t": 12020,
+   "k": "s",
+   "places": [],
+   "chapters": [],
+   "note": "The end credits roll over music and artwork."
+  }
+ ]
+}

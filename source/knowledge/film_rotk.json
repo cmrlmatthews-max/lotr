@@ -1,0 +1,1057 @@
+{
+ "key": "rotk",
+ "title": "The Return of the King",
+ "year": 2003,
+ "edition": "extended",
+ "runtime_s": 15801,
+ "part2_from": 37,
+ "part2_at": 7663,
+ "basis": "anchors",
+ "sources": [
+  "https://tolkiengateway.net/wiki/User:GondolinFan/LOTR_Film_Trilogy_Scene_Infoboxes",
+  "https://tolkiengateway.net/wiki/The_Lord_of_the_Rings:_The_Return_of_the_King_(extended_edition)",
+  "https://mail.dvdcompare.net/comparisons/film.php?fid=15987",
+  "https://www.movie-censorship.com/report.php?ID=1902",
+  "https://www.movie-censorship.com/report.php?ID=1904"
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "title": "The Finding of the Ring",
+   "t": 238,
+   "k": "i",
+   "ee": "longer",
+   "places": [
+    "SW006",
+    "NP037",
+    "NP032"
+   ],
+   "chapters": [
+    "lore:fotr-1-02"
+   ],
+   "note": "Sméagol and Déagol fish by the river; Sméagol murders his friend for the Ring and begins his long decline into Gollum."
+  },
+  {
+   "n": 2,
+   "title": "Journey to the Cross-roads",
+   "t": null,
+   "places": [
+    "NP032"
+   ],
+   "chapters": [
+    "lore:tt-4-07"
+   ],
+   "note": "In Ithilien Frodo wakes from a dark dream, Sam rations their food, and Gollum leads them on toward the borders of Mordor."
+  },
+  {
+   "n": 3,
+   "title": "The Road to Isengard",
+   "t": 600,
+   "k": "i",
+   "ee": "longer",
+   "places": [
+    "VA014",
+    "FT017"
+   ],
+   "chapters": [
+    "lore:tt-3-08",
+    "lore:tt-3-09"
+   ],
+   "note": "Gandalf, Aragorn and the rescued party ride to flooded Isengard, where they reunite with Merry and Pippin amid the ruins."
+  },
+  {
+   "n": 4,
+   "title": "The Voice of Saruman",
+   "t": 700,
+   "k": "s",
+   "ee": "new",
+   "places": [
+    "BU021",
+    "FT017"
+   ],
+   "chapters": [
+    "lore:tt-3-10",
+    "lore:rotk-6-08"
+   ],
+   "note": "Saruman is confronted at Orthanc, loses his staff and is slain by Wormtongue, then falls onto the spikes below."
+  },
+  {
+   "n": 5,
+   "title": "Return to Edoras",
+   "t": 1120,
+   "k": "i",
+   "ee": "longer",
+   "places": [
+    "BU070",
+    "TO029"
+   ],
+   "chapters": [],
+   "invented": true,
+   "note": "At a victory feast in Meduseld, Legolas and Gimli hold a drinking contest and Gandalf tells Aragorn that Frodo still lives."
+  },
+  {
+   "n": 6,
+   "title": "Gollum's Villainy",
+   "t": null,
+   "places": [
+    "NP032"
+   ],
+   "chapters": [
+    "lore:tt-4-02"
+   ],
+   "note": "At night Sam overhears Gollum plotting to have someone else kill the hobbits and take the Ring, and strikes him."
+  },
+  {
+   "n": 7,
+   "title": "Éowyn's Dream",
+   "t": 1621,
+   "k": "i",
+   "places": [
+    "BU070"
+   ],
+   "chapters": [
+    "lore:rotk-6-05"
+   ],
+   "note": "At night Aragorn finds Éowyn asleep in the hall; she wakes and tells of a dream of a great wave over green lands."
+  },
+  {
+   "n": 8,
+   "title": "The Palantír",
+   "t": 2182,
+   "k": "i",
+   "ee": "longer",
+   "places": [
+    "TO029"
+   ],
+   "chapters": [
+    "lore:tt-3-11"
+   ],
+   "note": "Pippin, drawn to the seeing stone, is tormented by Sauron's vision as Gandalf rescues him and learns of Gondor's target."
+  },
+  {
+   "n": 9,
+   "title": "Arwen's Vision",
+   "t": null,
+   "places": [
+    "TO084"
+   ],
+   "chapters": [
+    "lore:rotk-app-aragorn-arwen"
+   ],
+   "note": "Leaving for the Havens, Arwen sees a vision of her son with Aragorn and returns to Rivendell to defy Elrond."
+  },
+  {
+   "n": 10,
+   "title": "The Reforging of Narsil",
+   "t": null,
+   "places": [
+    "TO084"
+   ],
+   "chapters": [
+    "lore:fotr-2-03",
+    "lore:rotk-app-aragorn-arwen"
+   ],
+   "note": "Arwen, failing as Sauron grows stronger, persuades Elrond to have the shards of Narsil reforged by the Elven smiths."
+  },
+  {
+   "n": 11,
+   "title": "Minas Tirith",
+   "t": 2747,
+   "k": "i",
+   "ee": "longer",
+   "places": [
+    "TO065",
+    "BU026"
+   ],
+   "chapters": [
+    "lore:rotk-5-01"
+   ],
+   "note": "Gandalf and Pippin reach the great white city, where Pippin first sees its rising levels and meets the Steward Denethor."
+  },
+  {
+   "n": 12,
+   "title": "The Decline of Gondor",
+   "t": 2873,
+   "k": "s",
+   "ee": "new",
+   "places": [
+    "TO065",
+    "BU026"
+   ],
+   "chapters": [
+    "lore:rotk-5-01"
+   ],
+   "note": "On the city walls Gandalf tells Pippin of the dead White Tree and of Denethor, and shows him the dark cloud from Mordor."
+  },
+  {
+   "n": 13,
+   "title": "Cross-roads of the Fallen King",
+   "t": null,
+   "places": [
+    "NP027"
+   ],
+   "chapters": [
+    "lore:tt-4-07"
+   ],
+   "note": "Frodo and Sam see the toppled statue, now crowned with a flowering wreath, and take heart from a glimmer of light."
+  },
+  {
+   "n": 14,
+   "title": "The Deep Breath Before the Plunge",
+   "t": 3141,
+   "k": "i",
+   "ee": "longer",
+   "places": [
+    "TO065"
+   ],
+   "chapters": [
+    "lore:rotk-5-01"
+   ],
+   "note": "At night Gandalf and Pippin look east toward Mordor from the city and speak quietly of the war about to begin."
+  },
+  {
+   "n": 15,
+   "title": "Minas Morgul",
+   "t": null,
+   "places": [
+    "TO064",
+    "VA013"
+   ],
+   "chapters": [
+    "lore:tt-4-08"
+   ],
+   "note": "The Nazgûl lead out the Morgul army from the glowing tower as Frodo, in a trance, walks toward the gate."
+  },
+  {
+   "n": 16,
+   "title": "Sam's Warning",
+   "t": null,
+   "places": [
+    "RD040",
+    "VA013"
+   ],
+   "chapters": [
+    "lore:tt-4-08"
+   ],
+   "note": "Climbing the stairs above the Morgul vale, Sam asks Gollum what lies in the tunnel ahead and threatens him."
+  },
+  {
+   "n": 17,
+   "title": "Pippin's Task",
+   "t": null,
+   "places": [
+    "TO065"
+   ],
+   "chapters": [
+    "lore:rotk-5-01"
+   ],
+   "note": "Denethor refuses to call for aid, so Gandalf gives Pippin the secret task of lighting the beacon above the city."
+  },
+  {
+   "n": 18,
+   "title": "Osgiliath Invaded",
+   "t": 3651,
+   "k": "i",
+   "ee": "longer",
+   "places": [
+    "TO078"
+   ],
+   "chapters": [
+    "lore:rotk-5-04"
+   ],
+   "note": "Orcs cross the river in boats and overrun Osgiliath, and Faramir and his men are driven from the ruins."
+  },
+  {
+   "n": 19,
+   "title": "The Lighting of the Beacons",
+   "t": null,
+   "places": [
+    "TO065",
+    "BU085_66",
+    "BU085_54"
+   ],
+   "chapters": [
+    "lore:rotk-5-01"
+   ],
+   "note": "Pippin lights the beacon of Minas Tirith, and fires flare across the mountains to summon Rohan to war."
+  },
+  {
+   "n": 20,
+   "title": "Théoden's Decision",
+   "t": null,
+   "ee": "longer",
+   "places": [
+    "TO029",
+    "BU070"
+   ],
+   "chapters": [
+    "lore:rotk-5-03"
+   ],
+   "note": "Aragorn urges Théoden to answer the beacons; the king hesitates, then resolves to ride to Gondor's aid."
+  },
+  {
+   "n": 21,
+   "title": "The Fall of Osgiliath",
+   "t": null,
+   "ee": "longer",
+   "places": [
+    "TO078",
+    "FI024"
+   ],
+   "chapters": [
+    "lore:rotk-5-04"
+   ],
+   "note": "Faramir abandons Osgiliath and his riders flee across the fields under the Nazgûl until Gandalf drives them off with light."
+  },
+  {
+   "n": 22,
+   "title": "The Wizard's Pupil",
+   "t": null,
+   "ee": "new",
+   "places": [
+    "TO065",
+    "BU026"
+   ],
+   "chapters": [
+    "lore:rotk-5-04"
+   ],
+   "note": "Faramir reports meeting Frodo, and Denethor scorns him as the pupil of a wizard for letting the Ring go."
+  },
+  {
+   "n": 23,
+   "title": "The Stairs of Cirith Ungol",
+   "t": null,
+   "places": [
+    "RD043",
+    "VA034"
+   ],
+   "chapters": [
+    "lore:tt-4-08"
+   ],
+   "note": "Gollum leads Frodo and Sam up the long stair toward the hidden pass above Minas Morgul."
+  },
+  {
+   "n": 24,
+   "title": "\"Courage Is the Best Defense\"",
+   "t": null,
+   "places": [
+    "TO065"
+   ],
+   "chapters": [
+    "lore:rotk-5-04"
+   ],
+   "note": "In the city Gandalf and Pippin speak of the slim hope left for Frodo and Sam as the war draws near."
+  },
+  {
+   "n": 25,
+   "title": "Peregrin of the Tower Guard",
+   "t": null,
+   "ee": "new",
+   "places": [
+    "TO065",
+    "BU026"
+   ],
+   "chapters": [
+    "lore:rotk-5-01",
+    "lore:rotk-5-04"
+   ],
+   "note": "Pippin in his new livery wonders what a hobbit can offer; Faramir comforts him and says the uniform was once his."
+  },
+  {
+   "n": 26,
+   "title": "Allegiance to Denethor",
+   "t": null,
+   "places": [
+    "TO065",
+    "BU026"
+   ],
+   "chapters": [
+    "lore:rotk-5-04"
+   ],
+   "note": "Denethor scorns Faramir and orders him to retake Osgiliath, and Faramir accepts the hopeless task to please his father."
+  },
+  {
+   "n": 27,
+   "title": "The Parting of Sam and Frodo",
+   "t": null,
+   "places": [
+    "RD043",
+    "VA034"
+   ],
+   "chapters": [
+    "lore:tt-4-08"
+   ],
+   "note": "Gollum's lies and the Ring's pull drive Frodo to send Sam away, leaving him alone with the treacherous guide."
+  },
+  {
+   "n": 28,
+   "title": "The Sacrifice of Faramir",
+   "t": null,
+   "places": [
+    "FI024",
+    "TO065"
+   ],
+   "chapters": [
+    "lore:rotk-5-04"
+   ],
+   "note": "Faramir leads a hopeless charge across the fields toward Osgiliath while Pippin sings for Denethor at his meal."
+  },
+  {
+   "n": 29,
+   "title": "Marshalling at Dunharrow",
+   "t": null,
+   "ee": "longer",
+   "places": [
+    "FT009",
+    "VA008"
+   ],
+   "chapters": [
+    "lore:rotk-5-03"
+   ],
+   "note": "The riders of Rohan gather at the mountain refuge, where Aragorn learns he must take a darker road to Gondor."
+  },
+  {
+   "n": 30,
+   "title": "Andúril - Flame of the West",
+   "t": null,
+   "places": [
+    "FT009"
+   ],
+   "chapters": [
+    "lore:rotk-5-02"
+   ],
+   "note": "Elrond's gift arrives and Aragorn takes up the reforged sword, preparing to claim the Paths of the Dead."
+  },
+  {
+   "n": 31,
+   "title": "Aragorn Takes the Paths of the Dead",
+   "t": null,
+   "ee": "longer",
+   "places": [
+    "FT009",
+    "FO006"
+   ],
+   "chapters": [
+    "lore:rotk-5-02"
+   ],
+   "note": "Aragorn, Legolas and Gimli enter the cursed mountain road to summon the oathbreakers."
+  },
+  {
+   "n": 32,
+   "title": "\"No More Despair\"",
+   "t": null,
+   "places": [
+    "FT009"
+   ],
+   "chapters": [
+    "lore:rotk-5-03"
+   ],
+   "note": "Théoden urges his weary riders onward and moves to ride out of Dunharrow toward Gondor in hope."
+  },
+  {
+   "n": 33,
+   "title": "Dwimorberg - The Haunted Mountain",
+   "t": 6455,
+   "k": "i",
+   "ee": "longer",
+   "places": [
+    "NP020",
+    "VA005"
+   ],
+   "chapters": [
+    "lore:rotk-5-02"
+   ],
+   "note": "The company reaches the haunted mountain's dark entrance, where Gimli, Legolas and Aragorn face the ghostly threshold."
+  },
+  {
+   "n": 34,
+   "title": "The Muster of Rohan",
+   "t": null,
+   "places": [
+    "FT009",
+    "VA008"
+   ],
+   "chapters": [
+    "lore:rotk-5-03"
+   ],
+   "note": "Riders from across Rohan assemble to follow Théoden, a large host riding forth beneath his banner."
+  },
+  {
+   "n": 35,
+   "title": "The Paths of the Dead",
+   "t": 6663,
+   "k": "i",
+   "ee": "longer",
+   "places": [
+    "VA040",
+    "FO006"
+   ],
+   "chapters": [
+    "lore:rotk-5-02"
+   ],
+   "note": "Within the dark tunnels the three travelers find a spectral army and a skull-strewn cave, with a ghostly king awaiting."
+  },
+  {
+   "n": 36,
+   "title": "The Siege of Gondor",
+   "t": 7157,
+   "k": "i",
+   "ee": "longer",
+   "places": [
+    "TO065",
+    "FI024"
+   ],
+   "chapters": [
+    "lore:rotk-5-04"
+   ],
+   "note": "The Dark Lord's host surrounds the city; Gandalf, Pippin and the defenders watch the first assault begin."
+  },
+  {
+   "n": 37,
+   "title": "The Corsairs of Umbar",
+   "t": 7663,
+   "k": "s",
+   "ee": "new",
+   "places": [
+    "TO081",
+    "battle:pelargir"
+   ],
+   "chapters": [
+    "lore:rotk-5-09"
+   ],
+   "note": "The Army of the Dead overwhelms the corsair ships at Pelargir as Aragorn commands them to fight for him."
+  },
+  {
+   "n": 38,
+   "title": "Shelob's Lair",
+   "t": null,
+   "places": [
+    "CA013",
+    "VA034"
+   ],
+   "chapters": [
+    "lore:tt-4-09"
+   ],
+   "note": "Gollum leads Frodo through the tunnel into the spider's den, where Shelob stalks the hobbits."
+  },
+  {
+   "n": 39,
+   "title": "Merry's Simple Courage",
+   "t": 8271,
+   "k": "i",
+   "ee": "new",
+   "places": [
+    "realm:anorien"
+   ],
+   "chapters": [
+    "lore:rotk-5-05"
+   ],
+   "note": "Scouts report that the city is surrounded, and Éowyn encourages Merry, who says he only wants to help his friends."
+  },
+  {
+   "n": 40,
+   "title": "Grond - The Hammer of the Underworld",
+   "t": null,
+   "places": [
+    "TO065",
+    "DO030"
+   ],
+   "chapters": [
+    "lore:rotk-5-04"
+   ],
+   "note": "Orcs haul the great wolf-headed ram Grond to the Great Gate while Gandalf rallies the soldiers on the walls."
+  },
+  {
+   "n": 41,
+   "title": "The Tomb of the Stewards",
+   "t": 8418,
+   "k": "i",
+   "ee": "new",
+   "places": [
+    "GR013",
+    "RD031",
+    "TO065"
+   ],
+   "chapters": [
+    "lore:rotk-5-04",
+    "lore:rotk-5-07"
+   ],
+   "note": "Denethor carries his wounded son to the tombs of the Stewards, believing Faramir dead, while Pippin appeals to Gandalf."
+  },
+  {
+   "n": 42,
+   "title": "Breaking the Gate of Gondor",
+   "t": null,
+   "places": [
+    "DO030",
+    "TO065"
+   ],
+   "chapters": [
+    "lore:rotk-5-04"
+   ],
+   "note": "The ram Grond splits the great gate and the orcs pour into the city's lower circles."
+  },
+  {
+   "n": 43,
+   "title": "The Choices of Master Samwise",
+   "t": null,
+   "places": [
+    "CA013",
+    "VA034"
+   ],
+   "chapters": [
+    "lore:tt-4-09",
+    "lore:tt-4-10"
+   ],
+   "note": "Sam fights Shelob with the phial and Sting, then, believing Frodo dead, takes the Ring as Orcs carry his master away."
+  },
+  {
+   "n": 44,
+   "title": "Denethor's Madness",
+   "t": null,
+   "places": [
+    "TO065",
+    "BU026"
+   ],
+   "chapters": [
+    "lore:rotk-5-07"
+   ],
+   "note": "Denethor spirals into despair, ordering Faramir burned alongside him on a pyre as the city burns."
+  },
+  {
+   "n": 45,
+   "title": "The Witch King's Hour",
+   "t": 9069,
+   "k": "i",
+   "ee": "new",
+   "places": [
+    "TO065"
+   ],
+   "chapters": [
+    "lore:rotk-5-04"
+   ],
+   "note": "As Gandalf rides to save Faramir, the Witch-king on his winged beast shatters his staff before the horns of Rohan sound."
+  },
+  {
+   "n": 46,
+   "title": "The Ride of the Rohirrim",
+   "t": null,
+   "places": [
+    "WA006",
+    "FI024"
+   ],
+   "chapters": [
+    "lore:rotk-5-05"
+   ],
+   "note": "Théoden rallies his riders on the plain before Minas Tirith, and the Rohirrim charge down upon Mordor's army."
+  },
+  {
+   "n": 47,
+   "title": "The Pyre of Denethor",
+   "t": 9443,
+   "k": "i",
+   "ee": "longer",
+   "places": [
+    "RD031",
+    "GR013"
+   ],
+   "chapters": [
+    "lore:rotk-5-07"
+   ],
+   "note": "Gandalf and Pippin pull Faramir from the pyre, and the burning Denethor runs to the edge of the citadel and falls."
+  },
+  {
+   "n": 48,
+   "title": "The Battle of the Pelennor Fields",
+   "t": 9635,
+   "k": "i",
+   "ee": "longer",
+   "places": [
+    "FI024",
+    "battle:pelennor"
+   ],
+   "chapters": [
+    "lore:rotk-5-06"
+   ],
+   "note": "The Rohirrim sweep down upon the orcs and oliphaunts before the city, and the battle turns bloody."
+  },
+  {
+   "n": 49,
+   "title": "\"A Far Green Country\"",
+   "t": null,
+   "places": [
+    "TO065"
+   ],
+   "chapters": [
+    "lore:rotk-6-09"
+   ],
+   "note": "As the enemy breaks into the city, Gandalf comforts the frightened Pippin with a vision of what lies beyond death."
+  },
+  {
+   "n": 50,
+   "title": "The Nazgûl and His Prey",
+   "t": null,
+   "places": [
+    "FI024"
+   ],
+   "chapters": [
+    "lore:rotk-5-06"
+   ],
+   "note": "The Witch-king swoops on the fallen king on his winged beast, as Éowyn takes a stand beside her uncle."
+  },
+  {
+   "n": 51,
+   "title": "The Black Ships",
+   "t": null,
+   "places": [
+    "FI024",
+    "TO045"
+   ],
+   "chapters": [
+    "lore:rotk-5-06"
+   ],
+   "note": "Mordor's reinforcements arrive on black ships, seeming to doom the defenders, until Aragorn commands the ghost army."
+  },
+  {
+   "n": 52,
+   "title": "Shieldmaiden of Rohan",
+   "t": null,
+   "places": [
+    "FI024"
+   ],
+   "chapters": [
+    "lore:rotk-5-06"
+   ],
+   "note": "Éowyn slays the Witch-king with Merry's help, revealing herself as a woman of Rohan."
+  },
+  {
+   "n": 53,
+   "title": "Victory at Minas Tirith",
+   "t": null,
+   "ee": "longer",
+   "places": [
+    "FI024",
+    "TO065"
+   ],
+   "chapters": [
+    "lore:rotk-5-06"
+   ],
+   "note": "The Army of the Dead sweeps the field of orcs, giving victory to Aragorn and the surviving defenders."
+  },
+  {
+   "n": 54,
+   "title": "The Passing of Théoden",
+   "t": null,
+   "places": [
+    "FI024"
+   ],
+   "chapters": [
+    "lore:rotk-5-06"
+   ],
+   "note": "Lying crushed beneath his horse after the battle, Théoden speaks his last words to Éowyn and passes to his fathers."
+  },
+  {
+   "n": 55,
+   "title": "Oaths Fulfilled",
+   "t": null,
+   "places": [
+    "FI024"
+   ],
+   "chapters": [
+    "lore:rotk-5-06"
+   ],
+   "note": "Aragorn frees the dead from their oath, and the army fades as the host regroups in the field."
+  },
+  {
+   "n": 56,
+   "title": "The Houses of Healing",
+   "t": 10464,
+   "k": "i",
+   "ee": "new",
+   "places": [
+    "BU063",
+    "TO065"
+   ],
+   "chapters": [
+    "lore:rotk-5-08"
+   ],
+   "note": "In the Houses of Healing Aragorn tends the stricken Éowyn and calls her back, while Éomer watches over his sister."
+  },
+  {
+   "n": 57,
+   "title": "Pippin Looks After Merry",
+   "t": null,
+   "ee": "longer",
+   "places": [
+    "FI024"
+   ],
+   "chapters": [
+    "lore:rotk-5-08"
+   ],
+   "note": "Pippin searches the battlefield and finds the wounded Merry among the dead, promising to look after him."
+  },
+  {
+   "n": 58,
+   "title": "The Tower of Cirith Ungol",
+   "t": 10739,
+   "k": "i",
+   "ee": "longer",
+   "places": [
+    "FT025"
+   ],
+   "chapters": [
+    "lore:rotk-6-01"
+   ],
+   "note": "Sam fights through the orc tower to find the captive Frodo, as the orcs slaughter each other."
+  },
+  {
+   "n": 59,
+   "title": "The Last Debate",
+   "t": 11148,
+   "k": "i",
+   "ee": "longer",
+   "places": [
+    "TO065"
+   ],
+   "chapters": [
+    "lore:rotk-5-09"
+   ],
+   "note": "Aragorn and the captains debate and resolve to march to the Black Gate as a decoy for Frodo."
+  },
+  {
+   "n": 60,
+   "title": "Aragorn Masters the Palantír",
+   "t": null,
+   "ee": "new",
+   "places": [
+    "TO065"
+   ],
+   "chapters": [
+    "lore:rotk-5-09"
+   ],
+   "note": "Aragorn takes up the seeing stone and shows himself to Sauron, defying the Dark Lord's will."
+  },
+  {
+   "n": 61,
+   "title": "The Captain and the White Lady",
+   "t": 11258,
+   "k": "s",
+   "ee": "new",
+   "places": [
+    "BU063"
+   ],
+   "chapters": [
+    "lore:rotk-6-05"
+   ],
+   "note": "Éowyn and Faramir speak in the healing houses and a bond begins between the pair."
+  },
+  {
+   "n": 62,
+   "title": "In the Company of Orcs",
+   "t": 11323,
+   "k": "s",
+   "ee": "new",
+   "places": [
+    "FI025"
+   ],
+   "chapters": [
+    "lore:rotk-6-02"
+   ],
+   "note": "Frodo and Sam, disguised in orc gear, are forced into a marching Orc company and slip away by starting a brawl."
+  },
+  {
+   "n": 63,
+   "title": "The Land of Shadow",
+   "t": 11560,
+   "k": "i",
+   "ee": "longer",
+   "places": [
+    "FI025",
+    "MT036"
+   ],
+   "chapters": [
+    "lore:rotk-6-02"
+   ],
+   "note": "Frodo and Sam cross the barren plains of Mordor as the Ring becomes heavier and their strength fails."
+  },
+  {
+   "n": 64,
+   "title": "The Mouth of Sauron",
+   "t": 11845,
+   "k": "i",
+   "ee": "new",
+   "places": [
+    "FT005",
+    "FI006"
+   ],
+   "chapters": [
+    "lore:rotk-5-10"
+   ],
+   "note": "The Mouth of Sauron shows Frodo's mithril shirt to the captains, taunting them before Aragorn kills him."
+  },
+  {
+   "n": 65,
+   "title": "The Black Gate Opens",
+   "t": 11983,
+   "k": "i",
+   "places": [
+    "FT005",
+    "FI006",
+    "battle:morannon"
+   ],
+   "chapters": [
+    "lore:rotk-5-10"
+   ],
+   "note": "The army stands before the Black Gate as the doors open and Sauron's host pours out to meet them."
+  },
+  {
+   "n": 66,
+   "title": "\"I Can't Carry It for You... but I Can Carry You.\"",
+   "t": null,
+   "places": [
+    "MT036",
+    "FI025"
+   ],
+   "chapters": [
+    "lore:rotk-6-03"
+   ],
+   "note": "Frodo falters on the climb of Mount Doom, so Sam lifts his master and carries him up the slope."
+  },
+  {
+   "n": 67,
+   "title": "The Last Move",
+   "t": null,
+   "places": [
+    "FT005",
+    "FI006"
+   ],
+   "chapters": [
+    "lore:rotk-5-10"
+   ],
+   "note": "Aragorn turns to face the Eye before the Black Gate, then charges into the host of Sauron to draw his gaze."
+  },
+  {
+   "n": 68,
+   "title": "Mount Doom",
+   "t": 12422,
+   "k": "i",
+   "ee": "longer",
+   "places": [
+    "MT036",
+    "BU036"
+   ],
+   "chapters": [
+    "lore:rotk-6-03"
+   ],
+   "note": "Gollum attacks the hobbits and Frodo reaches the Cracks of Doom, where he cannot bring himself to destroy the Ring."
+  },
+  {
+   "n": 69,
+   "title": "\"The Eagles are Coming!\"",
+   "t": null,
+   "places": [
+    "FT005",
+    "FI006"
+   ],
+   "chapters": [
+    "lore:rotk-5-10"
+   ],
+   "note": "Trolls overwhelm the captains before the gate until the Eagles arrive to fight the winged Nazgûl above the battle."
+  },
+  {
+   "n": 70,
+   "title": "The Crack of Doom",
+   "t": null,
+   "places": [
+    "BU036",
+    "MT036"
+   ],
+   "chapters": [
+    "lore:rotk-6-03"
+   ],
+   "note": "Gollum seizes the Ring, falls into the fire with it, and the Ring is unmade."
+  },
+  {
+   "n": 71,
+   "title": "Sauron Defeated",
+   "t": null,
+   "places": [
+    "FT004",
+    "FT005",
+    "MT036"
+   ],
+   "chapters": [
+    "lore:rotk-6-03",
+    "lore:rotk-6-04"
+   ],
+   "note": "Barad-dûr collapses and the armies of Mordor are swallowed by the crumbling earth as Sauron's power ends."
+  },
+  {
+   "n": 72,
+   "title": "The End of All Things",
+   "t": null,
+   "places": [
+    "MT036",
+    "FI025"
+   ],
+   "chapters": [
+    "lore:rotk-6-03",
+    "lore:rotk-6-04"
+   ],
+   "note": "Frodo and Sam, stranded on the burning mountain, are rescued by eagles as lava closes in around them."
+  },
+  {
+   "n": 73,
+   "title": "The Fellowship Reunited",
+   "t": null,
+   "places": [
+    "TO065"
+   ],
+   "chapters": [
+    "lore:rotk-6-04"
+   ],
+   "note": "Frodo wakes in a bed in Minas Tirith and is joyfully reunited with Gandalf, his hobbit friends and the Fellowship."
+  },
+  {
+   "n": 74,
+   "title": "The Return of the King",
+   "t": null,
+   "places": [
+    "TO065",
+    "BU026"
+   ],
+   "chapters": [
+    "lore:rotk-6-05"
+   ],
+   "note": "Aragorn is crowned and the hobbits are honored; the king bows to them, and he and Arwen are united."
+  },
+  {
+   "n": 75,
+   "title": "Homeward Bound",
+   "t": null,
+   "places": [
+    "TO050",
+    "BU004",
+    "BU030"
+   ],
+   "chapters": [
+    "lore:rotk-6-07",
+    "lore:rotk-6-09"
+   ],
+   "note": "Back in the Shire the four hobbits drink quietly at the Green Dragon, Sam marries Rosie, and Frodo finishes his book."
+  },
+  {
+   "n": 76,
+   "title": "The Grey Havens",
+   "t": null,
+   "places": [
+    "TO043",
+    "TO050"
+   ],
+   "chapters": [
+    "lore:rotk-6-09"
+   ],
+   "note": "Frodo, Bilbo, Gandalf and the Elves sail west from the Grey Havens as Sam goes home."
+  }
+ ]
+}

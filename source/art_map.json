@@ -1,0 +1,68 @@
+{
+ "r-bagend": {
+  "id": "BU030"
+ },
+ "r-prancingpony": {
+  "id": "BU009"
+ },
+ "r-dwarrowdelf": {
+  "id": "TO066"
+ },
+ "r-lothlorien": {
+  "id": "FO017"
+ },
+ "r-fangorn": {
+  "id": "FO012"
+ },
+ "r-mirkwood": {
+  "id": "FO018"
+ },
+ "r-deadmarshes": {
+  "id": "SW002"
+ },
+ "rauros": {
+  "id": "FA007",
+  "near": 1
+ },
+ "r-caradhras": {
+  "id": "MT006"
+ },
+ "darkdoor": {
+  "id": "VA040",
+  "near": 1
+ },
+ "cirithungol": {
+  "id": "FT025",
+  "near": 1
+ },
+ "r-shire": {
+  "id": "realm:the-shire"
+ },
+ "r-rohan": {
+  "id": "realm:rohan"
+ },
+ "r-doriath": {
+  "id": "b:RG07"
+ },
+ "r-taurnufuin": {
+  "id": "b:FO08"
+ },
+ "baradeithel": {
+  "id": "b:FT02",
+  "near": 1
+ },
+ "num-sorontil": {
+  "id": "n:MT02",
+  "near": 1
+ },
+ "r-num-temple": {
+  "id": "n:BU02"
+ },
+ "ama-valmar": {
+  "id": "a:TO01",
+  "near": 1
+ },
+ "r-ama-calacirya": {
+  "id": "a:VA01"
+ }
+}

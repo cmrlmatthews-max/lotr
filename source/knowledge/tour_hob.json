@@ -1,0 +1,329 @@
+[
+ {
+  "id": "lore:hob-01",
+  "stops": [
+   {
+    "at": "BU030",
+    "note": "Gandalf and thirteen dwarves arrive one by one at Bag End, where Bilbo hosts them at supper and hears the plan to win back Erebor."
+   },
+   {
+    "at": "MT029",
+    "note": "Thorin tells how Smaug came to the Lonely Mountain, drove out the dwarves and lies on their treasure, and Gandalf shows the map of the Mountain."
+   }
+  ]
+ },
+ {
+  "id": "lore:hob-02",
+  "stops": [
+   {
+    "at": "BU004",
+    "note": "Bilbo wakes to find the dwarves gone, and Gandalf sends him running without a pocket-handkerchief to meet them at the Green Dragon Inn."
+   },
+   {
+    "at": "NP005",
+    "note": "The company rides east into the dreary Lone-lands, where rain falls and the ponies stray in the dark."
+   },
+   {
+    "at": "NP006",
+    "note": "Three trolls catch Bilbo and bag the dwarves; Gandalf mimics their voices to keep them arguing until dawn turns them to stone."
+   },
+   {
+    "at": "CA014",
+    "note": "The company finds the trolls' cave, buries a pot of gold, and takes three fine swords; Bilbo keeps a small blade."
+   }
+  ]
+ },
+ {
+  "id": "lore:hob-03",
+  "stops": [
+   {
+    "at": "FO033",
+    "note": "In the wild lands beyond the Trollshaws the company searches for the hidden valley until Gandalf finds the path down."
+   },
+   {
+    "at": "TO084",
+    "note": "In Rivendell Elrond names the troll swords Orcrist and Glamdring and reads the moon-letters on Thorin's map that tell of the hidden door."
+   }
+  ]
+ },
+ {
+  "id": "lore:hob-04",
+  "stops": [
+   {
+    "at": "VA036",
+    "note": "Climbing the high pass, the company meets a thunderstorm and stone-giants hurling rocks, and shelters in a dry cave where goblins seize them through a crack."
+   },
+   {
+    "at": "TO039",
+    "note": "The goblins drag the captives before the Great Goblin; Gandalf slays him and leads the dwarves away, but Bilbo falls in the dark."
+   }
+  ]
+ },
+ {
+  "id": "lore:hob-05",
+  "stops": [
+   {
+    "at": "NP037",
+    "note": "Bilbo finds the ring and meets Gollum, and wins the riddle game beside his lake."
+   },
+   {
+    "at": "DO028",
+    "note": "Using the ring, Bilbo slips past the goblin guards and escapes through the goblin-gate."
+   }
+  ]
+ },
+ {
+  "id": "lore:hob-06",
+  "stops": [
+   {
+    "at": "DO028",
+    "note": "Bilbo slips out past the goblin-gate guards with the ring and surprises Gandalf and the dwarves hiding nearby."
+   },
+   {
+    "at": "VA036",
+    "note": "On the slopes east of the pass the company climbs trees in a wargs' glade, and goblins set the wood on fire beneath them."
+   },
+   {
+    "at": "BU090",
+    "note": "The Eagles carry the company out of the flames to their eyrie, where they eat and rest for the night."
+   }
+  ]
+ },
+ {
+  "id": "lore:hob-07",
+  "stops": [
+   {
+    "at": "IS003",
+    "note": "The Eagles set the company down on the Carrock, a great rock in the Great River."
+   },
+   {
+    "at": "BU031",
+    "note": "Beorn hosts the company in his hall, hears their tale, and lends ponies and food for Mirkwood."
+   },
+   {
+    "at": "DO013",
+    "note": "Gandalf leaves them at the Forest Gate and warns them to keep to the path."
+   }
+  ]
+ },
+ {
+  "id": "lore:hob-08",
+  "stops": [
+   {
+    "at": "RD013",
+    "note": "The company follows the dark Elf-path into Mirkwood and goes on until food and hope fail."
+   },
+   {
+    "at": "RI022",
+    "note": "Bombur falls into the enchanted stream and sleeps, and the dwarves carry him onward."
+   },
+   {
+    "at": "FO018",
+    "note": "Off the path, Bilbo kills a giant spider, names his sword Sting, and frees the dwarves from the webs, but Thorin is taken by elves."
+   }
+  ]
+ },
+ {
+  "id": "lore:hob-09",
+  "stops": [
+   {
+    "at": "FO018",
+    "note": "Wood-elves capture the starving dwarves after they leave the path, while Bilbo escapes unseen with the ring."
+   },
+   {
+    "at": "TO031",
+    "note": "The Elvenking imprisons the dwarves in his halls, and Bilbo hides and plans their escape."
+   },
+   {
+    "at": "RI027",
+    "note": "Bilbo packs the dwarves into barrels, and they float down the Forest River toward the lake."
+   }
+  ]
+ },
+ {
+  "id": "lore:hob-10",
+  "stops": [
+   {
+    "at": "RI027",
+    "note": "The barrels float down the Forest River to the lake, and Bilbo frees the stiff and bruised dwarves."
+   },
+   {
+    "at": "TO053",
+    "note": "The Master of Lake-town and its people welcome Thorin with songs about the return of the king under the mountain."
+   },
+   {
+    "at": "LA009",
+    "note": "After a fortnight of feasting the company rows up the Long Lake toward the Mountain."
+   }
+  ]
+ },
+ {
+  "id": "lore:hob-11",
+  "stops": [
+   {
+    "at": "NP036",
+    "note": "The company crosses the barren Desolation of Smaug and sees the Mountain loom ahead."
+   },
+   {
+    "at": "MT029",
+    "note": "They climb the Mountain's southern spur and camp in a hidden hollow, where Bilbo hears the thrush."
+   },
+   {
+    "at": "DO003",
+    "note": "On Durin's Day the last light shows the keyhole, and Thorin's key opens the hidden door."
+   }
+  ]
+ },
+ {
+  "id": "lore:hob-12",
+  "stops": [
+   {
+    "at": "DO003",
+    "note": "Bilbo creeps through the secret door and down the tunnel toward the red glow in the depths."
+   },
+   {
+    "at": "BU050",
+    "note": "Bilbo steals a great cup from the hoard beside the sleeping Smaug and carries it back to the dwarves."
+   },
+   {
+    "at": "MT029",
+    "note": "Smaug wakes, misses the cup, and searches the slopes of the Mountain in fury while the dwarves hide in the tunnel."
+   },
+   {
+    "at": "BU050",
+    "note": "On a second visit Bilbo talks with Smaug in riddles and sees the bare patch on his breast before fleeing."
+   }
+  ]
+ },
+ {
+  "id": "lore:hob-13",
+  "stops": [
+   {
+    "at": "DO003",
+    "note": "Shut in the dark tunnel after the dragon smashes the door, the dwarves despair until Bilbo leads them down toward the halls."
+   },
+   {
+    "at": "BU050",
+    "note": "Bilbo secretly takes the Arkenstone from the hoard, and Thorin arms the company and gives Bilbo a coat of mithril."
+   },
+   {
+    "at": "DO014",
+    "note": "Thorin leads the company through the ruined halls and out by the Front Gate."
+   },
+   {
+    "at": "HI042",
+    "note": "The company rests at the old lookout post on Ravenhill, not knowing where the dragon has gone."
+   }
+  ]
+ },
+ {
+  "id": "lore:hob-14",
+  "stops": [
+   {
+    "at": "TO053",
+    "note": "Smaug attacks Lake-town and sets the wooden houses on fire as the people flee."
+   },
+   {
+    "at": "LA009",
+    "note": "Bard shoots the Black Arrow into the dragon's bare spot, and Smaug falls dead into the Long Lake."
+   },
+   {
+    "at": "TO031",
+    "note": "Hearing that the dragon is dead, the Elvenking marches out with his host and turns aside to help the Lake-men."
+   }
+  ]
+ },
+ {
+  "id": "lore:hob-15",
+  "stops": [
+   {
+    "at": "HI042",
+    "note": "The old raven Roäc tells Thorin that Smaug is dead and that Men and Elves are coming."
+   },
+   {
+    "at": "DO014",
+    "note": "Thorin sends ravens to Dáin in the Iron Hills, and the dwarves wall up the Front Gate for a siege."
+   },
+   {
+    "at": "TO024",
+    "note": "Bard and the Elvenking camp with their host in the ruins of Dale and send to ask for a share of the treasure."
+   },
+   {
+    "at": "DO014",
+    "note": "At the walled gate Thorin refuses Bard, and Bard declares the Mountain besieged."
+   }
+  ]
+ },
+ {
+  "id": "lore:hob-16",
+  "stops": [
+   {
+    "at": "DO014",
+    "note": "Bilbo slips out at night down the walled-up gate with the Arkenstone."
+   },
+   {
+    "at": "TO024",
+    "note": "Bilbo brings the Arkenstone to Bard and the Elvenking in their camp at Dale to buy peace."
+   },
+   {
+    "at": "DO014",
+    "note": "Bilbo climbs back to the gate before dawn, wakes Bombur, and sleeps, saying nothing of the stone."
+   }
+  ]
+ },
+ {
+  "id": "lore:hob-17",
+  "stops": [
+   {
+    "at": "DO014",
+    "note": "Bard shows the Arkenstone at the gate; Thorin rages, Bilbo admits giving it, and Thorin sends him out of the Mountain."
+   },
+   {
+    "at": "battle:five-armies",
+    "note": "Dáin and his dwarves come to attack, but goblins and wargs descend, and Dwarves, Elves and Men join against them."
+   },
+   {
+    "at": "HI042",
+    "note": "Bilbo stands with the Elves on Ravenhill wearing the ring, sees the Eagles coming, and falls senseless from a stone."
+   }
+  ]
+ },
+ {
+  "id": "lore:hob-18",
+  "stops": [
+   {
+    "at": "HI042",
+    "note": "Bilbo wakes alone on Ravenhill after the battle, and a searcher carries him down to the camp."
+   },
+   {
+    "at": "TO024",
+    "note": "In the camp before the Mountain Thorin, dying, takes back his angry words and makes peace with Bilbo."
+   },
+   {
+    "at": "MT029",
+    "note": "Thorin is buried under the Mountain with the Arkenstone on his breast and Orcrist on his tomb, and Dáin becomes king."
+   },
+   {
+    "at": "BU031",
+    "note": "Bilbo and Gandalf ride west with the Elves and then with Beorn, and spend Yule at his house."
+   }
+  ]
+ },
+ {
+  "id": "lore:hob-19",
+  "stops": [
+   {
+    "at": "TO084",
+    "note": "Bilbo and Gandalf return to Rivendell in spring, and Elrond welcomes them."
+   },
+   {
+    "at": "NP006",
+    "note": "Near the stone trolls they find the buried gold and take their share."
+   },
+   {
+    "at": "BU030",
+    "note": "Bilbo comes home to find his goods being sold at auction at Bag End, and he buys back his own things."
+   }
+  ]
+ }
+]

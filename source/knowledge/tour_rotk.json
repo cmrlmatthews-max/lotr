@@ -1,0 +1,453 @@
+[
+ {
+  "id": "lore:rotk-5-01",
+  "stops": [
+   {
+    "at": "BU085_54",
+    "note": "Shadowfax bears Gandalf and Pippin through the nights across Rohan and over the border into Gondor."
+   },
+   {
+    "at": "BU085_66",
+    "note": "Pippin sees the beacons of Gondor burning on the hills of Anórien, and Gandalf says they call for aid."
+   },
+   {
+    "at": "WA006",
+    "note": "At dawn they reach the Rammas Echor, where Ingold and his men are repairing the wall."
+   },
+   {
+    "at": "DO030",
+    "note": "Pippin sees the white city for the first time and rides with Gandalf through its Great Gate."
+   },
+   {
+    "at": "BU080",
+    "note": "In the Tower Hall Denethor questions Pippin about Boromir, and Pippin offers his service to the Steward."
+   },
+   {
+    "at": "TO065",
+    "note": "Beregond shows Pippin the city, and in the evening they watch the men of the outlands march in with Prince Imrahil."
+   }
+  ]
+ },
+ {
+  "id": "lore:rotk-5-02",
+  "stops": [
+   {
+    "at": "FJ008",
+    "note": "Riding by night from Dol Baran, Théoden's company is overtaken at the Fords of Isen by the Grey Company of Halbarad."
+   },
+   {
+    "at": "FT016",
+    "note": "At the Hornburg Aragorn looks into the palantír and shows himself to Sauron, and resolves to take the Paths of the Dead."
+   },
+   {
+    "at": "TO029",
+    "note": "Aragorn rides with the Grey Company, Legolas and Gimli by way of Edoras toward the mountains."
+   },
+   {
+    "at": "FT009",
+    "note": "At Dunharrow Éowyn begs Aragorn not to go and then asks to ride with him, and he refuses her."
+   },
+   {
+    "at": "DO007",
+    "note": "At dawn the company passes through the Dimholt and enters the Dark Door; Gimli is afraid but follows."
+   },
+   {
+    "at": "VA040",
+    "note": "The company rides under the mountain through the Paths of the Dead, and the Dead come after them."
+   },
+   {
+    "at": "HI023",
+    "note": "At midnight Aragorn calls the Oathbreakers at the Stone of Erech, and they answer him."
+   }
+  ]
+ },
+ {
+  "id": "lore:rotk-5-03",
+  "stops": [
+   {
+    "at": "FT014",
+    "note": "Théoden leaves Helm's Deep with Merry at his side and rides by mountain paths."
+   },
+   {
+    "at": "VA008",
+    "note": "At evening the king comes up Harrowdale, where Riders are gathering."
+   },
+   {
+    "at": "FT009",
+    "note": "At Dunharrow Éowyn tells of Aragorn's road; Hirgon brings the Red Arrow, and Théoden refuses to take Merry to war."
+   },
+   {
+    "at": "TO029",
+    "note": "The host rides east toward Gondor, and Merry goes hidden before the young rider Dernhelm."
+   }
+  ]
+ },
+ {
+  "id": "lore:rotk-5-04",
+  "stops": [
+   {
+    "at": "FI024",
+    "note": "On the dawnless day Nazgûl hunt Faramir across the Pelennor until Gandalf rides out and drives them off with white light."
+   },
+   {
+    "at": "BU080",
+    "note": "Faramir tells Denethor and Gandalf that he let Frodo go toward Cirith Ungol, and Denethor speaks bitterly."
+   },
+   {
+    "at": "TO078",
+    "note": "Denethor sends Faramir to hold Osgiliath, but the Enemy crosses the river and he falls back."
+   },
+   {
+    "at": "WA006",
+    "note": "In the retreat Faramir is struck down by the Black Breath, and Imrahil carries him into the city."
+   },
+   {
+    "at": "FI024",
+    "note": "The host of Mordor fills the Pelennor, throws fire into the city and hurls the heads of fallen men over the walls."
+   },
+   {
+    "at": "GR013",
+    "note": "Denethor gives up hope and orders a pyre for himself and Faramir in the House of the Stewards; Pippin runs for help."
+   },
+   {
+    "at": "DO030",
+    "note": "Grond breaks the Great Gate, the Witch-king rides in, and Gandalf alone faces him as a cock crows and horns sound."
+   }
+  ]
+ },
+ {
+  "id": "lore:rotk-5-05",
+  "stops": [
+   {
+    "at": "RD044",
+    "note": "The host of Rohan rides east along the road under the dark cloud, and Merry, hidden before Dernhelm, sees little."
+   },
+   {
+    "at": "FO007",
+    "note": "At the Drúadan Forest Ghân-buri-Ghân and his Wild Men offer to guide Théoden by a forgotten road."
+   },
+   {
+    "at": "VA018",
+    "note": "The Wild Men lead the Riders through the hidden Stonewain Valley, unknown to the Enemy."
+   },
+   {
+    "at": "FO016",
+    "note": "The host passes the Grey Wood and comes down toward the fields before the city."
+   },
+   {
+    "at": "WA006",
+    "note": "Before dawn the host passes the broken Rammas; as the wind changes, Théoden sounds his horn and the Rohirrim charge."
+   }
+  ]
+ },
+ {
+  "id": "lore:rotk-5-06",
+  "stops": [
+   {
+    "at": "DO030",
+    "note": "At the broken Great Gate the Witch-king turns away as the horns of Rohan sound."
+   },
+   {
+    "at": "FI024",
+    "note": "The Rohirrim charge from the north, and Théoden slays the chieftain of the Haradrim."
+   },
+   {
+    "at": "NP026",
+    "note": "Snowmane falls on Théoden; Éowyn and Merry destroy the Witch-king, and the king dies."
+   },
+   {
+    "at": "TO045",
+    "note": "Black ships come up the river, Arwen's banner unfurls, and Aragorn lands at the Harlond."
+   },
+   {
+    "at": "FI024",
+    "note": "Aragorn, Éomer and Imrahil meet on the field, and by sunset the enemy is destroyed."
+   }
+  ]
+ },
+ {
+  "id": "lore:rotk-5-07",
+  "stops": [
+   {
+    "at": "DO030",
+    "note": "At the broken gate Pippin finds Gandalf and begs him to save Faramir."
+   },
+   {
+    "at": "RD031",
+    "note": "Gandalf rides with Pippin up through the city to the Silent Street."
+   },
+   {
+    "at": "GR013",
+    "note": "Beregond holds the door; Gandalf lifts Faramir from the pyre, and Denethor burns himself holding his palantír."
+   },
+   {
+    "at": "BU063",
+    "note": "Gandalf, Beregond and Pippin bring Faramir to the Houses of Healing."
+   }
+  ]
+ },
+ {
+  "id": "lore:rotk-5-08",
+  "stops": [
+   {
+    "at": "TO065",
+    "note": "After the battle Merry wanders dazed through the city until Pippin finds him."
+   },
+   {
+    "at": "FI024",
+    "note": "Aragorn will not enter the city as king while the war goes on, and camps outside the walls."
+   },
+   {
+    "at": "BU063",
+    "note": "At evening Aragorn heals Faramir, Éowyn and Merry with athelas, and word spreads that the king has returned."
+   }
+  ]
+ },
+ {
+  "id": "lore:rotk-5-09",
+  "stops": [
+   {
+    "at": "TO065",
+    "note": "Legolas and Gimli walk through Minas Tirith with Merry and Pippin."
+   },
+   {
+    "at": "TO081",
+    "note": "They tell how the Dead drove the Corsairs from their ships at Pelargir, and Aragorn released the Dead from their oath."
+   },
+   {
+    "at": "FI024",
+    "note": "The captains meet in council, and Gandalf urges a march on the Black Gate to draw the Eye from Frodo."
+   }
+  ]
+ },
+ {
+  "id": "lore:rotk-5-10",
+  "stops": [
+   {
+    "at": "TO078",
+    "note": "The Army of the West leaves Minas Tirith and crosses the river at Osgiliath."
+   },
+   {
+    "at": "NP027",
+    "note": "At the Cross-roads the soldiers restore the old king's stone head to its statue."
+   },
+   {
+    "at": "VA013",
+    "note": "Aragorn leaves a guard at the Morgul Vale and burns the foul meadows."
+   },
+   {
+    "at": "FI006",
+    "note": "Near the Desolation of the Morannon, some young soldiers are overcome with dread."
+   },
+   {
+    "at": "IS002",
+    "note": "Aragorn sends the faint-hearted to retake Cair Andros; this happens in the lands behind them."
+   },
+   {
+    "at": "FT005",
+    "note": "Before the Black Gate the Mouth of Sauron shows the tokens of Frodo, Gandalf refuses his terms, and Mordor's armies pour out."
+   },
+   {
+    "at": "HI044",
+    "note": "The host is surrounded on two hills of slag; Pippin slays a troll and hears cries that the Eagles are coming."
+   }
+  ]
+ },
+ {
+  "id": "lore:rotk-6-01",
+  "stops": [
+   {
+    "at": "DO036",
+    "note": "Sam wakes before the closed under-gate of the tower."
+   },
+   {
+    "at": "VA034",
+    "note": "Sam climbs back to the pass, where the Ring tempts him with dreams of power, and his hobbit sense saves him."
+   },
+   {
+    "at": "BU083",
+    "note": "At the main gate Sam breaks the will of the Two Watchers with the Phial of Galadriel and passes in."
+   },
+   {
+    "at": "FT025",
+    "note": "Sam climbs past dead Orcs, finds Frodo in the top chamber after Snaga falls, and gives back the Ring."
+   },
+   {
+    "at": "realm:mordor",
+    "note": "Disguised in Orc gear, the hobbits pass the crying Watchers and run down into Mordor as a Nazgûl comes."
+   }
+  ]
+ },
+ {
+  "id": "lore:rotk-6-02",
+  "stops": [
+   {
+    "at": "FT025",
+    "note": "Frodo and Sam flee down from the tower into the valley inside the Morgai."
+   },
+   {
+    "at": "MT035",
+    "note": "Creeping north along the Morgai, Sam sees a white star, and they overhear two Orcs quarrel about the prisoner."
+   },
+   {
+    "at": "VA021",
+    "note": "Near the Isenmouthe Orcs from Durthang force them into a column, and in the crowd at the gate they slip away."
+   }
+  ]
+ },
+ {
+  "id": "lore:rotk-6-03",
+  "stops": [
+   {
+    "at": "FI025",
+    "note": "Frodo and Sam turn south across the plain of Gorgoroth and throw away their Orc gear and Sam's pans."
+   },
+   {
+    "at": "MT036",
+    "note": "Sam carries Frodo up the Mountain; on the road to the Sammath Naur Gollum attacks, and Sam spares him."
+   },
+   {
+    "at": "BU036",
+    "note": "Frodo claims the Ring, Gollum bites it away and falls into the Cracks of Doom with it."
+   },
+   {
+    "at": "FT004",
+    "note": "As the Ring is destroyed, Barad-dûr falls and the Nazgûl perish in fire."
+   },
+   {
+    "at": "MT036",
+    "note": "Gandalf and the Eagles carry Frodo and Sam away from the erupting mountain."
+   }
+  ]
+ },
+ {
+  "id": "lore:rotk-6-04",
+  "stops": [
+   {
+    "at": "realm:ithilien",
+    "note": "Sam wakes in a bed in Ithilien and finds Gandalf, who tells him Sauron has fallen."
+   },
+   {
+    "at": "FI010",
+    "note": "Frodo and Sam are honoured on the Field of Cormallen as the host cheers and a minstrel sings."
+   },
+   {
+    "at": "TO065",
+    "note": "The company sails toward Minas Tirith, where the king will soon enter the city."
+   }
+  ]
+ },
+ {
+  "id": "lore:rotk-6-05",
+  "stops": [
+   {
+    "at": "BU063",
+    "note": "Faramir and Éowyn meet in the Houses of Healing, see the Shadow pass, and become betrothed."
+   },
+   {
+    "at": "DO030",
+    "note": "At the gate Faramir offers his white rod, Frodo brings the crown, and Gandalf sets it on Aragorn's head."
+   },
+   {
+    "at": "MT033",
+    "note": "On Mindolluin Gandalf leads Aragorn to a young sapling of the White Tree."
+   },
+   {
+    "at": "TO065",
+    "note": "Aragorn plants the sapling in the Court of the Fountain and weds Arwen on Mid-year's Day."
+   }
+  ]
+ },
+ {
+  "id": "lore:rotk-6-06",
+  "stops": [
+   {
+    "at": "TO065",
+    "note": "After the wedding Frodo wishes to go home, and Arwen gives him a white gem."
+   },
+   {
+    "at": "TO029",
+    "note": "At Edoras Théoden is laid in his mound, and Éomer announces that Éowyn will wed Faramir."
+   },
+   {
+    "at": "CA007",
+    "note": "At Helm's Deep Legolas goes with Gimli into the Glittering Caves."
+   },
+   {
+    "at": "FT017",
+    "note": "At Isengard, now a garden, Treebeard says he let Saruman go, and Aragorn takes leave of the hobbits."
+   },
+   {
+    "at": "TO084",
+    "note": "At Rivendell the hobbits keep Bilbo's birthday, and Bilbo gives Frodo his books of lore."
+   }
+  ]
+ },
+ {
+  "id": "lore:rotk-6-07",
+  "stops": [
+   {
+    "at": "TO084",
+    "note": "The hobbits and Gandalf leave Rivendell after a long rest."
+   },
+   {
+    "at": "FJ006",
+    "note": "They cross the Ford of Bruinen, and Frodo feels the old pain of his wound."
+   },
+   {
+    "at": "DO037",
+    "note": "They reach Bree on a wet evening and find the gate shut and guarded."
+   },
+   {
+    "at": "BU009",
+    "note": "At the Prancing Pony Butterbur tells them of ruffians and trouble in Bree."
+   },
+   {
+    "at": "BR001",
+    "note": "At Brandywine Bridge they find the way barred by a gate and climb over."
+   }
+  ]
+ },
+ {
+  "id": "lore:rotk-6-08",
+  "stops": [
+   {
+    "at": "BR001",
+    "note": "The travellers leave the Brandywine Bridge and ride west into a Shire changed by the Chief's rules."
+   },
+   {
+    "at": "TO037",
+    "note": "Shirriffs arrest them at Frogmorton, but the hobbits laugh and lead the march themselves."
+   },
+   {
+    "at": "battle:bywater",
+    "note": "Merry blows the horn of the Mark, the Shire-folk rise, and the hobbits defeat the ruffians at Bywater."
+   },
+   {
+    "at": "BU030",
+    "note": "At Bag End they find Saruman; Frodo spares him, and Wormtongue kills his master and is shot."
+   }
+  ]
+ },
+ {
+  "id": "lore:rotk-6-09",
+  "stops": [
+   {
+    "at": "BU030",
+    "note": "Frodo lives at Bag End while Sam marries Rose and the Shire is restored."
+   },
+   {
+    "at": "FO037",
+    "note": "In the Woody End Frodo and Sam meet Elrond, Galadriel and Bilbo on the road west."
+   },
+   {
+    "at": "TO043",
+    "note": "Frodo sails west from the Grey Havens with the Elves and the Ring-bearers."
+   },
+   {
+    "at": "BU030",
+    "note": "Sam returns to Bag End, to Rose and Elanor, and says he is home."
+   }
+  ]
+ }
+]
