@@ -38,6 +38,11 @@ const TYPE_NAME = { place: 'Place', realm: 'Realm', people: 'People', battle: 'B
 const ROLE_NAME = { born: 'Born', lived: 'Lived', ruled: 'Ruled', travelled: 'Travelled', fought: 'Fought', died: 'Died', buried: 'Buried', made: 'Made', kept: 'Kept', found: 'Found', lost: 'Lost', destroyed: 'Destroyed', other: 'Linked' };
 const LINKED = new Map();   // map item id -> role, for the person or thing in view
 const isLore = it => it && (it.type === 'person' || it.type === 'thing' || it.type === 'lore');
+/* modules (timeline, tour, trees, atmosphere, models) register functions in `hooks`; app.js calls them at fixed points (see MOD near the end of this file) */
+const hooks = { land: [], clear: [], frame: [], draw: [], card: [], escape: [], key: [] };
+const runHooks = (list, ...a) => { let r = false; for (const f of list) { try { if (f(...a)) r = true; } catch (e) { console.error(e); } } return r; };
+const DIALOGS = [];   // modal dialogs of modules: { name, el, focus }. A dialog is open while <body> has the class "dlg-<name>".
+let MODE = null;      // a module that owns the bottom bar in place of a journey: { name, label, stop(), suspended }
 
 /* ---------- art (Gemini drawings prepared by art/process.py) ---------- */
 const ART = D.art || {}, artImg = {};
@@ -473,6 +478,7 @@ function renderCard(it, refresh) {
   const ll = (it.lorelinks || []).filter(id => ITEMS[id]); if (ll.length) h += list('Chapters and lore for this place', ll.slice(0, 14));
   h += list('Peoples', it.peoples) + list('Lands', it.realms) + list('See also', it.related);
   if (it.prev || it.next) h += `<p class="pn">${ITEMS[it.prev] ? `<a data-go="${esc(it.prev)}">&larr; ${esc(ITEMS[it.prev].title)}</a>` : '<span></span>'}${ITEMS[it.next] ? `<a data-go="${esc(it.next)}">${esc(ITEMS[it.next].title)} &rarr;</a>` : ''}</p>`;
+  { const extra = []; runHooks(hooks.card, it, extra); h += extra.join(''); }
   if (it.sources && it.sources.length) h += `<p class="sources"><b>Where to read:</b> ${it.sources.map(esc).join('; ')}</p>`;
   if (!it.hidden) h += `<p class="conf c-${esc(it.confidence || 'medium')}">Confidence: ${esc(it.confidence || 'medium')}${it.confidence === 'high' ? '' : '. Check this card against the books.'}</p>`;
   const wasOpen = card.classList.contains('open');
@@ -503,13 +509,14 @@ function select(id, fly = true, keep = false) {
   const it = ITEMS[id]; if (!it) return;
   if (isLore(it)) {
     const ld = loreLand(it); if (LAND && ld && ld !== LAND.id) { setLand(ld).then(() => select(id, fly)); return; }
-    if (J) stopJourney();
+    if (J) stopJourney(); suspendMode();
     S.sel = id; S.ctx = id; renderCard(it); setHighlight(null); setLinks(it); if (fly) frameLinks(); dirty = true; return;
   }
   if (!(keep && S.ctx && ITEMS[S.ctx])) S.ctx = null;
   if (LAND && it.land !== LAND.id) { setLand(it.land).then(() => select(id, fly, keep)); return; }
   if (it.type === 'journey') { S.ctx = null; setLinks(null); startJourney(id); return; }
   if (it.type !== 'journey' && J && (PHONE || !(it.type === 'place' || it.type === 'battle'))) stopJourney(PHONE);
+  suspendMode();
   setLinks(S.ctx ? ITEMS[S.ctx] : null);
   S.sel = id; renderCard(it); setHighlight(it);
   if (fly && it.x != null) {
@@ -526,7 +533,7 @@ function showPlaces(ids) {   // the assistant asks the map to mark a set of plac
 function closeCard() {
   const was = card.classList.contains('open'); card.classList.remove('open'); S.sel = null; S.ctx = null; setLinks(null); setHighlight(null); dirty = true;
   if (was) { const a = document.activeElement; if (cardOpener && cardOpener.isConnected && (!a || a === document.body || card.contains(a))) tryRun(() => cardOpener.focus({ preventScroll: true })); }
-  cardOpener = null; syncUrl();
+  cardOpener = null; syncUrl(); resumeMode();
 }
 card.addEventListener('click', e => {
   const t = e.target.closest('[data-go],[data-close],[data-stage]'); if (!t) return;
@@ -567,7 +574,8 @@ function spline(P) {
   out.push(pts[pts.length - 1]); return out;
 }
 function startJourney(id) {
-  stopJourney(true); const it = ITEMS[id]; if (!it || !it.stages || it.stages.length < 2) return;
+  const it = ITEMS[id]; if (!it || !it.stages || it.stages.length < 2) return;
+  if (MODE) MODE.stop(); stopJourney(true); showBarPart('journey');
   const raw = it.path && it.path.length > 3 ? it.path : spline(it.stages.map(s => [s.x, s.y]));
   const pts = densify(raw, 1.5).map(p => [clamp(p[0], 1, W - 1), clamp(p[1], 1, H - 1)]); const cum = [0];
   for (let i = 1; i < pts.length; i++) cum.push(cum[i - 1] + Math.hypot(pts[i][0] - pts[i - 1][0], pts[i][1] - pts[i - 1][1]));
@@ -680,6 +688,7 @@ window.addEventListener('keydown', e => {
   if ((e.key === 'Enter' || e.key === ' ') && e.target.matches && e.target.matches('[data-kb]')) { e.preventDefault(); e.target.click(); return; }
   if (e.target.closest && e.target.closest('input,textarea,select')) { if (e.key === 'Escape') e.target.blur(); return; }
   if (e.key === '/') { e.preventDefault(); document.body.classList.remove('nopanel'); q.focus(); q.select(); }
+  if (runHooks(hooks.key, e)) { e.preventDefault(); return; }
   if (e.key === ' ' && J) { e.preventDefault(); setPlaying(!J.playing); }
   if (J && e.key === 'ArrowRight') gotoStage(J.stage + 1, true); if (J && e.key === 'ArrowLeft') gotoStage(J.stage - 1, true);
 });
@@ -690,7 +699,7 @@ $('#btn-home').addEventListener('click', home);
 const togglePanel = () => { document.body.classList.toggle('nopanel'); dirty = true; }; $('#btn-panel').addEventListener('click', togglePanel); $('#btn-panel2').addEventListener('click', togglePanel);
 function home() { tween = null; const k = Math.max(W, H * 1.13) / 2352, cx = W * 0.489, cy = H * 0.487; controls.target.set(wx(cx), 0, wz(cy)); camera.position.set(wx(cx), 2350 * k * VF, wz(cy) + 2050 * k * VF); camera.lookAt(controls.target); dirty = true; }
 function clearLand() {
-  if (J) stopJourney(true); closeCard(); hiLines.forEach(dropLine); hiLines = [];
+  runHooks(hooks.clear); if (J) stopJourney(true); closeCard(); hiLines.forEach(dropLine); hiLines = [];
   for (const k of ['water', 'roads', 'realms']) { ink[k].forEach(dropLine); ink[k] = []; }
   if (mesh) { terrain.remove(mesh); mesh.geometry.dispose(); mesh.material.map.dispose(); if (mesh.userData.grain) mesh.userData.grain.dispose(); mesh.material.dispose(); mesh = null; }
   if (cv) { cv.width = cv.height = 0; cv = null; }
@@ -712,7 +721,7 @@ function setLand(id, view) {
     decodeHeights(); applyCanopy(); setLoad(0.66); await yieldPaint(); if (LAND !== L) return;
     buildTerrain(); redraw(); setLoad(0.8); await yieldPaint(); if (LAND !== L) return;
     buildInk(); syncInk(); buildLabels(); buildSprites(); setLoad(0.92); await yieldPaint(); if (LAND !== L) return;
-    buildPanel();
+    buildPanel(); runHooks(hooks.land, L);
     controls.maxDistance = Math.max(W, H) * 1.85 * VF; if (view) applyView(view); else home(); landBusy = null; dirty = true; syncUrl(); noteResume(null);
   })();
   return landBusy;
@@ -756,9 +765,10 @@ function frame(now) {
   const cx = camera.position.x + W / 2, cy = H / 2 - camera.position.z;
   if (cx > 0 && cx < W && cy > 0 && cy < H) { const fl = hAt(cx, cy) * EX + 6; if (camera.position.y < fl) { camera.position.y = fl; dirty = true; } }
   if (J) { stepJourney(dt); if (J && J.playing) dirty = true; }
+  if (runHooks(hooks.frame, dt, now)) dirty = true;
   if (dirty) viewT = now;
   if (viewT && now - viewT > 500) { viewT = 0; saveView(); }
-  if (dirty) { dirty = false; const ds = 1 / (0.0075 * camera.position.distanceTo(controls.target)); for (const m of dashMats) m.dashScale = ds; camera.updateMatrixWorld(); updateSprites(); renderer.render(scene, camera); updateLabels(); if (J) stepJourney(0); }
+  if (dirty) { dirty = false; const ds = 1 / (0.0075 * camera.position.distanceTo(controls.target)); for (const m of dashMats) m.dashScale = ds; camera.updateMatrixWorld(); updateSprites(); renderer.render(scene, camera); updateLabels(); if (J) stepJourney(0); runHooks(hooks.draw); }
   requestAnimationFrame(frame);
 }
 let booting = true;
@@ -907,6 +917,7 @@ const aboutEl = $('#about'), panelEl = $('#panel'), chatEl = $('#chat'), menuBtn
 const layerOpeners = {}; let prevLayer = null;
 function topLayer() {
   if (aboutEl.classList.contains('open')) return 'about';
+  for (const d of DIALOGS) if (document.body.classList.contains('dlg-' + d.name)) return d.name;
   if (document.body.classList.contains('chat')) return 'chat';
   if (PHONE && document.body.classList.contains('menu')) return 'menu';
   return null;
@@ -914,26 +925,30 @@ function topLayer() {
 function syncLayers() {
   const cur = topLayer(), b = document.body;
   menuBtn.setAttribute('aria-expanded', PHONE && b.classList.contains('menu') ? 'true' : 'false');
-  const modal = cur === 'about' ? 'about' : PHONE && cur ? cur : null, keep = modal === 'chat' ? chatEl : modal === 'menu' ? panelEl : null;
+  const dlg = n => DIALOGS.find(d => d.name === n), box = n => (dlg(n) ? dlg(n).el : n === 'about' ? aboutEl : n === 'chat' ? chatEl : panelEl);
+  const modal = cur === 'about' || dlg(cur) ? cur : PHONE && cur ? cur : null, keep = modal === 'chat' ? chatEl : modal === 'menu' ? panelEl : null;
   for (const el of document.querySelectorAll('#topbar,#panel,#card,#jbar,.tools,#btn-panel,#chat,#hint')) el.inert = !!modal && el !== keep;
   if (cur === prevLayer) return;
   const was = prevLayer; prevLayer = cur;
   if (cur) {
-    const a = document.activeElement; layerOpeners[cur] = a && a !== document.body && a !== document.documentElement && !(cur === 'about' ? aboutEl : cur === 'chat' ? chatEl : panelEl).contains(a) ? a : null;
-    if (!booting) tryRun(() => (cur === 'about' ? $('#about>div') : cur === 'chat' ? chatEl : panelEl).focus({ preventScroll: true }));
+    const a = document.activeElement; layerOpeners[cur] = a && a !== document.body && a !== document.documentElement && !box(cur).contains(a) ? a : null;
+    if (!booting) tryRun(() => (dlg(cur) ? dlg(cur).focus || dlg(cur).el : cur === 'about' ? $('#about>div') : cur === 'chat' ? chatEl : panelEl).focus({ preventScroll: true }));
   } else if (was) {
-    const a = document.activeElement, op = layerOpeners[was] || (was === 'about' ? $('#btn-about') : was === 'menu' ? menuBtn : [...document.querySelectorAll('[data-chat]')].find(x => x.checkVisibility ? x.checkVisibility() : x.offsetParent));
-    if (op && op.isConnected && (!a || a === document.body || a === document.documentElement || (was === 'about' ? aboutEl : was === 'chat' ? chatEl : panelEl).contains(a))) tryRun(() => op.focus({ preventScroll: true }));
+    const a = document.activeElement, op = layerOpeners[was] || (dlg(was) ? null : was === 'about' ? $('#btn-about') : was === 'menu' ? menuBtn : [...document.querySelectorAll('[data-chat]')].find(x => x.checkVisibility ? x.checkVisibility() : x.offsetParent));
+    if (op && op.isConnected && (!a || a === document.body || a === document.documentElement || box(was).contains(a))) tryRun(() => op.focus({ preventScroll: true }));
   }
 }
 new MutationObserver(syncLayers).observe(document.body, { attributes: true, attributeFilter: ['class'] });
 new MutationObserver(syncLayers).observe(aboutEl, { attributes: true, attributeFilter: ['class'] });
 function closeTopLayer() {   // one layer per press: about, chat, menu, journey or card, search results
   if (aboutEl.classList.contains('open')) { aboutEl.classList.remove('open'); return true; }
+  for (const d of DIALOGS) if (document.body.classList.contains('dlg-' + d.name)) { document.body.classList.remove('dlg-' + d.name); return true; }
   if (CHAT && CHAT.isOpen()) { CHAT.setOpen(false); return true; }
   if (PHONE && document.body.classList.contains('menu')) { document.body.classList.remove('menu'); return true; }
   if (J) { stopJourney(); return true; }
   if (S.sel) { closeCard(); return true; }
+  if (runHooks(hooks.escape)) return true;
+  if (MODE) { MODE.stop(); return true; }
   if (res.classList.contains('open')) { q.value = ''; search(''); closeResults(); return true; }
   return false;
 }
@@ -952,6 +967,33 @@ const onRM = () => {
 };
 if (mqRM.addEventListener) mqRM.addEventListener('change', onRM); else if (mqRM.addListener) mqRM.addListener(onRM);
 
+/* ---------- modules: the bar modes and the shared context ---------- */
+function showBarPart(name) { for (const c of bar.children) c.hidden = c.dataset.m !== name; bar.dataset.mode = name; }
+function openMode(m) {   // a module takes the bottom bar; a journey or another mode stops first
+  if (J) stopJourney(); if (MODE && MODE !== m) MODE.stop();
+  MODE = m; m.suspended = false; showBarPart(m.name); bar.setAttribute('aria-label', m.label || 'Mode'); bar.classList.add('open'); document.body.classList.add('journey', 'mode-' + m.name); dirty = true;
+}
+function closeMode(m) {
+  if (MODE !== m) return; MODE = null; bar.classList.remove('open'); bar.setAttribute('aria-label', 'Journey'); document.body.classList.remove('journey', 'mode-' + m.name); dirty = true;
+}
+function suspendMode() {   // upright phone: the card sheet takes the place of the bar until the card closes
+  if (!MODE || MODE.suspended || !PHONE || LANDSCAPE) return; MODE.suspended = true; bar.classList.remove('open'); document.body.classList.remove('journey'); dirty = true;
+}
+function resumeMode() { if (!MODE || !MODE.suspended) return; MODE.suspended = false; bar.classList.add('open'); document.body.classList.add('journey'); dirty = true; }
+const MOD = {
+  THREE, scene, camera, renderer, controls, canvas, terrain, D, ITEMS, S, hooks, params, bar, card,
+  $, esc, clamp, tryRun, say, kbify, hAt, wx, wz, project, densify, spline, makeLine, dropLine, TYPE_NAME,
+  flyTo, select, closeCard, setHighlight, setLand, home, openMode, closeMode, PHONE0,
+  get LAND() { return LAND; }, get W() { return W; }, get H() { return H; }, get EX() { return EX; }, get VF() { return VF; },
+  get PHONE() { return PHONE; }, get LANDSCAPE() { return LANDSCAPE; }, get RM() { return RM; }, get vw() { return vw; }, get vh() { return vh; },
+  get J() { return J; }, get MODE() { return MODE; }, get tween() { return tween; }, get booting() { return booting; },
+  dirty() { dirty = true; },
+  dialog(name, el, focus) {   // register a modal dialog; open() and close() change the body class, the layer code does focus, inert and Escape
+    DIALOGS.push({ name, el, focus }); const c = 'dlg-' + name, b = document.body;
+    return { open: () => b.classList.add(c), close: () => b.classList.remove(c), isOpen: () => b.classList.contains(c) };
+  },
+};
+/* MODULES: each module exports init<Name>(MOD) and is started here, before boot() */
 const CHAT = initChat({ ITEMS, D, S, TYPE_NAME, ROLE_NAME, esc, fold, select, showPlaces, landId: () => (LAND ? LAND.id : null), onLayout: () => { dirty = true; } });
-window.__api = { get RM() { return RM; }, get tween() { return tween; }, syncUrl, finishTween, S, ITEMS, D, CHAT, showPlaces, setSnap, showHint, get PHONE() { return PHONE; }, get VF() { return VF; }, setLand, get LAND() { return LAND; }, select, flyTo, startJourney, stopJourney, setPlaying, gotoStage, home, get J() { return J; }, camera, controls, labels };
+window.__api = { MOD, get MODE() { return MODE; }, get RM() { return RM; }, get tween() { return tween; }, syncUrl, finishTween, S, ITEMS, D, CHAT, showPlaces, setSnap, showHint, get PHONE() { return PHONE; }, get VF() { return VF; }, setLand, get LAND() { return LAND; }, select, flyTo, startJourney, stopJourney, setPlaying, gotoStage, home, get J() { return J; }, camera, controls, labels };
 boot().catch(e => { document.body.classList.add('ready'); $('#loading').textContent = 'The map did not load: ' + e.message; console.error(e); });

@@ -1,0 +1,293 @@
+{
+ "id": "tree:edain",
+ "title": "The Three Houses of the Edain",
+ "sub": "Bëor, Marach and Haldad down to Húrin and Tuor",
+ "blurb": "The three peoples of Men who came into Beleriand, with the lines that lead to Beren, Húrin and Huor, Túrin, Nienor and Tuor. The houses are joined by marriages, shown as spouses with notes.",
+ "sources": [
+  "The Silmarillion, genealogical tables",
+  "The Silmarillion, Of the Coming of Men into Beleriand",
+  "The Silmarillion, Of Túrin Turambar"
+ ],
+ "confidence": "medium",
+ "notes": [
+  "Early drafts give Hador a different father and place Húrin and Huor under a son named Gumlin; the published text is followed.",
+  "Chieftains between Baran and Bregor are left out because their order is not certain.",
+  "Túrin married his sister Nienor, who called herself Níniel; she is listed only as his sister."
+ ],
+ "roots": [
+  {
+   "name": "Bëor the Old",
+   "id": "person:beor",
+   "note": "First lord of the Edain in Beleriand",
+   "unions": [
+    {
+     "spouse": null,
+     "children": [
+      {
+       "name": "Lords of the House of Bëor",
+       "id": null,
+       "note": "Baran down to Bregor",
+       "gap": true,
+       "unions": [
+        {
+         "spouse": null,
+         "children": [
+          {
+           "name": "Barahir",
+           "id": "person:barahir",
+           "note": "Lord of the House of Bëor",
+           "unions": [
+            {
+             "spouse": {
+              "name": "Emeldir",
+              "id": null,
+              "note": "the Man-hearted"
+             },
+             "children": [
+              {
+               "name": "Beren",
+               "id": "person:beren",
+               "note": "Won Lúthien, took a Silmaril",
+               "tree": "tree:half-elven"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "name": "Bregolas",
+           "id": null,
+           "note": "Younger son of Bregor",
+           "unions": [
+            {
+             "spouse": null,
+             "children": [
+              {
+               "name": "Baragund",
+               "id": null,
+               "note": "Father of Morwen",
+               "unions": [
+                {
+                 "spouse": null,
+                 "children": []
+                }
+               ]
+              },
+              {
+               "name": "Belegund",
+               "id": null,
+               "note": "Father of Rían",
+               "unions": [
+                {
+                 "spouse": null,
+                 "children": []
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Marach",
+   "id": null,
+   "note": "Leader of the Third House of Men",
+   "unions": [
+    {
+     "spouse": null,
+     "children": [
+      {
+       "name": "Malach Aradan",
+       "id": null,
+       "note": "Son of Marach",
+       "unions": [
+        {
+         "spouse": null,
+         "children": [
+          {
+           "name": "Hador Lórindol",
+           "id": "person:hador",
+           "note": "Lord of Dor-lómin",
+           "dates": "fell in the Dagor Bragollach",
+           "unions": [
+            {
+             "spouse": null,
+             "children": [
+              {
+               "name": "Galdor",
+               "id": "person:galdor",
+               "note": "Called the Tall, lord of Dor-lómin",
+               "unions": [
+                {
+                 "spouse": {
+                  "name": "Hareth",
+                  "id": null,
+                  "note": "daughter of Halmir of Haleth"
+                 },
+                 "children": [
+                  {
+                   "name": "Húrin Thalion",
+                   "id": "person:hurin",
+                   "note": "Lord of Dor-lómin",
+                   "unions": [
+                    {
+                     "spouse": {
+                      "name": "Morwen",
+                      "id": "person:morwen",
+                      "note": "daughter of Baragund of Bëor"
+                     },
+                     "children": [
+                      {
+                       "name": "Túrin Turambar",
+                       "id": "person:turin",
+                       "note": "Son of Húrin"
+                      },
+                      {
+                       "name": "Nienor",
+                       "id": "person:nienor",
+                       "note": "Daughter of Húrin, called Níniel"
+                      }
+                     ]
+                    }
+                   ]
+                  },
+                  {
+                   "name": "Huor",
+                   "id": "person:huor",
+                   "note": "Brother of Húrin",
+                   "unions": [
+                    {
+                     "spouse": {
+                      "name": "Rían",
+                      "id": null,
+                      "note": "daughter of Belegund of Bëor"
+                     },
+                     "children": [
+                      {
+                       "name": "Tuor",
+                       "id": "person:tuor",
+                       "note": "Husband of Idril, Eärendil's father",
+                       "tree": "tree:half-elven"
+                      }
+                     ]
+                    }
+                   ]
+                  }
+                 ]
+                }
+               ]
+              },
+              {
+               "name": "Gundor",
+               "id": null,
+               "note": "Younger son, slain with Hador"
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Haldad",
+   "id": null,
+   "note": "Leader of the Haladin, slain by orcs",
+   "unions": [
+    {
+     "spouse": null,
+     "children": [
+      {
+       "name": "Haldar",
+       "id": null,
+       "note": "Son of Haldad, slain by orcs",
+       "unions": [
+        {
+         "spouse": null,
+         "children": [
+          {
+           "name": "Haldan",
+           "id": null,
+           "note": "Lord of the Haladin",
+           "unions": [
+            {
+             "spouse": null,
+             "children": [
+              {
+               "name": "Halmir",
+               "id": null,
+               "note": "Lord of the Haladin",
+               "unions": [
+                {
+                 "spouse": null,
+                 "children": [
+                  {
+                   "name": "Haldir",
+                   "id": null,
+                   "note": "Lord of the Haladin",
+                   "dates": "fell in the Nirnaeth Arnoediad",
+                   "unions": [
+                    {
+                     "spouse": {
+                      "name": "Glóredhel",
+                      "id": null,
+                      "note": "daughter of Hador"
+                     },
+                     "children": [
+                      {
+                       "name": "Handir",
+                       "id": null,
+                       "note": "Lord of Brethil",
+                       "unions": [
+                        {
+                         "spouse": null,
+                         "children": [
+                          {
+                           "name": "Brandir",
+                           "id": "person:brandir",
+                           "note": "Called the Lame, lord of Brethil"
+                          }
+                         ]
+                        }
+                       ]
+                      }
+                     ]
+                    }
+                   ]
+                  }
+                 ]
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "name": "Haleth",
+       "id": "person:haleth",
+       "note": "Led the Haladin, called the Lady"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

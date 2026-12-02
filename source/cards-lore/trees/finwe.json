@@ -1,0 +1,263 @@
+{
+ "id": "tree:finwe",
+ "title": "The House of Finwë",
+ "sub": "Noldorin royal line from Aman to Middle-earth",
+ "blurb": "The descendants of Finwë through his three-fold line: Fëanor and his sons, Fingolfin's house, and Finarfin's house, down to Celebrían.",
+ "sources": [
+  "The Silmarillion, genealogical tables",
+  "The Silmarillion, Of the Noldor in Beleriand"
+ ],
+ "confidence": "high",
+ "notes": [
+  "Gil-galad is Fingon's son in the published Silmarillion; later texts make him a son of Orodreth.",
+  "Amrod and Amras are twins; Maedhros through Curufin follow the published table order.",
+  "Celebrimbor's mother is not named in the published texts, so the spouse of Curufin is left blank."
+ ],
+ "roots": [
+  {
+   "name": "Finwë",
+   "id": "person:finwe",
+   "note": "First King of the Noldor",
+   "dates": "died Y.T. 1495",
+   "unions": [
+    {
+     "spouse": {
+      "name": "Míriel Serindë",
+      "id": null,
+      "note": "first wife, the embroiderer"
+     },
+     "children": [
+      {
+       "name": "Fëanor",
+       "id": "person:feanor",
+       "note": "Maker of the Silmarils",
+       "unions": [
+        {
+         "spouse": {
+          "name": "Nerdanel",
+          "id": null,
+          "note": "daughter of Mahtan"
+         },
+         "children": [
+          {
+           "name": "Maedhros",
+           "id": "person:maedhros",
+           "note": "eldest son"
+          },
+          {
+           "name": "Maglor",
+           "id": "person:maglor",
+           "note": "singer"
+          },
+          {
+           "name": "Celegorm",
+           "id": "person:celegorm",
+           "note": "the Fair"
+          },
+          {
+           "name": "Caranthir",
+           "id": "person:caranthir",
+           "note": "the Dark"
+          },
+          {
+           "name": "Curufin",
+           "id": "person:curufin",
+           "note": "the Crafty",
+           "unions": [
+            {
+             "spouse": null,
+             "children": [
+              {
+               "name": "Celebrimbor",
+               "id": "person:celebrimbor",
+               "note": "Smith of Eregion"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "name": "Amrod",
+           "id": null,
+           "note": "twin of Amras"
+          },
+          {
+           "name": "Amras",
+           "id": null,
+           "note": "twin of Amrod"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "spouse": {
+      "name": "Indis",
+      "id": null,
+      "note": "second wife, of the Vanyar"
+     },
+     "children": [
+      {
+       "name": "Fingolfin",
+       "id": "person:fingolfin",
+       "note": "High King of the Noldor",
+       "unions": [
+        {
+         "spouse": {
+          "name": "Anairë",
+          "id": null,
+          "note": "wife of Fingolfin"
+         },
+         "children": [
+          {
+           "name": "Fingon",
+           "id": "person:fingon",
+           "note": "High King after Fingolfin",
+           "unions": [
+            {
+             "spouse": null,
+             "children": [
+              {
+               "name": "Gil-galad",
+               "id": "person:gil-galad",
+               "note": "Last High King of the Noldor"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "name": "Turgon",
+           "id": "person:turgon",
+           "note": "King of Gondolin",
+           "unions": [
+            {
+             "spouse": {
+              "name": "Elenwë",
+              "id": null,
+              "note": "lost crossing the Helcaraxë"
+             },
+             "children": [
+              {
+               "name": "Idril",
+               "id": "person:idril",
+               "note": "Celebrindal, wife of Tuor",
+               "tree": "tree:half-elven"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "name": "Aredhel",
+           "id": "person:aredhel",
+           "note": "the White Lady of Gondolin",
+           "unions": [
+            {
+             "spouse": {
+              "name": "Eöl",
+              "id": "person:eol",
+              "note": "the Dark Elf"
+             },
+             "children": [
+              {
+               "name": "Maeglin",
+               "id": "person:maeglin",
+               "note": "Traitor of Gondolin"
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "name": "Finarfin",
+       "id": "person:finarfin",
+       "note": "King of the Noldor in Aman",
+       "unions": [
+        {
+         "spouse": {
+          "name": "Eärwen",
+          "id": null,
+          "note": "daughter of Olwë of Alqualondë"
+         },
+         "children": [
+          {
+           "name": "Finrod Felagund",
+           "id": "person:finrod-felagund",
+           "note": "King of Nargothrond"
+          },
+          {
+           "name": "Orodreth",
+           "id": "person:orodreth",
+           "note": "King of Nargothrond",
+           "unions": [
+            {
+             "spouse": null,
+             "children": [
+              {
+               "name": "Finduilas",
+               "id": null,
+               "note": "daughter of Orodreth"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "name": "Angrod",
+           "id": null,
+           "note": "lord of Dorthonion"
+          },
+          {
+           "name": "Aegnor",
+           "id": null,
+           "note": "lord of Dorthonion"
+          },
+          {
+           "name": "Galadriel",
+           "id": "person:galadriel",
+           "note": "Lady of Lothlórien",
+           "unions": [
+            {
+             "spouse": {
+              "name": "Celeborn",
+              "id": "person:celeborn",
+              "note": "Prince of Doriath"
+             },
+             "children": [
+              {
+               "name": "Celebrían",
+               "id": "person:celebrian",
+               "note": "wife of Elrond",
+               "unions": [
+                {
+                 "spouse": {
+                  "name": "Elrond",
+                  "id": "person:elrond",
+                  "note": "Master of Rivendell",
+                  "tree": "tree:half-elven"
+                 },
+                 "children": []
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

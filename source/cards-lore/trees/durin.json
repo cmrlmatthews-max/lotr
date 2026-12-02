@@ -1,0 +1,290 @@
+{
+ "id": "tree:durin",
+ "title": "Durin's Folk",
+ "sub": "The line of Durin from Khazad-dûm to Erebor",
+ "blurb": "Shows the royal line of Durin's Folk from Durin the Deathless through Thrór and Thorin Oakenshield, with the Iron Hills line of Dáin Ironfoot and Borin's line down to Gimli.",
+ "sources": [
+  "The Lord of the Rings, Appendix A (III): Durin's Folk",
+  "The Hobbit"
+ ],
+ "confidence": "medium",
+ "notes": [
+  "Four generations from Thorin I to Náin II are grouped in a gap node, since only some have cards.",
+  "Durin the Deathless is said to return as each later Durin; those kings are not listed.",
+  "Borin is shown as Dáin I's brother, which places Balin, Dwalin, Óin, Glóin and Gimli as kin of the royal line."
+ ],
+ "roots": [
+  {
+   "name": "Durin the Deathless",
+   "id": "person:durin-the-deathless",
+   "note": "Eldest of the Seven Fathers of Dwarves",
+   "unions": [
+    {
+     "spouse": null,
+     "children": [
+      {
+       "name": "Heirs bearing the name Durin",
+       "id": null,
+       "note": "Durin II to Durin V",
+       "gap": true,
+       "unions": [
+        {
+         "spouse": null,
+         "children": [
+          {
+           "name": "Durin VI",
+           "id": "person:durin-vi",
+           "note": "Slain by the Balrog",
+           "dates": "died T.A. 1980",
+           "unions": [
+            {
+             "spouse": null,
+             "children": [
+              {
+               "name": "Náin I",
+               "id": null,
+               "note": "Slain by the Balrog",
+               "dates": "died T.A. 1981",
+               "unions": [
+                {
+                 "spouse": null,
+                 "children": [
+                  {
+                   "name": "Thráin I",
+                   "id": "person:thrain-i",
+                   "note": "Founded the Lonely Mountain realm",
+                   "unions": [
+                    {
+                     "spouse": null,
+                     "children": [
+                      {
+                       "name": "Thorin I, Glóin, Óin and Náin II",
+                       "id": null,
+                       "note": "Four generations of the line",
+                       "gap": true,
+                       "unions": [
+                        {
+                         "spouse": null,
+                         "children": [
+                          {
+                           "name": "Dáin I",
+                           "id": null,
+                           "note": "King of Durin's Folk, slain by dragons",
+                           "dates": "died T.A. 2589",
+                           "unions": [
+                            {
+                             "spouse": null,
+                             "children": [
+                              {
+                               "name": "Thrór",
+                               "id": "person:thror",
+                               "note": "King under the Mountain",
+                               "unions": [
+                                {
+                                 "spouse": null,
+                                 "children": [
+                                  {
+                                   "name": "Thráin II",
+                                   "id": "person:thrain-ii",
+                                   "note": "Father of Thorin Oakenshield",
+                                   "unions": [
+                                    {
+                                     "spouse": null,
+                                     "children": [
+                                      {
+                                       "name": "Thorin Oakenshield",
+                                       "id": "person:thorin-oakenshield",
+                                       "note": "Leader of the Quest of Erebor",
+                                       "dates": "died T.A. 2941"
+                                      },
+                                      {
+                                       "name": "Frerin",
+                                       "id": "person:frerin",
+                                       "note": "Slain at Azanulbizar"
+                                      },
+                                      {
+                                       "name": "Dís",
+                                       "id": "person:dis",
+                                       "note": "Daughter of Thráin II",
+                                       "unions": [
+                                        {
+                                         "spouse": null,
+                                         "children": [
+                                          {
+                                           "name": "Fíli",
+                                           "id": "person:fili",
+                                           "note": "Nephew of Thorin, fell at Erebor"
+                                          },
+                                          {
+                                           "name": "Kíli",
+                                           "id": "person:kili",
+                                           "note": "Nephew of Thorin, fell at Erebor"
+                                          }
+                                         ]
+                                        }
+                                       ]
+                                      }
+                                     ]
+                                    }
+                                   ]
+                                  }
+                                 ]
+                                }
+                               ]
+                              },
+                              {
+                               "name": "Frór",
+                               "id": null,
+                               "note": "Slain with Dáin I"
+                              },
+                              {
+                               "name": "Grór",
+                               "id": null,
+                               "note": "Lord of the Iron Hills",
+                               "unions": [
+                                {
+                                 "spouse": null,
+                                 "children": [
+                                  {
+                                   "name": "Náin",
+                                   "id": "person:nain",
+                                   "note": "Slain by Azog at Moria",
+                                   "dates": "died T.A. 2799",
+                                   "unions": [
+                                    {
+                                     "spouse": null,
+                                     "children": [
+                                      {
+                                       "name": "Dáin II Ironfoot",
+                                       "id": "person:dain-ii-ironfoot",
+                                       "note": "King under the Mountain",
+                                       "dates": "died T.A. 3019",
+                                       "unions": [
+                                        {
+                                         "spouse": null,
+                                         "children": [
+                                          {
+                                           "name": "Thorin III Stonehelm",
+                                           "id": "person:thorin-iii-stonehelm",
+                                           "note": "King under the Mountain after Dáin"
+                                          }
+                                         ]
+                                        }
+                                       ]
+                                      }
+                                     ]
+                                    }
+                                   ]
+                                  }
+                                 ]
+                                }
+                               ]
+                              }
+                             ]
+                            }
+                           ]
+                          },
+                          {
+                           "name": "Borin",
+                           "id": null,
+                           "note": "Brother of Dáin I",
+                           "unions": [
+                            {
+                             "spouse": null,
+                             "children": [
+                              {
+                               "name": "Farin",
+                               "id": null,
+                               "unions": [
+                                {
+                                 "spouse": null,
+                                 "children": [
+                                  {
+                                   "name": "Fundin",
+                                   "id": "person:fundin",
+                                   "unions": [
+                                    {
+                                     "spouse": null,
+                                     "children": [
+                                      {
+                                       "name": "Balin",
+                                       "id": "person:balin",
+                                       "note": "Lord of Moria, slain there",
+                                       "dates": "died T.A. 2994"
+                                      },
+                                      {
+                                       "name": "Dwalin",
+                                       "id": "person:dwalin",
+                                       "note": "Companion of Thorin Oakenshield"
+                                      }
+                                     ]
+                                    }
+                                   ]
+                                  },
+                                  {
+                                   "name": "Gróin",
+                                   "id": null,
+                                   "unions": [
+                                    {
+                                     "spouse": null,
+                                     "children": [
+                                      {
+                                       "name": "Óin",
+                                       "id": "person:oin",
+                                       "note": "Companion of Thorin Oakenshield"
+                                      },
+                                      {
+                                       "name": "Glóin",
+                                       "id": "person:gloin",
+                                       "note": "Companion of Thorin, father of Gimli",
+                                       "unions": [
+                                        {
+                                         "spouse": null,
+                                         "children": [
+                                          {
+                                           "name": "Gimli",
+                                           "id": "person:gimli",
+                                           "note": "Of the Fellowship, Lord of the Glittering Caves"
+                                          }
+                                         ]
+                                        }
+                                       ]
+                                      }
+                                     ]
+                                    }
+                                   ]
+                                  }
+                                 ]
+                                }
+                               ]
+                              }
+                             ]
+                            }
+                           ]
+                          }
+                         ]
+                        }
+                       ]
+                      }
+                     ]
+                    }
+                   ]
+                  }
+                 ]
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

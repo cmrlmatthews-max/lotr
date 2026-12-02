@@ -259,7 +259,44 @@ print('knowledge entries', len(know), dict(Counter(i['group'] for i in know)), '
 for it in items.values():   # place and battle cards may point to persons and things; drop refs that do not exist
     if it.get('related'): it['related'] = [r for r in it['related'] if r in items]
 print('expansion: new places', nplaces, '| persons', sum(1 for i in lore if i['type'] == 'person'), '| things', sum(1 for i in lore if i['type'] == 'thing'), '| places with links', sum(1 for i in items.values() if i.get('linked')))
-data = {'lands': lands, 'items': items, 'art': art}
+# ---- family trees, the War of the Ring timeline, read-along stops, film scenes (all optional files) ----
+opt = lambda p, default: json.load(open(p)) if os.path.exists(p) else default
+TREE_ORDER = ['finwe', 'half-elven', 'edain', 'elros', 'elendil', 'stewards', 'eorl', 'durin', 'hobbits', 'gamgee']
+trees = []
+def tree_fix(p, tid):
+    if p.get('id') and (p['id'] not in items or items[p['id']]['type'] != 'person'): warn.append(f"{tid}: unknown person id {p['id']!r}"); p['id'] = None
+    for u in p.get('unions') or []:
+        if u.get('spouse'): tree_fix(u['spouse'], tid)
+        for c in u.get('children') or []: tree_fix(c, tid)
+for n in TREE_ORDER:
+    t = opt(R + '/source/cards-lore/trees/' + n + '.json', None)
+    if not t: continue
+    for r in t['roots']: tree_fix(r, t['id'])
+    trees.append(t)
+TL = opt(R + '/source/cards/timeline.json', None)
+if TL:
+    for jid, L in TL.get('journeys', {}).items():
+        if jid not in items: warn.append('timeline: unknown journey ' + jid)
+    TL['battles'] = [b for b in TL.get('battles', []) if b['id'] in items]
+    for e in TL.get('events', []):
+        e['at'] = [i for i in e.get('at') or [] if i in items]; e['cards'] = [i for i in e.get('cards') or [] if i in items]
+nstops = 0
+for n in ['hob', 'fotr', 'tt', 'rotk', 'silm']:
+    for t in opt(R + '/source/knowledge/tour_' + n + '.json', []):
+        it = items.get(t['id'])
+        if not it: warn.append('tour: unknown chapter ' + t['id']); continue
+        st = [{'at': x['at'], 'note': x['note']} for x in t['stops'] if x['at'] in items]
+        if len(st) != len(t['stops']): warn.append(f"tour {t['id']}: {len(t['stops']) - len(st)} stops with unknown ids")
+        if st: it['stops'] = st; nstops += len(st)
+films = []
+for k in ['fotr', 'tt', 'rotk', 'auj', 'dos', 'bofa']:
+    f = opt(R + '/source/knowledge/film_' + k + '.json', None)
+    if not f: continue
+    for sc in f['scenes']:
+        sc['places'] = [i for i in sc.get('places') or [] if i in items]; sc['chapters'] = [i for i in sc.get('chapters') or [] if i in items]
+    films.append(f)
+print('trees', len(trees), '| timeline', bool(TL), '| tour stops', nstops, '| films', len(films))
+data = {'lands': lands, 'items': items, 'art': art, 'trees': trees, 'timeline': TL, 'films': films}
 print('art', {k: sorted(v) for k, v in art.items()})
 subprocess.run(['npx', 'esbuild', 'app.js', '--bundle', '--minify', '--format=iife', '--target=es2020', '--outfile=' + DIST + '/app.js', '--log-level=warning'], cwd=B, check=True)
 app = open(DIST + '/app.js').read().replace('</script', '<\\/script')

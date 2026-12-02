@@ -1,0 +1,169 @@
+{
+ "id": "tree:half-elven",
+ "title": "The Half-elven: the lines of Lúthien and Idril",
+ "sub": "From Thingol and Tuor to Eldarion",
+ "blurb": "Two lines of Elf and Man unite in Eärendil and Elwing, whose sons Elrond and Elros choose different fates; Elrond's line ends in Arwen and Aragorn.",
+ "sources": [
+  "The Silmarillion, genealogical tables",
+  "The Lord of the Rings, Appendix A and Appendix B"
+ ],
+ "confidence": "high",
+ "notes": [
+  "Eärendil and Elwing are listed once as parents; Elwing also appears as child of Dior.",
+  "Arwen and Aragorn's daughters are unnamed in Appendix A, so only Eldarion is shown."
+ ],
+ "roots": [
+  {
+   "name": "Thingol",
+   "id": "person:thingol",
+   "note": "King of Doriath",
+   "unions": [
+    {
+     "spouse": {
+      "name": "Melian",
+      "id": "person:melian",
+      "note": "Maia of Lórien"
+     },
+     "children": [
+      {
+       "name": "Lúthien",
+       "id": "person:luthien",
+       "note": "Fairest of the Children of Ilúvatar",
+       "unions": [
+        {
+         "spouse": {
+          "name": "Beren",
+          "id": "person:beren",
+          "note": "One-handed, son of Barahir",
+          "tree": "tree:edain"
+         },
+         "children": [
+          {
+           "name": "Dior",
+           "id": "person:dior",
+           "note": "Heir of Doriath",
+           "unions": [
+            {
+             "spouse": {
+              "name": "Nimloth",
+              "id": null,
+              "note": "of the Sindar, kin of Celeborn"
+             },
+             "children": [
+              {
+               "name": "Eluréd",
+               "id": null,
+               "note": "twin of Elurín"
+              },
+              {
+               "name": "Elurín",
+               "id": null,
+               "note": "twin of Eluréd"
+              },
+              {
+               "name": "Elwing",
+               "id": "person:elwing",
+               "note": "bearer of the Silmaril"
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Tuor",
+   "id": "person:tuor",
+   "note": "Of the House of Hador",
+   "unions": [
+    {
+     "spouse": {
+      "name": "Idril",
+      "id": "person:idril",
+      "note": "Celebrindal, daughter of Turgon",
+      "tree": "tree:finwe"
+     },
+     "children": [
+      {
+       "name": "Eärendil",
+       "id": "person:earendil",
+       "note": "the Mariner",
+       "unions": [
+        {
+         "spouse": {
+          "name": "Elwing",
+          "id": "person:elwing",
+          "note": "granddaughter of Beren and Lúthien"
+         },
+         "children": [
+          {
+           "name": "Elrond",
+           "id": "person:elrond",
+           "note": "Master of Rivendell",
+           "unions": [
+            {
+             "spouse": {
+              "name": "Celebrían",
+              "id": "person:celebrian",
+              "note": "daughter of Galadriel",
+              "tree": "tree:finwe"
+             },
+             "children": [
+              {
+               "name": "Elladan",
+               "id": "person:elladan",
+               "note": "twin of Elrohir"
+              },
+              {
+               "name": "Elrohir",
+               "id": "person:elrohir",
+               "note": "twin of Elladan"
+              },
+              {
+               "name": "Arwen",
+               "id": "person:arwen",
+               "note": "Evenstar",
+               "unions": [
+                {
+                 "spouse": {
+                  "name": "Aragorn",
+                  "id": "person:aragorn",
+                  "note": "Aragorn II Elessar, King of Gondor",
+                  "tree": "tree:elendil"
+                 },
+                 "children": [
+                  {
+                   "name": "Eldarion",
+                   "id": null,
+                   "note": "son and heir of Aragorn"
+                  }
+                 ]
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "name": "Elros",
+           "id": "person:elros",
+           "note": "First King of Númenor",
+           "tree": "tree:elros"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

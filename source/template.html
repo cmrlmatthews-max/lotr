@@ -380,8 +380,8 @@ body.phone:not(.land) .grab::before{content:"";position:absolute;left:0;right:0;
 <article id="card" class="sheet" role="dialog" aria-label="Details" tabindex="-1"></article>
 
 <div id="jbar" class="sheet" role="region" aria-label="Journey">
-  <div class="row"><span id="jtitle"></span><button id="jprev" title="Previous stage (←)">◀</button><button id="jplay" title="Play or pause (space)">Play</button><button id="jnext" title="Next stage (→)">▶</button><button id="jclose" title="Close the journey (Esc)">Close</button></div>
-  <div id="jstage"></div><div id="jnote"></div>
+  <div class="jb" data-m="journey"><div class="row"><span id="jtitle"></span><button id="jprev" title="Previous stage (←)">◀</button><button id="jplay" title="Play or pause (space)">Play</button><button id="jnext" title="Next stage (→)">▶</button><button id="jclose" title="Close the journey (Esc)">Close</button></div>
+  <div id="jstage"></div><div id="jnote"></div></div>
 </div>
 
 <div class="tools"><button data-chat title="Ask the AI assistant a question">Ask</button><button id="btn-tilt" title="Change between a view from above and a tilted view" aria-label="Tilt the map">2D</button><button id="btn-north" title="Turn north to the top" aria-label="Turn north to the top"><svg class="ic" id="needle" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5 15.6 12H8.4z" fill="#8e2f1f"/><path d="M12 21.5 8.4 12h7.2z" fill="#8a7a5e"/><circle cx="12" cy="12" r="1.5" fill="#33251a"/></svg><span class="tx">North up</span></button><button id="btn-home" title="Show the whole map" aria-label="Show the whole map"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#33251a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/><rect x="8.5" y="8.5" width="7" height="7" rx="1"/></svg><span class="tx">Whole map</span></button><button id="btn-panel2" title="Hide or show the left panel">Panel</button></div>

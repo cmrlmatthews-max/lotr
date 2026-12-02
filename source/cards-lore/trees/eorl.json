@@ -1,0 +1,322 @@
+{
+ "id": "tree:eorl",
+ "title": "The House of Eorl: Kings of Rohan",
+ "sub": "Kings of the Mark from Eorl to Éomer",
+ "blurb": "Shows the Kings of the Mark from Eorl the Young to Théoden, with the change of line after Helm, and the next generation of Théodred, Éomer and Éowyn.",
+ "sources": [
+  "The Lord of the Rings, Appendix A (II): The House of Eorl",
+  "The Lord of the Rings, Appendix B"
+ ],
+ "confidence": "high",
+ "notes": [
+  "Fréaláf Hildeson, Helm's nephew through his sister Hild, begins the second line after Helm's sons died.",
+  "Brego's son Baldor died entering the Paths of the Dead, so Aldor became king.",
+  "Elfwine is named in Appendix A as Éomer's son and heir.",
+  "Helm's sons Háleth and Háma are named in Appendix A; the Háma of Edoras is a different man."
+ ],
+ "roots": [
+  {
+   "name": "Eorl the Young",
+   "id": "person:eorl-the-young",
+   "note": "First King of the Mark",
+   "dates": "died T.A. 2545",
+   "unions": [
+    {
+     "spouse": null,
+     "children": [
+      {
+       "name": "Brego",
+       "id": "person:brego",
+       "note": "Second King, built Meduseld",
+       "unions": [
+        {
+         "spouse": null,
+         "children": [
+          {
+           "name": "Baldor",
+           "id": "person:baldor",
+           "note": "Died on the Paths of the Dead"
+          },
+          {
+           "name": "Aldor the Old",
+           "id": null,
+           "note": "Third King of the Mark",
+           "unions": [
+            {
+             "spouse": null,
+             "children": [
+              {
+               "name": "Fréa",
+               "id": null,
+               "note": "Fourth King",
+               "unions": [
+                {
+                 "spouse": null,
+                 "children": [
+                  {
+                   "name": "Fréawine",
+                   "id": null,
+                   "note": "Fifth King",
+                   "unions": [
+                    {
+                     "spouse": null,
+                     "children": [
+                      {
+                       "name": "Goldwine",
+                       "id": null,
+                       "note": "Sixth King",
+                       "unions": [
+                        {
+                         "spouse": null,
+                         "children": [
+                          {
+                           "name": "Déor",
+                           "id": null,
+                           "note": "Seventh King",
+                           "unions": [
+                            {
+                             "spouse": null,
+                             "children": [
+                              {
+                               "name": "Gram",
+                               "id": null,
+                               "note": "Eighth King, slain by Dunlendings",
+                               "dates": "died T.A. 2741",
+                               "unions": [
+                                {
+                                 "spouse": null,
+                                 "children": [
+                                  {
+                                   "name": "Helm Hammerhand",
+                                   "id": "person:helm-hammerhand",
+                                   "note": "Ninth King, died in the Long Winter",
+                                   "dates": "died T.A. 2759",
+                                   "unions": [
+                                    {
+                                     "spouse": null,
+                                     "children": [
+                                      {
+                                       "name": "Háleth",
+                                       "id": null,
+                                       "note": "Son of Helm, died in the Long Winter"
+                                      },
+                                      {
+                                       "name": "Háma",
+                                       "id": null,
+                                       "note": "Son of Helm, died in the Long Winter"
+                                      }
+                                     ]
+                                    }
+                                   ]
+                                  },
+                                  {
+                                   "name": "Hild",
+                                   "id": null,
+                                   "note": "Sister of Helm",
+                                   "unions": [
+                                    {
+                                     "spouse": null,
+                                     "children": [
+                                      {
+                                       "name": "Fréaláf Hildeson",
+                                       "id": null,
+                                       "note": "Tenth King, began the second line",
+                                       "unions": [
+                                        {
+                                         "spouse": null,
+                                         "children": [
+                                          {
+                                           "name": "Brytta Léofa",
+                                           "id": null,
+                                           "note": "Eleventh King, called Léofa",
+                                           "unions": [
+                                            {
+                                             "spouse": null,
+                                             "children": [
+                                              {
+                                               "name": "Walda",
+                                               "id": null,
+                                               "note": "Twelfth King, slain by hillmen",
+                                               "unions": [
+                                                {
+                                                 "spouse": null,
+                                                 "children": [
+                                                  {
+                                                   "name": "Folca",
+                                                   "id": null,
+                                                   "note": "Thirteenth King, hunter of the boar",
+                                                   "unions": [
+                                                    {
+                                                     "spouse": null,
+                                                     "children": [
+                                                      {
+                                                       "name": "Folcwine",
+                                                       "id": null,
+                                                       "note": "Fourteenth King",
+                                                       "unions": [
+                                                        {
+                                                         "spouse": null,
+                                                         "children": [
+                                                          {
+                                                           "name": "Fengel",
+                                                           "id": null,
+                                                           "note": "Fifteenth King",
+                                                           "unions": [
+                                                            {
+                                                             "spouse": null,
+                                                             "children": [
+                                                              {
+                                                               "name": "Thengel",
+                                                               "id": "person:thengel",
+                                                               "note": "Sixteenth King, lived in Gondor",
+                                                               "unions": [
+                                                                {
+                                                                 "spouse": {
+                                                                  "name": "Morwen of Lossarnach",
+                                                                  "id": null,
+                                                                  "note": "Gondorian wife"
+                                                                 },
+                                                                 "children": [
+                                                                  {
+                                                                   "name": "Théoden",
+                                                                   "id": "person:theoden",
+                                                                   "note": "Seventeenth King of the Mark",
+                                                                   "dates": "died T.A. 3019",
+                                                                   "unions": [
+                                                                    {
+                                                                     "spouse": {
+                                                                      "name": "Elfhild",
+                                                                      "id": null,
+                                                                      "note": "died at Théodred's birth"
+                                                                     },
+                                                                     "children": [
+                                                                      {
+                                                                       "name": "Théodred",
+                                                                       "id": "person:theodred",
+                                                                       "note": "Only son, slain at the Fords of Isen",
+                                                                       "dates": "died T.A. 3019"
+                                                                      }
+                                                                     ]
+                                                                    }
+                                                                   ]
+                                                                  },
+                                                                  {
+                                                                   "name": "Théodwyn",
+                                                                   "id": null,
+                                                                   "note": "Sister of Théoden",
+                                                                   "dates": "died T.A. 3014",
+                                                                   "unions": [
+                                                                    {
+                                                                     "spouse": {
+                                                                      "name": "Éomund",
+                                                                      "id": "person:eomund",
+                                                                      "note": "Chief Marshal of the Riddermark"
+                                                                     },
+                                                                     "children": [
+                                                                      {
+                                                                       "name": "Éomer",
+                                                                       "id": "person:eomer",
+                                                                       "note": "Eighteenth King, Marshal of the Mark",
+                                                                       "unions": [
+                                                                        {
+                                                                         "spouse": {
+                                                                          "name": "Lothíriel",
+                                                                          "id": null,
+                                                                          "note": "of Dol Amroth"
+                                                                         },
+                                                                         "children": [
+                                                                          {
+                                                                           "name": "Elfwine",
+                                                                           "id": null,
+                                                                           "note": "The Fair, nineteenth King"
+                                                                          }
+                                                                         ]
+                                                                        }
+                                                                       ]
+                                                                      },
+                                                                      {
+                                                                       "name": "Éowyn",
+                                                                       "id": "person:eowyn",
+                                                                       "note": "Shieldmaiden of Rohan",
+                                                                       "unions": [
+                                                                        {
+                                                                         "spouse": {
+                                                                          "name": "Faramir",
+                                                                          "id": "person:faramir",
+                                                                          "note": "Prince of Ithilien",
+                                                                          "tree": "tree:stewards"
+                                                                         },
+                                                                         "children": []
+                                                                        }
+                                                                       ]
+                                                                      }
+                                                                     ]
+                                                                    }
+                                                                   ]
+                                                                  }
+                                                                 ]
+                                                                }
+                                                               ]
+                                                              }
+                                                             ]
+                                                            }
+                                                           ]
+                                                          }
+                                                         ]
+                                                        }
+                                                       ]
+                                                      }
+                                                     ]
+                                                    }
+                                                   ]
+                                                  }
+                                                 ]
+                                                }
+                                               ]
+                                              }
+                                             ]
+                                            }
+                                           ]
+                                          }
+                                         ]
+                                        }
+                                       ]
+                                      }
+                                     ]
+                                    }
+                                   ]
+                                  }
+                                 ]
+                                }
+                               ]
+                              }
+                             ]
+                            }
+                           ]
+                          }
+                         ]
+                        }
+                       ]
+                      }
+                     ]
+                    }
+                   ]
+                  }
+                 ]
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

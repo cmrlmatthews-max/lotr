@@ -1,0 +1,142 @@
+{
+ "id": "tree:stewards",
+ "title": "The House of Húrin: Stewards of Gondor",
+ "sub": "Ruling Stewards from Mardil to Faramir",
+ "blurb": "After the last king, Mardil Voronwë began a line of Ruling Stewards descended from Húrin of Emyn Arnen's house. The tree reaches Denethor II, his sons Boromir and Faramir, and Faramir's marriage to Éowyn.",
+ "sources": [
+  "The Lord of the Rings, Appendix A",
+  "The Lord of the Rings, The Return of the King"
+ ],
+ "confidence": "medium",
+ "notes": [
+  "Appendix A lists the Stewards in order but does not state every parent link; middle generations are shown as gaps.",
+  "The first Steward's house is of the line of Húrin of Emyn Arnen, not the Húrin of the First Age.",
+  "Denethor II's wife is Finduilas, daughter of Adrahil of Dol Amroth, not the Finduilas of Nargothrond."
+ ],
+ "roots": [
+  {
+   "name": "Mardil Voronwë",
+   "id": "person:mardil-voronwe",
+   "note": "First Ruling Steward",
+   "dates": "Steward T.A. 2050 to 2080",
+   "unions": [
+    {
+     "spouse": null,
+     "children": [
+      {
+       "name": "Stewards Eradan to Boromir",
+       "id": null,
+       "note": "Eradan to the elder Boromir",
+       "gap": true,
+       "unions": [
+        {
+         "spouse": null,
+         "children": [
+          {
+           "name": "Cirion",
+           "id": "person:cirion",
+           "note": "Steward who gave Calenardhon to Eorl",
+           "dates": "Steward T.A. 2489 to 2567",
+           "unions": [
+            {
+             "spouse": null,
+             "children": [
+              {
+               "name": "Stewards Hallas to Thorondir",
+               "id": null,
+               "note": "Hallas to Thorondir, father to son",
+               "gap": true,
+               "unions": [
+                {
+                 "spouse": null,
+                 "children": [
+                  {
+                   "name": "Turgon the Steward",
+                   "id": null,
+                   "note": "Steward; Ecthelion II's father",
+                   "dates": "Steward T.A. 2882 to 2914",
+                   "unions": [
+                    {
+                     "spouse": null,
+                     "children": [
+                      {
+                       "name": "Ecthelion II",
+                       "id": "person:ecthelion-ii",
+                       "note": "Steward who welcomed Gandalf",
+                       "dates": "Steward T.A. 2914 to 2984",
+                       "unions": [
+                        {
+                         "spouse": null,
+                         "children": [
+                          {
+                           "name": "Denethor II",
+                           "id": "person:denethor-ii",
+                           "note": "Twenty-sixth Ruling Steward",
+                           "dates": "Steward T.A. 2984 to 3019",
+                           "unions": [
+                            {
+                             "spouse": {
+                              "name": "Finduilas of Dol Amroth",
+                              "id": null,
+                              "note": "Sister of Imrahil"
+                             },
+                             "children": [
+                              {
+                               "name": "Boromir",
+                               "id": "person:boromir",
+                               "note": "Captain-General of Gondor",
+                               "dates": "T.A. 2978 to 3019"
+                              },
+                              {
+                               "name": "Faramir",
+                               "id": "person:faramir",
+                               "note": "Last Ruling Steward; Prince of Ithilien",
+                               "dates": "born T.A. 2983",
+                               "unions": [
+                                {
+                                 "spouse": {
+                                  "name": "Éowyn",
+                                  "id": "person:eowyn",
+                                  "note": "Lady of Ithilien",
+                                  "tree": "tree:eorl"
+                                 },
+                                 "children": [
+                                  {
+                                   "name": "Elboron",
+                                   "id": null,
+                                   "note": "Faramir's son; Prince of Ithilien after him"
+                                  }
+                                 ]
+                                }
+                               ]
+                              }
+                             ]
+                            }
+                           ]
+                          }
+                         ]
+                        }
+                       ]
+                      }
+                     ]
+                    }
+                   ]
+                  }
+                 ]
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

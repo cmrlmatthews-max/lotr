@@ -1,0 +1,253 @@
+{
+ "id": "tree:elros",
+ "title": "The Line of Elros: rulers of Númenor",
+ "sub": "Elros to Ar-Pharazôn and the Lords of Andúnië",
+ "blurb": "The kings and queens of Númenor from Elros, with the branch of Silmariën that led through the Lords of Andúnië to Elendil, Isildur and Anárion. Runs of rulers without cards are shown as gaps.",
+ "sources": [
+  "Unfinished Tales, The Line of Elros",
+  "The Silmarillion, Akallabêth",
+  "The Lord of the Rings, Appendix A"
+ ],
+ "confidence": "medium",
+ "notes": [
+  "Unfinished Tales names every Lord of Andúnië; the run between Valandil and Amandil is summarised as a gap.",
+  "Ar-Pharazôn, nephew of Tar-Palantir through Gimilkhâd, married his cousin Tar-Míriel and took the sceptre by force.",
+  "Dates and the exact order of the middle rulers follow Unfinished Tales; the Akallabêth lists fewer names."
+ ],
+ "roots": [
+  {
+   "name": "Elros Tar-Minyatur",
+   "id": "person:elros",
+   "note": "First King of Númenor",
+   "dates": "ruled S.A. 32 to 442",
+   "unions": [
+    {
+     "spouse": null,
+     "children": [
+      {
+       "name": "Tar-Vardamir",
+       "id": null,
+       "note": "Second King of Númenor",
+       "unions": [
+        {
+         "spouse": null,
+         "children": [
+          {
+           "name": "Tar-Amandil",
+           "id": null,
+           "note": "Third King of Númenor",
+           "unions": [
+            {
+             "spouse": null,
+             "children": [
+              {
+               "name": "Tar-Elendil",
+               "id": null,
+               "note": "Fourth King of Númenor",
+               "unions": [
+                {
+                 "spouse": null,
+                 "children": [
+                  {
+                   "name": "Silmariën",
+                   "id": null,
+                   "note": "Eldest child of Tar-Elendil",
+                   "unions": [
+                    {
+                     "spouse": null,
+                     "children": [
+                      {
+                       "name": "Valandil",
+                       "id": null,
+                       "note": "First Lord of Andúnië",
+                       "unions": [
+                        {
+                         "spouse": null,
+                         "children": [
+                          {
+                           "name": "Lords of Andúnië",
+                           "id": null,
+                           "note": "after Valandil, down to Amandil",
+                           "gap": true,
+                           "unions": [
+                            {
+                             "spouse": null,
+                             "children": [
+                              {
+                               "name": "Amandil",
+                               "id": "person:amandil",
+                               "note": "Last Lord of Andúnië",
+                               "unions": [
+                                {
+                                 "spouse": null,
+                                 "children": [
+                                  {
+                                   "name": "Elendil",
+                                   "id": "person:elendil",
+                                   "note": "The Faithful, later High King",
+                                   "tree": "tree:elendil",
+                                   "unions": [
+                                    {
+                                     "spouse": null,
+                                     "children": [
+                                      {
+                                       "name": "Isildur",
+                                       "id": "person:isildur",
+                                       "note": "Elder son of Elendil",
+                                       "tree": "tree:elendil"
+                                      },
+                                      {
+                                       "name": "Anárion",
+                                       "id": "person:anarion",
+                                       "note": "Younger son of Elendil",
+                                       "tree": "tree:elendil"
+                                      }
+                                     ]
+                                    }
+                                   ]
+                                  }
+                                 ]
+                                }
+                               ]
+                              }
+                             ]
+                            }
+                           ]
+                          }
+                         ]
+                        }
+                       ]
+                      }
+                     ]
+                    }
+                   ]
+                  },
+                  {
+                   "name": "Tar-Meneldur",
+                   "id": null,
+                   "note": "Fifth King of Númenor",
+                   "unions": [
+                    {
+                     "spouse": null,
+                     "children": [
+                      {
+                       "name": "Tar-Aldarion",
+                       "id": "person:tar-aldarion",
+                       "note": "Sixth King, the Mariner",
+                       "unions": [
+                        {
+                         "spouse": {
+                          "name": "Erendis",
+                          "id": "person:erendis",
+                          "note": "wife who left him"
+                         },
+                         "children": [
+                          {
+                           "name": "Tar-Ancalimë",
+                           "id": "person:tar-ancalime",
+                           "note": "First ruling Queen of Númenor",
+                           "unions": [
+                            {
+                             "spouse": {
+                              "name": "Hallacar",
+                              "id": null,
+                              "note": "her husband"
+                             },
+                             "children": [
+                              {
+                               "name": "Rulers of Númenor",
+                               "id": null,
+                               "note": "Tar-Anárion to Ar-Sakalthôr",
+                               "gap": true,
+                               "unions": [
+                                {
+                                 "spouse": null,
+                                 "children": [
+                                  {
+                                   "name": "Ar-Gimilzôr",
+                                   "id": null,
+                                   "note": "Twenty-third ruler, foe of the Faithful",
+                                   "unions": [
+                                    {
+                                     "spouse": {
+                                      "name": "Inzilbêth",
+                                      "id": null,
+                                      "note": "of the Lords of Andúnië"
+                                     },
+                                     "children": [
+                                      {
+                                       "name": "Tar-Palantir",
+                                       "id": "person:tar-palantir",
+                                       "note": "Twenty-fourth ruler, penitent king",
+                                       "unions": [
+                                        {
+                                         "spouse": null,
+                                         "children": []
+                                        }
+                                       ]
+                                      },
+                                      {
+                                       "name": "Gimilkhâd",
+                                       "id": null,
+                                       "note": "Younger son of Ar-Gimilzôr",
+                                       "unions": [
+                                        {
+                                         "spouse": null,
+                                         "children": [
+                                          {
+                                           "name": "Ar-Pharazôn",
+                                           "id": "person:ar-pharazon",
+                                           "note": "Last King of Númenor",
+                                           "unions": [
+                                            {
+                                             "spouse": {
+                                              "name": "Tar-Míriel",
+                                              "id": "person:tar-miriel",
+                                              "note": "daughter of Tar-Palantir"
+                                             },
+                                             "children": []
+                                            }
+                                           ]
+                                          }
+                                         ]
+                                        }
+                                       ]
+                                      }
+                                     ]
+                                    }
+                                   ]
+                                  }
+                                 ]
+                                }
+                               ]
+                              }
+                             ]
+                            }
+                           ]
+                          }
+                         ]
+                        }
+                       ]
+                      }
+                     ]
+                    }
+                   ]
+                  }
+                 ]
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

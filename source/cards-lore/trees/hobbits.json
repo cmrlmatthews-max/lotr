@@ -1,0 +1,46 @@
+{"id":"tree:hobbits","title":"Baggins, Took and Brandybuck","sub":"How Bilbo, Frodo, Merry and Pippin are kin",
+"blurb":"The Baggins line from Balbo to Bilbo and Frodo, the Old Took's line to Pippin, and the Brandybucks of Buckland to Merry. The Sackville-Bagginses appear as a cousin branch.",
+"sources":["The Lord of the Rings, Appendix C: Family Trees","The Lord of the Rings, Appendix A"],"confidence":"medium",
+"notes":["Bilbo adopted Frodo as his heir; they were first and second cousins, not father and son.",
+"Paladin II is shown as a great-grandson of the Old Took; the generations between are left unlisted.",
+"Many other Baggins, Took and Brandybuck relatives are omitted for clarity."],
+"roots":[
+{"name":"Balbo Baggins","id":null,"note":"Of Hobbiton; ancestor of the Bagginses","unions":[
+ {"spouse":{"name":"Berylla Boffin","id":null},"children":[
+  {"name":"Mungo Baggins","id":null,"unions":[
+   {"spouse":{"name":"Laura Grubb","id":null},"children":[
+    {"name":"Bungo Baggins","id":null,"note":"Father of Bilbo","unions":[
+     {"spouse":{"name":"Belladonna Took","id":"person:belladonna-took","note":"daughter of the Old Took"},"children":[
+      {"name":"Bilbo Baggins","id":"person:bilbo-baggins","note":"Burglar of the Hobbit; adopted Frodo","dates":"born T.A. 2890"}]}]},
+    {"name":"Longo Baggins","id":null,"unions":[
+     {"spouse":{"name":"Camellia Sackville","id":null},"children":[
+      {"name":"Otho Sackville-Baggins","id":null,"unions":[
+       {"spouse":{"name":"Lobelia Sackville-Baggins","id":"person:lobelia-sackville-baggins","note":"born Bracegirdle"},"children":[
+        {"name":"Lotho Sackville-Baggins","id":"person:lotho-sackville-baggins","note":"Called Pimple"}]}]}]}]}]}]},
+  {"name":"Fosco Baggins","id":null,"unions":[
+   {"spouse":{"name":"Ruby Bolger","id":null},"children":[
+    {"name":"Dora Baggins","id":null},
+    {"name":"Drogo Baggins","id":"person:drogo-baggins","note":"Frodo's father","unions":[
+     {"spouse":{"name":"Primula Brandybuck","id":"person:primula-brandybuck","note":"daughter of Gorbadoc"},"children":[
+      {"name":"Frodo Baggins","id":"person:frodo-baggins","note":"Ring-bearer; Bilbo's adopted heir","dates":"born T.A. 2968"}]}]},
+    {"name":"Dudo Baggins","id":null}]}]}]}]},
+{"name":"Gerontius Took","id":"person:gerontius-took","note":"The Old Took, Thain","unions":[
+ {"spouse":null,"children":[
+  {"name":"Belladonna Took","id":"person:belladonna-took","note":"Mother of Bilbo"},
+  {"name":"Took line, two generations","gap":true,"note":"Through Adalgrim to Paladin","unions":[
+   {"spouse":null,"children":[
+    {"name":"Paladin Took II","id":"person:paladin-took","note":"Thain; father of Pippin","unions":[
+     {"spouse":{"name":"Eglantine Banks","id":null},"children":[
+      {"name":"Pearl Took","id":null},
+      {"name":"Pimpernel Took","id":null},
+      {"name":"Pervinca Took","id":null},
+      {"name":"Peregrin Took","id":"person:peregrin-took","note":"Pippin; later Thain","dates":"born T.A. 2990"}]}]}]}]}]}]},
+{"name":"Gorbadoc Brandybuck","id":null,"note":"Called Broadbelt","unions":[
+ {"spouse":{"name":"Mirabella Took","id":null},"children":[
+  {"name":"Rorimac Brandybuck","id":null,"note":"Master of Buckland","unions":[
+   {"spouse":{"name":"Menegilda Goold","id":null},"children":[
+    {"name":"Saradoc Brandybuck","id":"person:saradoc-brandybuck","note":"Master of Buckland","unions":[
+     {"spouse":{"name":"Esmeralda Took","id":null,"note":"of the Took family"},"children":[
+      {"name":"Meriadoc Brandybuck","id":"person:meriadoc-brandybuck","note":"Merry; later Master of Buckland","dates":"born T.A. 2982"}]}]}]}]},
+  {"name":"Primula Brandybuck","id":"person:primula-brandybuck","note":"Mother of Frodo"}]}]}
+]}

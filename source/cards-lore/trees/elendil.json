@@ -1,0 +1,313 @@
+{
+ "id": "tree:elendil",
+ "title": "The Heirs of Elendil",
+ "sub": "Isildur's Arnor line and Anárion's Gondor line",
+ "blurb": "Elendil's two sons founded the northern and southern realms. The tree follows the Kings of Arnor and Arthedain and the Chieftains to Aragorn, and the Kings of Gondor to Eärnur, joined by Arvedui's marriage to Fíriel.",
+ "sources": [
+  "The Lord of the Rings, Appendix A",
+  "Unfinished Tales, The Disaster of the Gladden Fields",
+  "The Silmarillion, Akallabêth"
+ ],
+ "confidence": "medium",
+ "notes": [
+  "Isildur's three elder sons all die at the Gladden Fields; Valandil, the youngest, stays in Rivendell.",
+  "Eärnil II descends from a younger royal branch; Appendix A gives his line through Siriondil, Calimmacil and Arciryas.",
+  "Long runs of rulers without cards are shown as gaps, not as complete lists.",
+  "Castamir is shown only as Calmacil's grandson; his exact parentage is left unlisted."
+ ],
+ "roots": [
+  {
+   "name": "Elendil",
+   "id": "person:elendil",
+   "note": "High King of Arnor and Gondor",
+   "dates": "died S.A. 3441",
+   "unions": [
+    {
+     "spouse": null,
+     "children": [
+      {
+       "name": "Isildur",
+       "id": "person:isildur",
+       "note": "High King of Arnor",
+       "dates": "died T.A. 2",
+       "unions": [
+        {
+         "spouse": null,
+         "children": [
+          {
+           "name": "Elendur",
+           "id": "person:elendur",
+           "note": "Eldest son; died at Gladden Fields"
+          },
+          {
+           "name": "Aratan",
+           "id": null,
+           "note": "Second son; died at Gladden Fields"
+          },
+          {
+           "name": "Ciryon",
+           "id": null,
+           "note": "Third son; died at Gladden Fields"
+          },
+          {
+           "name": "Valandil",
+           "id": "person:valandil",
+           "note": "Third King of Arnor; born in Rivendell",
+           "unions": [
+            {
+             "spouse": null,
+             "children": [
+              {
+               "name": "Kings of Arnor, Eldacar to Eärendur",
+               "id": null,
+               "note": "Seven kings after Valandil",
+               "gap": true,
+               "unions": [
+                {
+                 "spouse": null,
+                 "children": [
+                  {
+                   "name": "Kings of Arthedain, Amlaith to Araphant",
+                   "id": null,
+                   "note": "Fourteen kings, Eärendur's heirs",
+                   "gap": true,
+                   "unions": [
+                    {
+                     "spouse": null,
+                     "children": [
+                      {
+                       "name": "Arvedui",
+                       "id": "person:arvedui",
+                       "note": "Last King of Arthedain",
+                       "dates": "died T.A. 1975",
+                       "unions": [
+                        {
+                         "spouse": {
+                          "name": "Fíriel",
+                          "id": null,
+                          "note": "Ondoher's daughter, of Gondor"
+                         },
+                         "children": [
+                          {
+                           "name": "Aranarth",
+                           "id": null,
+                           "note": "First Chieftain of the Dúnedain",
+                           "dates": "T.A. 1975 to 2106",
+                           "unions": [
+                            {
+                             "spouse": null,
+                             "children": [
+                              {
+                               "name": "Chieftains Arahael to Arador",
+                               "id": null,
+                               "note": "Fourteen Chieftains, father to son",
+                               "gap": true,
+                               "unions": [
+                                {
+                                 "spouse": null,
+                                 "children": [
+                                  {
+                                   "name": "Arathorn II",
+                                   "id": "person:arathorn-ii",
+                                   "note": "Chieftain of the Dúnedain",
+                                   "dates": "T.A. 2873 to 2933",
+                                   "unions": [
+                                    {
+                                     "spouse": {
+                                      "name": "Gilraen",
+                                      "id": "person:gilraen",
+                                      "note": "Aragorn's mother"
+                                     },
+                                     "children": [
+                                      {
+                                       "name": "Aragorn II Elessar",
+                                       "id": "person:aragorn",
+                                       "note": "Heir of Isildur; King Elessar",
+                                       "tree": "tree:half-elven"
+                                      }
+                                     ]
+                                    }
+                                   ]
+                                  }
+                                 ]
+                                }
+                               ]
+                              }
+                             ]
+                            }
+                           ]
+                          }
+                         ]
+                        }
+                       ]
+                      }
+                     ]
+                    }
+                   ]
+                  }
+                 ]
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "name": "Anárion",
+       "id": "person:anarion",
+       "note": "Co-ruler of Gondor",
+       "dates": "died S.A. 3440",
+       "unions": [
+        {
+         "spouse": null,
+         "children": [
+          {
+           "name": "Meneldil",
+           "id": "person:meneldil",
+           "note": "Second King of Gondor, Anárion's son",
+           "unions": [
+            {
+             "spouse": null,
+             "children": [
+              {
+               "name": "Kings Cemendur to Calmacil",
+               "id": null,
+               "note": "Cemendur to Narmacil I and Calmacil",
+               "gap": true,
+               "unions": [
+                {
+                 "spouse": null,
+                 "children": [
+                  {
+                   "name": "Kings Rómendacil II to Tarondor",
+                   "id": null,
+                   "note": "Valacar, Eldacar, Aldamir to Tarondor",
+                   "gap": true,
+                   "unions": [
+                    {
+                     "spouse": null,
+                     "children": [
+                      {
+                       "name": "Telumehtar Umbardacil",
+                       "id": "person:telumehtar",
+                       "note": "King of Gondor",
+                       "unions": [
+                        {
+                         "spouse": null,
+                         "children": [
+                          {
+                           "name": "Narmacil II and Calimehtar",
+                           "id": null,
+                           "note": "Kings, father to son, to Ondoher",
+                           "gap": true,
+                           "unions": [
+                            {
+                             "spouse": null,
+                             "children": [
+                              {
+                               "name": "Ondoher",
+                               "id": null,
+                               "note": "King of Gondor; father of Fíriel",
+                               "dates": "ruled T.A. 1936 to 1944",
+                               "unions": [
+                                {
+                                 "spouse": null,
+                                 "children": [
+                                  {
+                                   "name": "Artamir",
+                                   "id": null,
+                                   "note": "Elder son; fell with Ondoher"
+                                  },
+                                  {
+                                   "name": "Faramir",
+                                   "id": null,
+                                   "note": "Younger son; fell with Ondoher"
+                                  }
+                                 ]
+                                }
+                               ]
+                              }
+                             ]
+                            }
+                           ]
+                          },
+                          {
+                           "name": "Arciryas, Calimmacil and Siriondil",
+                           "id": null,
+                           "note": "Younger line from Telumehtar's family",
+                           "gap": true,
+                           "unions": [
+                            {
+                             "spouse": null,
+                             "children": [
+                              {
+                               "name": "Eärnil II",
+                               "id": "person:earnil-ii",
+                               "note": "King; Ondoher's kinsman, victor over Wainriders",
+                               "dates": "reigned T.A. 1945 to 2043",
+                               "unions": [
+                                {
+                                 "spouse": null,
+                                 "children": [
+                                  {
+                                   "name": "Eärnur",
+                                   "id": "person:earnur",
+                                   "note": "Last King of Gondor",
+                                   "dates": "ruled T.A. 2043 to 2050"
+                                  }
+                                 ]
+                                }
+                               ]
+                              }
+                             ]
+                            }
+                           ]
+                          }
+                         ]
+                        }
+                       ]
+                      }
+                     ]
+                    }
+                   ]
+                  },
+                  {
+                   "name": "Calimehtar, younger son of Calmacil",
+                   "id": null,
+                   "gap": true,
+                   "unions": [
+                    {
+                     "spouse": null,
+                     "children": [
+                      {
+                       "name": "Castamir the Usurper",
+                       "id": "person:castamir",
+                       "note": "Grandson of Calmacil; seized the throne"
+                      }
+                     ]
+                    }
+                   ]
+                  }
+                 ]
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
