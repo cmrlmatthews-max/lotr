@@ -497,10 +497,10 @@
  {
   "id": "RD016",
   "title": "Gateway",
-  "kind": "Street in Minas Tirith",
+  "kind": "Road outside the Great Gate of Minas Tirith",
   "tier": 3,
-  "blurb": "A street in Minas Tirith near the Great Gate.",
-  "book": "This name comes from the map data set. I do not have a confirmed book source for it.",
+  "blurb": "A short road running from the Great Gate of Minas Tirith out onto the Pelennor Fields.",
+  "book": "The Gateway is a short road that leads from the Great Gate of Minas Tirith onto the Pelennor Fields. It lies just outside the gate. The name comes from the map data set, and the books may not use it.",
   "film": "",
   "series": "",
   "facts": {
@@ -514,7 +514,13 @@
   "sources": [
    "The Lord of the Rings, The Return of the King, Book V"
   ],
-  "confidence": "low"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Gateway"
+   ]
+  }
  },
  {
   "id": "RD026",

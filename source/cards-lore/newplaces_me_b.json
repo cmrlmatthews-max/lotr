@@ -180,7 +180,13 @@
    "The Lord of the Rings, Appendix A",
    "The Lord of the Rings, map"
   ],
-  "confidence": "low"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Dor-en-Ernil"
+   ]
+  }
  },
  {
   "id": "NP032",
@@ -210,7 +216,13 @@
   "sources": [
    "The Lord of the Rings, Book IV"
   ],
-  "confidence": "low"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://encyclopedia-of-arda.com/n/northithilien.html"
+   ]
+  }
  },
  {
   "id": "NP033",
@@ -239,7 +251,13 @@
   "sources": [
    "The Lord of the Rings, Book IV; The Lord of the Rings, Appendix A"
   ],
-  "confidence": "low"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://www.encyclopedia-of-arda.com/s/southithilien.html"
+   ]
+  }
  },
  {
   "id": "NP034",
@@ -268,7 +286,13 @@
   "sources": [
    "The Lord of the Rings, Book VI"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Nurn"
+   ]
+  }
  },
  {
   "id": "NP035",
@@ -279,15 +303,15 @@
   "x": 1461.0,
   "y": 958.0,
   "kind": "Barren land north of the Dead Marshes",
-  "blurb": "The Noman-lands are a bleak, empty waste east of the Emyn Muil and north of the Dead Marshes.",
-  "book": "The Noman-lands are a barren country with no settled people. They lie east of the Emyn Muil, between the Brown Lands to the north and the Dead Marshes and Dagorlad to the south.\n\nThe ground is bare and empty of shelter. It lies near the lands under the shadow of Mordor.\n\nThe name is given on the map of The Lord of the Rings. It means land that belongs to no one.",
+  "blurb": "The Noman-lands are a bleak, empty waste south-east of the Dead Marshes, in front of the Black Gate of Mordor.",
+  "book": "The Noman-lands are a barren country with no settled people. They lie south-east of the Dead Marshes and north-west of the Desolation of the Morannon.\n\nThe ground is bare and empty of shelter. The Emyn Muil look out over it toward the Black Gate and the shadow of Mordor.\n\nThe name echoes the phrase no man's land, a land that belongs to no one. Tolkien used it on his early maps of The Lord of the Rings.",
   "film": "",
   "series": "",
   "names": {
    "English": "No man's land"
   },
   "facts": {
-   "Location": "North of the Dead Marshes, near the Emyn Muil and the Brown Lands",
+   "Location": "South-east of the Dead Marshes, north-west of the Desolation of the Morannon",
    "Kind": "Wasteland"
   },
   "related": [
@@ -297,9 +321,15 @@
    "realm:brown-lands"
   ],
   "sources": [
-   "The Lord of the Rings, map"
+   "The Lord of the Rings, Book II"
   ],
-  "confidence": "low"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Noman-lands"
+   ]
+  }
  },
  {
   "id": "NP036",
@@ -329,7 +359,13 @@
   "sources": [
    "The Hobbit; The Lord of the Rings, Appendix A"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Desolation_of_Smaug"
+   ]
+  }
  },
  {
   "id": "NP037",
@@ -357,7 +393,13 @@
   "sources": [
    "The Hobbit, Chapter 5"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Gollum%27s_Lake"
+   ]
+  }
  },
  {
   "id": "NP038",
@@ -383,7 +425,13 @@
   "sources": [
    "The Lord of the Rings, map"
   ],
-  "confidence": "low"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/East_Bight"
+   ]
+  }
  },
  {
   "id": "NP039",
@@ -395,7 +443,7 @@
   "y": 1660.0,
   "kind": "Homeland of Eorl's people in the north",
   "blurb": "The Éothéod were the northern people from whom the Rohirrim came. Their land lay in the upper Vales of Anduin.",
-  "book": "The Éothéod dwelt in the north of Wilderland, in the upper vales of the Anduin, near the Grey Mountains. Their chief town was Framsburg.\n\nThey were a people of horsemen. Their king Fram killed the dragon Scatha, who had troubled the land.\n\nIn T.A. 2510 Eorl the Young led the horsemen south to help Gondor at the Field of Celebrant. Cirion gave them the land of Calenardhon in reward.\n\nThey left their old home to settle there as the Rohirrim. Their land in the north was then left behind.",
+  "book": "The Éothéod dwelt in the north of Wilderland, in the upper vales of the Anduin, near the Grey Mountains. Their chief town was Framsburg.\n\nThey were a people of horsemen. Their chieftain Fram, son of Frumgar, killed the dragon Scatha, who had troubled the land.\n\nIn T.A. 2510 Eorl the Young led the horsemen south to help Gondor at the Field of Celebrant. Cirion gave them the land of Calenardhon in reward.\n\nThey left their old home to settle there as the Rohirrim. Their land in the north was then left behind.",
   "film": "",
   "series": "",
   "names": {
@@ -415,7 +463,13 @@
   "sources": [
    "The Lord of the Rings, Appendix A; Unfinished Tales"
   ],
-  "confidence": "low"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/%C3%89oth%C3%A9od"
+   ]
+  }
  },
  {
   "id": "NP040",
@@ -443,7 +497,13 @@
   "sources": [
    "The Lord of the Rings, Prologue"
   ],
-  "confidence": "low"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://www.tolkiengateway.net/wiki/Angle_(Eriador)"
+   ]
+  }
  },
  {
   "id": "NP041",
@@ -473,7 +533,13 @@
   "sources": [
    "The Lord of the Rings, Book I"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/In_the_House_of_Tom_Bombadil"
+   ]
+  }
  },
  {
   "id": "NP042",
@@ -503,7 +569,13 @@
   "sources": [
    "The Lord of the Rings, Prologue"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Westfarthing"
+   ]
+  }
  },
  {
   "id": "NP043",
@@ -534,7 +606,13 @@
    "The Lord of the Rings, Prologue",
    "The Hobbit, Chapter 1"
   ],
-  "confidence": "low"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Northfarthing"
+   ]
+  }
  },
  {
   "id": "NP044",
@@ -564,7 +642,13 @@
   "sources": [
    "The Lord of the Rings, Prologue; The Lord of the Rings, Book I"
   ],
-  "confidence": "low"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Eastfarthing"
+   ]
+  }
  },
  {
   "id": "NP045",
@@ -593,7 +677,13 @@
   "sources": [
    "The Lord of the Rings, Prologue; The Lord of the Rings, Book VI"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Southfarthing"
+   ]
+  }
  },
  {
   "id": "NP046",
@@ -652,7 +742,13 @@
   "sources": [
    "The Lord of the Rings, Prologue"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Tookland"
+   ]
+  }
  },
  {
   "id": "NP048",
@@ -680,7 +776,13 @@
   "sources": [
    "The Lord of the Rings, map of the Shire"
   ],
-  "confidence": "low"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Bridgefields"
+   ]
+  }
  },
  {
   "id": "NP049",
@@ -709,7 +811,13 @@
   "sources": [
    "The Lord of the Rings, Appendix B; The Lord of the Rings, Prologue"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Westmarch"
+   ]
+  }
  },
  {
   "id": "NP050",
@@ -742,7 +850,13 @@
   "sources": [
    "The Lord of the Rings, Appendix B; The Silmarillion"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Harlindon"
+   ]
+  }
  },
  {
   "id": "NP051",
@@ -775,7 +889,13 @@
   "sources": [
    "The Lord of the Rings, Appendix B; The Silmarillion"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Forlindon"
+   ]
+  }
  },
  {
   "id": "NP052",
@@ -786,8 +906,8 @@
   "x": 638.0,
   "y": 621.0,
   "kind": "Old Púkel-land",
-  "blurb": "Drúwaith Iaur is the wild Old Púkel-land near Cape Andrast in the far west, where a remnant of the Drúedain may have lingered.",
-  "book": "Drúwaith Iaur is a rough hill country in the far west of Middle-earth, north of the cape of Andrast.\n\nThe name means the Old Púkel-land. Unfinished Tales says that a remnant of the Drúedain was thought to linger in the mountains of this region.\n\nThe Drúedain were a small and dwindling folk. Their kindred of the Drúadan Forest in Anórien helped Rohan against Mordor in T.A. 3019.",
+  "blurb": "Drúwaith Iaur is the wild Old Púkel-land near Cape Andrast in the far west, where a remnant of the Drúedain still lived.",
+  "book": "Drúwaith Iaur is a rough hill country in the far west of Middle-earth, in the mountains north of the cape of Andrast.\n\nThe name means the Old Púkel-land. Unfinished Tales says that a remnant of the Drúedain still lived in this region at the end of the Third Age, and that they attacked the broken forces of Saruman after the Battles of the Fords of Isen.\n\nThe Drúedain were a small and dwindling folk. Their kindred of the Drúadan Forest in Anórien helped Rohan against Mordor in T.A. 3019.",
   "film": "",
   "series": "",
   "names": {
@@ -809,6 +929,12 @@
    "Unfinished Tales",
    "The Lord of the Rings, Book V"
   ],
-  "confidence": "low"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Dr%C3%BAwaith_Iaur"
+   ]
+  }
  }
 ]

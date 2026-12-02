@@ -883,18 +883,24 @@
   "title": "Bridge of Nimrodel",
   "kind": "Bridge",
   "tier": 3,
-  "blurb": "A bridge named in the map data set near the river Nimrodel.",
-  "book": "This name comes from the map data set. I do not have a confirmed book source for it.",
+  "blurb": "A ruined Elvish bridge over the river Nimrodel in western Lothlórien.",
+  "book": "A ruined Elvish bridge over the Nimrodel in western Lothlórien. The Fellowship waded the stream near it on 15 January T.A. 3019.",
   "film": "",
   "series": "",
   "facts": {
-   "Realm": "Lothlórien (per data set)"
+   "Realm": "Lothlórien"
   },
   "related": [],
   "sources": [
    "Map data set"
   ],
-  "confidence": "low"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Bridge_of_Nimrodel"
+   ]
+  }
  },
  {
   "id": "BR005",

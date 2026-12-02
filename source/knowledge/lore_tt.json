@@ -448,7 +448,14 @@
   "sources": [
    "The Two Towers, Book III, chapter 8"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/The_Road_to_Isengard",
+    "https://tolkiengateway.net/wiki/The_Road_to_Isengard_(scene)"
+   ]
+  }
  },
  {
   "id": "lore:tt-3-09",

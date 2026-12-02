@@ -40,7 +40,13 @@
    "The Fellowship of the Ring, Book II, chapter 2",
    "The Return of the King, Book VI, chapter 4"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Eagles"
+   ]
+  }
  },
  {
   "id": "lore:faq-who-is-tom-bombadil",
@@ -233,7 +239,13 @@
    "The Lord of the Rings, Appendix A",
    "Morgoth's Ring"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Orcs/Origin"
+   ]
+  }
  },
  {
   "id": "lore:faq-blue-wizards",
@@ -308,7 +320,13 @@
    "The Fellowship of the Ring, Book II, chapter 2",
    "Unfinished Tales, The Istari"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Radagast_the_Brown"
+   ]
+  }
  },
  {
   "id": "lore:faq-refuse-ring",
@@ -511,7 +529,14 @@
    "The Lord of the Rings, Appendix A (Durin's Folk) and Appendix B",
    "The Fellowship of the Ring, Book I, chapter 2"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Nine_Rings",
+    "https://tolkiengateway.net/wiki/Thr%C3%B3r"
+   ]
+  }
  },
  {
   "id": "lore:faq-sauron-eye",
@@ -523,7 +548,7 @@
    "Lidless Eye"
   ],
   "blurb": "No. The Eye is how he is seen in visions. In the books Sauron has a bodily form again in the Third Age, with a hand.",
-  "book": "The Eye is a symbol of his watching. Frodo and others see it in the Mirror, in Amon Hen and in the Palantír, but it is not his whole shape.\n\nSauron lost his fair form at the fall of Númenor. At the end of the Second Age, Gil-galad and Elendil fought him in body, and Isildur cut the Ring from his hand. His body died, but his spirit fled.\n\nIn the Third Age he gathered strength again, first in Dol Guldur, and later in Mordor. Gollum says that Sauron has a black hand with only four fingers.\n\nTolkien does not describe his face or form. The book keeps him as a shape in the dark, felt through his servants and the Eye. In a letter (no. 246), Tolkien wrote that Sauron had a bodily form of more than human size and great terror.\n\nHe is not simply an eye.",
+  "book": "The Eye is a symbol of his watching. Frodo and others see it in the Mirror, in Amon Hen and in the Palantír, but it is not his whole shape.\n\nSauron lost his fair form at the fall of Númenor. At the end of the Second Age, Gil-galad and Elendil fought him in body, and Isildur cut the Ring from his hand. His body died, but his spirit fled.\n\nIn the Third Age he gathered strength again, first in Dol Guldur, and later in Mordor. Gollum says that Sauron has a black hand with only four fingers.\n\nTolkien does not describe his face or form. The book keeps him as a shape in the dark, felt through his servants and the Eye. In a letter (no. 246), Tolkien said that Sauron should be pictured as dreadful. He took the shape of a man taller than mortals, though not a giant.\n\nHe is not simply an eye.",
   "film": "The Lord of the Rings films show him in armour only in the prologue. Elsewhere he appears as a great Eye on the tower. The Hobbit films show him as a dark and fiery shape at Dol Guldur.",
   "series": "The Rings of Power series shows Sauron in a fair form as Halbrand and later Annatar.",
   "facts": {
@@ -556,7 +581,13 @@
    "The Lord of the Rings, Appendix B",
    "Tolkien, Letters, no. 246"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://encyclopedia-of-arda.com/faq/sauronshape.html"
+   ]
+  }
  },
  {
   "id": "lore:faq-necromancer-sauron",
@@ -769,7 +800,14 @@
    "The Lord of the Rings, Appendix A",
    "The Fellowship of the Ring, Book I, chapters 1 and 3"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://www.tolkiengateway.net/wiki/Timeline_of_Frodo_Baggins",
+    "https://tolkiengateway.net/wiki/Samwise_Gamgee"
+   ]
+  }
  },
  {
   "id": "lore:faq-journey-time-distance",
@@ -778,7 +816,7 @@
   "kind": "Question and answer",
   "aka": [],
   "blurb": "The journey took about six months. The books give no total distance, but readers estimate close to 1,800 miles by the route taken.",
-  "book": "Frodo leaves Bag End on 23 September T.A. 3018 and the Ring is destroyed on 25 March 3019. That is a little over six months.\n\nThe quest has several stages. Frodo reaches Rivendell on 20 October, the Council meets on 25 October, and the Fellowship sets out on 25 December. They reach Moria in mid-January, and Lothlórien soon after. They leave Lórien on 16 February.\n\nThe Fellowship breaks at Parth Galen on 26 February. Frodo and Sam then go on alone. They reach Mount Doom a month later.\n\nThe books give no sum of miles for the whole way. They give some leagues and days for single stretches. Readers who measure Tolkien's maps reach different totals. A common estimate is about 1,800 miles along the route taken, but this is a reader's estimate and not Tolkien's own count.",
+  "book": "Frodo leaves Bag End on 23 September T.A. 3018 and the Ring is destroyed on 25 March 3019. That is a little over six months.\n\nThe quest has several stages. Frodo crosses the Ford of Bruinen on 20 October and wakes in Rivendell on 24 October. The Council meets on 25 October, and the Fellowship sets out on 25 December. They reach Moria in mid-January, and Lothlórien soon after. They leave Lórien on 16 February.\n\nThe Fellowship breaks at Parth Galen on 26 February. Frodo and Sam then go on alone. They reach Mount Doom a month later.\n\nThe books give no sum of miles for the whole way. They give some leagues and days for single stretches. Readers who measure Tolkien's maps reach different totals. A common estimate is about 1,800 miles along the route taken, but this is a reader's estimate and not Tolkien's own count.",
   "film": "The films shorten the first stage and leave out the Old Forest, the Barrow-downs and Crickhollow.",
   "series": "",
   "facts": {
@@ -810,7 +848,13 @@
    "The Fellowship of the Ring, Book I, chapter 3",
    "The Return of the King, Book VI, chapter 3"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://www.tolkiengateway.net/wiki/Timeline_of_Frodo_Baggins"
+   ]
+  }
  },
  {
   "id": "lore:faq-hobbits-in-west",
@@ -850,7 +894,14 @@
    "The Lord of the Rings, Appendix B",
    "Tolkien, Letters, nos. 154 and 246"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://www.tolkiengateway.net/wiki/Timeline_of_Frodo_Baggins",
+    "https://tolkiengateway.net/wiki/Samwise_Gamgee"
+   ]
+  }
  },
  {
   "id": "lore:faq-fellowship-fates",
@@ -900,7 +951,13 @@
    "The Lord of the Rings, Appendix A and Appendix B",
    "The Return of the King, Book VI, chapter 9"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Gimli"
+   ]
+  }
  },
  {
   "id": "lore:faq-arwen-after",
@@ -1051,7 +1108,13 @@
    "The Two Towers, Book III, chapter 5",
    "The Fellowship of the Ring, Book I, chapter 7; Book II, chapter 2"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Tom_Bombadil"
+   ]
+  }
  },
  {
   "id": "lore:faq-shelob-ungoliant",
@@ -1135,7 +1198,13 @@
    "The Lord of the Rings, Appendix A (Durin's Folk) and Appendix B",
    "The Peoples of Middle-earth (later notes)"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Moria"
+   ]
+  }
  },
  {
   "id": "lore:faq-dwarf-women",

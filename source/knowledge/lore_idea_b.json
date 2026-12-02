@@ -198,7 +198,7 @@
    "Common Tongue"
   ],
   "blurb": "Westron, the Common Speech, was the main language of Men in the west and was used by Hobbits, Dwarves and others for trade and daily talk.",
-  "book": "Westron grew from Adûnaic, the language of Númenor. In the Second Age it was spoken in the Númenórean forts and havens on the coasts of Middle-earth. There it mixed with the tongues of Men and spread. Over the centuries it became the language that most peoples of the west could understand.\n\nGondor and Arnor spoke it as a native tongue. By the time of the War of the Ring even many Elves understood it. Hobbits spoke a form of it with local words, and Dwarves and Orcs used it with outsiders.\n\nThe Dúnedain of Gondor kept Elvish names for places and persons. They also took many Elvish words into Westron. That gave the Common Speech a mix of Númenórean and Elvish sounds.\n\nTolkien presents the Red Book as a translation from Westron. English stands for it. Tolkien tells us that many names are also translated. Hobbit family names and place names such as Bag End are translations of Westron names. Tolkien says the same of the names of Hobbit months and days.\n\nThe Rohirrim spoke their own language and used Westron with the Gondorians.",
+  "book": "Westron grew from Adûnaic, the language of Númenor. In the Second Age it was spoken in the Númenórean forts and havens on the coasts of Middle-earth. There it mixed with the tongues of Men and spread. Over the centuries it became the language that most peoples of the west could understand.\n\nGondor and Arnor spoke it as a native tongue. By the time of the War of the Ring some Elves understood it, though not all. Hobbits spoke a form of it with local words. Dwarves used it with outsiders, and Orcs of different tribes used a crude form of it.\n\nThe Dúnedain of Gondor kept Elvish names for places and persons. They also took many Elvish words into Westron. That gave the Common Speech a mix of Númenórean and Elvish sounds.\n\nTolkien presents the Red Book as a translation from Westron. English stands for it. Tolkien tells us that many names are also translated. Hobbit family names and place names such as Bag End are translations of Westron names. Tolkien says the same of the names of Hobbit months and days.\n\nThe Rohirrim spoke their own language and used Westron with the Gondorians.",
   "film": "",
   "series": "",
   "facts": {
@@ -228,7 +228,13 @@
    "The Lord of the Rings, Appendix F, 'Of Men'",
    "The Lord of the Rings, Appendix F, 'On Translation'"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://irc.tolkiengateway.net/wiki/Westron"
+   ]
+  }
  },
  {
   "id": "lore:idea-b-black-speech",

@@ -1178,7 +1178,13 @@
   "sources": [
    "The Silmarillion, ch. 23 'Of Tuor and the Fall of Gondolin'"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://encyclopedia-of-arda.com/c/ciriththoronath.html"
+   ]
+  }
  },
  {
   "id": "FI01",

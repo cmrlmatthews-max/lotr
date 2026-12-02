@@ -236,7 +236,13 @@
    "The Silmarillion, Ainulindalë and Akallabêth",
    "The Lord of the Rings, Appendix A"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Death"
+   ]
+  }
  },
  {
   "id": "lore:idea-a-half-elven-choice",
@@ -273,7 +279,13 @@
    "The Silmarillion, Quenta Silmarillion and Akallabêth",
    "The Lord of the Rings, Appendix A"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Half-elven"
+   ]
+  }
  },
  {
   "id": "lore:idea-a-sundering-of-elves",
@@ -312,7 +324,13 @@
    "The Silmarillion, Quenta Silmarillion chapters 3 to 5",
    "The Lord of the Rings, Appendix F"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Sundering_of_the_Elves"
+   ]
+  }
  },
  {
   "id": "lore:idea-a-oath-of-feanor",
@@ -347,7 +365,13 @@
    "The Silmarillion, Quenta Silmarillion chapters 7 and 9",
    "The Silmarillion, Of the Voyage of Eärendil"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://encyclopedia-of-arda.com/o/oathoffeanor.html"
+   ]
+  }
  },
  {
   "id": "lore:idea-a-doom-of-mandos",
@@ -378,7 +402,13 @@
   "sources": [
    "The Silmarillion, Quenta Silmarillion chapter 9"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Doom_of_Mandos"
+   ]
+  }
  },
  {
   "id": "lore:idea-a-three-kinslayings",
@@ -471,7 +501,13 @@
    "The Silmarillion, Akallabêth",
    "The Silmarillion, Of the Voyage of Eärendil"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Ban_of_the_Valar"
+   ]
+  }
  },
  {
   "id": "lore:idea-a-ages-of-the-world",
@@ -507,7 +543,13 @@
    "The Lord of the Rings, Appendix B and Appendix D",
    "The Silmarillion, Quenta Silmarillion and Akallabêth"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Timeline"
+   ]
+  }
  },
  {
   "id": "lore:idea-a-making-of-rings",
@@ -692,7 +734,13 @@
    "The Silmarillion, Of the Rings of Power and the Third Age",
    "Unfinished Tales, The Istari"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Order_of_Wizards"
+   ]
+  }
  },
  {
   "id": "lore:idea-a-blue-wizards",
@@ -1153,7 +1201,13 @@
   "sources": [
    "The Lord of the Rings, Book V, chapters 2, 3 and 9; Appendix A"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Dead_Men"
+   ]
+  }
  },
  {
   "id": "lore:idea-a-ents-entwives-huorns",

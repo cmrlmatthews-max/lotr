@@ -291,7 +291,7 @@
   "kind": "Mountain of the Blue Mountains",
   "tier": 2,
   "blurb": "A peak at the northern end of Ered Luin, above Lake Helevorn and a source of the Gelion.",
-  "book": "Mount Rerir is a mountain at the northern end of the Blue Mountains. It looms above Lake Helevorn, and the river Gelion rises among its slopes.\n\nThe land below it belonged to Caranthir, third son of Fëanor, who ruled Thargelion. His folk lived in the lands around the lake. The Fëanorian settlement guarded the region against attacks from the north.\n\nThe mountain was part of the eastern wall of Beleriand and perished with the sinking of that land.",
+  "book": "Mount Rerir is a mountain at the northern end of the Blue Mountains. It looms above Lake Helevorn, and the Greater Gelion, one of the two arms of that river, rises at the mountain.\n\nThe land below it belonged to Caranthir, fourth son of Fëanor, who ruled Thargelion. His folk lived in the lands around the lake. The Fëanorian settlement guarded the region against attacks from the north.\n\nThe mountain was part of the eastern wall of Beleriand. Whether it survived the drowning of that land is unclear.",
   "film": "",
   "series": "",
   "names": {
@@ -310,7 +310,13 @@
   "sources": [
    "The Silmarillion, ch. 14"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://www.encyclopedia-of-arda.com/r/rerir.html"
+   ]
+  }
  },
  {
   "id": "MT13",
@@ -337,7 +343,13 @@
   "sources": [
    "The Silmarillion, ch. 22"
   ],
-  "confidence": "low"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Dolmed"
+   ]
+  }
  },
  {
   "id": "HI01",
@@ -366,7 +378,13 @@
   "sources": [
    "The Silmarillion, chs. 14 and 21"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Taur-en-Faroth"
+   ]
+  }
  },
  {
   "id": "HI02",
@@ -394,7 +412,13 @@
   "sources": [
    "The Silmarillion, ch. 14"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Andram"
+   ]
+  }
  },
  {
   "id": "HI03",
@@ -453,7 +477,13 @@
   "sources": [
    "The Silmarillion, ch. 14 and 17"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Amon_Ereb"
+   ]
+  }
  },
  {
   "id": "HI05",

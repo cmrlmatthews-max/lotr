@@ -33,7 +33,13 @@
    "The Silmarillion, chapters 1, 5, 6 and 13",
    "The Silmarillion, genealogical tables"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/House_of_Finw%C3%AB"
+   ]
+  }
  },
  {
   "id": "lore:line-bethor",
@@ -109,7 +115,13 @@
   "sources": [
    "The Silmarillion, chapters 17, 18, 20 and 21"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Hador"
+   ]
+  }
  },
  {
   "id": "lore:line-haleth",
@@ -272,7 +284,13 @@
    "The Silmarillion, Akallabêth",
    "Unfinished Tales, Part Two, chapter 1"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Lord_of_Andunie"
+   ]
+  }
  },
  {
   "id": "lore:line-noldor-high-kings",
@@ -314,7 +332,13 @@
   "sources": [
    "The Silmarillion, chapters 6, 13, 18, 20, 23 and 24"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/High_King_of_the_Noldor"
+   ]
+  }
  },
  {
   "id": "lore:line-arnor-kings",
@@ -397,7 +421,13 @@
   "sources": [
    "The Lord of the Rings, Appendix A (I, iii)"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Chieftains_of_the_D%C3%BAnedain"
+   ]
+  }
  },
  {
   "id": "lore:line-gondor-kings",
@@ -568,7 +598,13 @@
    "The Lord of the Rings, Appendix A (III)",
    "The Hobbit, chapter 1"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Durin's_line"
+   ]
+  }
  },
  {
   "id": "lore:line-erebor-dale",
@@ -760,7 +796,13 @@
    "The Lord of the Rings, Appendix B and Appendix C",
    "The Lord of the Rings, Book VI, chapter 9"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Samwise_Gamgee"
+   ]
+  }
  },
  {
   "id": "lore:line-fellowship",
@@ -837,7 +879,13 @@
    "The Fellowship of the Ring, Book II, chapter 5",
    "Unfinished Tales, Part Three, The Quest of Erebor"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Thorin_and_Company"
+   ]
+  }
  },
  {
   "id": "lore:line-ring-bearers",
@@ -872,7 +920,13 @@
    "The Lord of the Rings, Book VI, chapter 3",
    "The Silmarillion, Of the Rings of Power"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/One_Ring"
+   ]
+  }
  },
  {
   "id": "lore:line-three-rings-keepers",
@@ -884,7 +938,7 @@
    "Three Elven-rings"
   ],
   "blurb": "The holders of the Three Rings of the Elves, in order for each ring.",
-  "book": "Celebrimbor made the three Elven Rings without Sauron's help. They were kept hidden and never touched by Sauron.\n\nNarya, the Ring of Fire: Celebrimbor, then Gil-galad, then Círdan, then Gandalf\nNenya, the Ring of Water: Celebrimbor, then Galadriel\nVilya, the Ring of Air: Celebrimbor, then Gil-galad, then Elrond\n\nCelebrimbor made the Rings in Eregion. Narya and Vilya went to Gil-galad and Nenya to Galadriel. Gil-galad later passed Narya to Círdan and Vilya to Elrond. Círdan gave Narya to Gandalf at the Grey Havens. When the One Ring was destroyed, the Three lost their power and the bearers sailed West.",
+  "book": "Celebrimbor made the three Elven Rings without Sauron's help. They were kept hidden and never touched by Sauron.\n\nNarya, the Ring of Fire: Celebrimbor, then Círdan, then Gandalf (in Unfinished Tales, Gil-galad held it briefly before Círdan)\nNenya, the Ring of Water: Celebrimbor, then Galadriel\nVilya, the Ring of Air: Celebrimbor, then Gil-galad, then Elrond\n\nCelebrimbor made the Rings in Eregion. In The Lord of the Rings and The Silmarillion, Narya went to Círdan, Vilya to Gil-galad and Nenya to Galadriel. Gil-galad later passed Vilya to Elrond. Círdan gave Narya to Gandalf at the Grey Havens. When the One Ring was destroyed, the Three lost their power and the bearers sailed West.",
   "film": "",
   "series": "",
   "facts": {
@@ -907,7 +961,14 @@
    "The Silmarillion, Of the Rings of Power",
    "The Lord of the Rings, Appendix B"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Three_Rings",
+    "https://tolkiengateway.net/wiki/Narya"
+   ]
+  }
  },
  {
   "id": "lore:line-palantiri",
@@ -941,7 +1002,13 @@
    "The Lord of the Rings, Book III, chapter 11 and Appendix A",
    "Unfinished Tales, Part Four, chapter 3"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://encyclopedia-of-arda.com/p/palantiri.html"
+   ]
+  }
  },
  {
   "id": "lore:line-valar",
