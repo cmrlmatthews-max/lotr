@@ -42,6 +42,7 @@ const isLore = it => it && (it.type === 'person' || it.type === 'thing' || it.ty
 const hooks = { land: [], clear: [], frame: [], draw: [], card: [], escape: [], key: [] };
 const runHooks = (list, ...a) => { let r = false; for (const f of list) { try { if (f(...a)) r = true; } catch (e) { console.error(e); } } return r; };
 const DIALOGS = [];   // modal dialogs of modules: { name, el, focus }. A dialog is open while <body> has the class "dlg-<name>".
+const EXT = { modelFade: null };   // set by the models module: modelFade(placeId) -> 0..1, how far a 3D model replaces the landmark drawing
 let MODE = null;      // a module that owns the bottom bar in place of a journey: { name, label, stop(), suspended }
 
 /* ---------- art (Gemini drawings prepared by art/process.py) ---------- */
@@ -399,6 +400,7 @@ function updateSprites() {
   for (const sp of sprites) {
     sp.position.y = (sp.userData.hy + 0.03) * EX; const d = sp.position.distanceTo(camera.position);
     sp.visible = S.layers.art && (!sp.userData.it.artNear || d < 1150 * VF); if (!sp.visible) continue;
+    const mf = EXT.modelFade ? EXT.modelFade(sp.userData.it.id) : 0; if (mf >= 0.99) { sp.visible = false; continue; } sp.material.opacity = 1 - mf;
     const px = clamp(62 + 96 * (1 - d / (1500 * VF)), 62, 158) * (PHONE ? 0.74 : 1), k = px / vh * 0.65;
     sp.scale.set(k, k, 1); sp.userData.px = px;
   }
@@ -987,6 +989,7 @@ const MOD = {
   get LAND() { return LAND; }, get W() { return W; }, get H() { return H; }, get EX() { return EX; }, get VF() { return VF; },
   get PHONE() { return PHONE; }, get LANDSCAPE() { return LANDSCAPE; }, get RM() { return RM; }, get vw() { return vw; }, get vh() { return vh; },
   get J() { return J; }, get MODE() { return MODE; }, get tween() { return tween; }, get booting() { return booting; },
+  get heights() { return heights; }, get GW() { return GW; }, get GH() { return GH; }, EXT, artReady: k => haveArt(k),
   dirty() { dirty = true; },
   dialog(name, el, focus) {   // register a modal dialog; open() and close() change the body class, the layer code does focus, inert and Escape
     DIALOGS.push({ name, el, focus }); const c = 'dlg-' + name, b = document.body;
