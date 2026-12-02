@@ -93,7 +93,7 @@ def make_land(tag, datadir, cardsdir, meta, regions=None):
             xy = at(s.get('at'))
             if xy: st.append({'x': xy[0], 'y': xy[1], **clean(s, ['title', 'date', 'note', 'film'])})
         if len(st) < 2: warn.append(f'{tag}: journey without stages: ' + str(j.get('id'))); continue
-        it = {'id': j['id'], 'type': 'journey', 'stages': st, 'kind': 'Journey', 'confidence': j.get('confidence', 'medium')}
+        it = {'id': j['id'], 'type': 'journey', 'stages': st, 'kind': 'Journey', 'confidence': j.get('confidence', 'medium'), **({'check': j['check']} if j.get('check') else {})}
         it.update(clean(j, ['title', 'travellers', 'source', 'dates', 'blurb', 'book', 'film', 'sources']))
         if j['id'] == 'journey:frodo':
             fp = frodo_path()

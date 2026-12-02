@@ -461,6 +461,7 @@ const card = $('#card');
 const paras = t => String(t || '').split(/\n\s*\n/).map(p => `<p>${esc(p.trim()).replace(/\n/g, '<br>')}</p>`).join('');
 const chip = id => ITEMS[id] ? `<a class="chip" data-go="${esc(id)}">${esc(ITEMS[id].title)}</a>` : '';
 function refLink(u) {   // a short name for a reference page: the site and the page title from the address
+  u = String(u).replace('//irc.tolkiengateway.net/', '//tolkiengateway.net/');   // a second host name of the same site
   let host = '', page = ''; try { const x = new URL(u); host = x.hostname.replace(/^www\./, ''); page = decodeURIComponent(x.pathname.split('/').filter(Boolean).pop() || '').replace(/_/g, ' '); } catch (e) { return ''; }
   const site = /tolkiengateway/.test(host) ? 'Tolkien Gateway' : /glyphweb|arda/.test(host) ? 'Encyclopedia of Arda' : /wikipedia/.test(host) ? 'Wikipedia' : host;
   if (/\.\w{2,5}$/.test(page) || /^\d+$/.test(page)) page = '';   // a file name or a number says nothing to the reader
