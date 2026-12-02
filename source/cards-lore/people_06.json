@@ -202,7 +202,13 @@
    "The Hobbit",
    "The Lord of the Rings, Appendix A"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Dwalin"
+   ]
+  }
  },
  {
   "id": "person:fili",
@@ -253,7 +259,14 @@
    "The Lord of the Rings, Appendix A",
    "The Lord of the Rings, Appendix B"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://www.encyclopedia-of-arda.com/f/fili.html",
+    "https://tolkiengateway.net/wiki/Kíli"
+   ]
+  }
  },
  {
   "id": "person:kili",
@@ -304,7 +317,13 @@
    "The Lord of the Rings, Appendix A",
    "The Lord of the Rings, Appendix B"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Kíli"
+   ]
+  }
  },
  {
   "id": "person:dori",
@@ -313,12 +332,12 @@
   "kind": "Dwarf of Thorin's company",
   "aka": [],
   "blurb": "Dori was a strong, helpful Dwarf of Thorin's company who carried Bilbo through the goblin-tunnels.",
-  "book": "Dori was one of the thirteen Dwarves of Thorin's company and a brother of Nori and Ori.\n\nIn T.A. 2941 he reached Bag End with Nori and Ori. On the road he showed kindness to Bilbo more than once.\n\nWhen the company fled the goblin-tunnels under the Misty Mountains, Dori carried Bilbo on his back. In the dark he lost hold of him, and so Bilbo was left behind.\n\nLater, when wolves trapped the company, Dori helped Bilbo up into a tree.\n\nThe books do not tell how his life ended.",
+  "book": "Dori was one of the thirteen Dwarves of Thorin's company, a brother of Nori, and in Tolkien's notes a cousin of Ori.\n\nIn T.A. 2941 he reached Bag End with Nori and Ori. On the road he showed kindness to Bilbo more than once.\n\nWhen the company fled the goblin-tunnels under the Misty Mountains, Dori carried Bilbo on his back. In the dark he lost hold of him, and so Bilbo was left behind.\n\nLater, when Wargs trapped the company, Dori helped Bilbo up into a tree.\n\nThe books do not tell how his life ended.",
   "film": "Mark Hadlow plays Dori in The Hobbit films, where he is stern and protective of his younger brother Ori.",
   "series": "",
   "facts": {
    "Race": "Dwarf",
-   "Siblings": "Nori, Ori"
+   "Siblings": "Nori; cousin Ori in Tolkien's notes"
   },
   "places": [
    {
@@ -342,7 +361,14 @@
   "sources": [
    "The Hobbit"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Dori",
+    "https://www.encyclopedia-of-arda.com/o/ori.html"
+   ]
+  }
  },
  {
   "id": "person:nori",
@@ -350,13 +376,13 @@
   "group": "Dwarves",
   "kind": "Dwarf of Thorin's company",
   "aka": [],
-  "blurb": "Nori was a brother of Dori and Ori and one of the thirteen Dwarves who set out for Erebor.",
-  "book": "Nori was one of Thorin's thirteen companions in the Quest of Erebor. He was a brother of Dori and Ori.\n\nIn T.A. 2941 he arrived at Bag End with his two brothers. He then travelled with the company through Rivendell, the Misty Mountains and Mirkwood to the Lonely Mountain.\n\nThe books give Nori few separate deeds. His later life is not told.",
+  "blurb": "Nori was a brother of Dori and a cousin of Ori in Tolkien's notes and one of the thirteen Dwarves who set out for Erebor.",
+  "book": "Nori was one of Thorin's thirteen companions in the Quest of Erebor. He was a brother of Dori and, in Tolkien's notes, a cousin of Ori.\n\nIn T.A. 2941 he arrived at Bag End with his two brothers. He then travelled with the company through Rivendell, the Misty Mountains and Mirkwood to the Lonely Mountain.\n\nThe books give Nori few separate deeds. He survived the Battle of Five Armies and lived on in the Mountain.",
   "film": "Jed Brophy plays Nori in The Hobbit films, where he has a distinctive star-shaped hairstyle.",
   "series": "",
   "facts": {
    "Race": "Dwarf",
-   "Siblings": "Dori, Ori"
+   "Siblings": "Dori; cousin Ori in Tolkien's notes"
   },
   "places": [
    {
@@ -375,7 +401,14 @@
   "sources": [
    "The Hobbit"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Nori",
+    "https://www.encyclopedia-of-arda.com/o/ori.html"
+   ]
+  }
  },
  {
   "id": "person:ori",
@@ -384,13 +417,13 @@
   "kind": "Dwarf of Thorin's company and Balin's colony",
   "aka": [],
   "blurb": "Ori was a Dwarf of Thorin's company who later went with Balin to Moria and died there.",
-  "book": "Ori was a brother of Dori and Nori. He joined Thorin's company in T.A. 2941 and reached Bag End with them.\n\nAfter the quest he stayed close to Balin. In T.A. 2989 he went with Balin and Óin into Moria to found a colony. Gandalf judged that Ori wrote part of the colony's record, the Book of Mazarbul.\n\nThe Dwarves fought Orcs in the halls and could not hold the kingdom. Ori died in Moria in T.A. 2994. The Fellowship found the Book in the Chamber of Mazarbul in T.A. 3019, and Gandalf read its last pages.",
+  "book": "Ori was a cousin of Dori and Nori in Tolkien's notes. He joined Thorin's company in T.A. 2941 and reached Bag End with them.\n\nAfter the quest he stayed close to Balin. In T.A. 2989 he went with Balin and Óin into Moria to found a colony. Part of the colony's record, the Book of Mazarbul, is in Ori's hand.\n\nThe Dwarves fought Orcs in the halls and could not hold the kingdom. Ori died in Moria in T.A. 2994. The Fellowship found the Book in the Chamber of Mazarbul in T.A. 3019, and Gandalf read its last pages.",
   "film": "Adam Brown plays Ori in The Hobbit films, where he is young, shy and skilled with writing.",
   "series": "",
   "facts": {
    "Race": "Dwarf",
    "Died": "T.A. 2994",
-   "Siblings": "Dori, Nori"
+   "Kin": "Cousin of Dori and Nori in Tolkien's notes"
   },
   "places": [
    {
@@ -417,7 +450,15 @@
    "The Lord of the Rings, Appendix B",
    "The Lord of the Rings, Book II"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Ori",
+    "https://www.encyclopedia-of-arda.com/o/ori.html",
+    "https://tolkiengateway.net/wiki/Book_of_Mazarbul"
+   ]
+  }
  },
  {
   "id": "person:oin",
@@ -466,7 +507,13 @@
    "The Hobbit",
    "The Lord of the Rings, Appendix B"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Oin"
+   ]
+  }
  },
  {
   "id": "person:gloin",
@@ -518,7 +565,13 @@
    "The Lord of the Rings, Book II",
    "The Lord of the Rings, Appendix A"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Glóin"
+   ]
+  }
  },
  {
   "id": "person:bifur",
@@ -528,7 +581,7 @@
   "aka": [],
   "blurb": "Bifur was a Dwarf of Thorin's company who came of the Dwarves of Moria but not of Durin's line.",
   "book": "Bifur was one of the thirteen Dwarves of the Quest of Erebor. He was a cousin of Bofur and Bombur and did not belong to Durin's line.\n\nIn T.A. 2941 he reached Bag End with Bofur and Bombur. He travelled with the company to the Lonely Mountain.\n\nThe books give Bifur few separate deeds and do not tell his later life.",
-  "film": "William Kircher plays Bifur in The Hobbit films. The films give him an Orc axe lodged in his head, so he speaks little Westron.",
+  "film": "William Kircher plays Bifur in The Hobbit films. The films give him an Orc axe lodged in his head, so he speaks mostly Khuzdul.",
   "series": "",
   "facts": {
    "Race": "Dwarf",
@@ -551,7 +604,13 @@
    "The Hobbit",
    "The Lord of the Rings, Appendix A"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Bifur"
+   ]
+  }
  },
  {
   "id": "person:bofur",
@@ -584,7 +643,13 @@
    "The Hobbit",
    "The Lord of the Rings, Appendix A"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Bofur"
+   ]
+  }
  },
  {
   "id": "person:bombur",
@@ -624,7 +689,13 @@
    "The Lord of the Rings, Book II",
    "The Lord of the Rings, Appendix A"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Bombur"
+   ]
+  }
  },
  {
   "id": "person:dain-ii-ironfoot",
@@ -701,7 +772,7 @@
    "Thráin son of Thrór"
   ],
   "blurb": "Thráin II was Thorin's father, whose Ring of Power was taken by Sauron in Dol Guldur, where he died in T.A. 2850.",
-  "book": "Thráin II was the son of Thrór and the father of Thorin, Frerin and Dís. He was heir to the Kings under the Mountain and carried the last of the Seven Rings.\n\nWhen Smaug took Erebor in T.A. 2770, Thráin escaped with his father by a secret door. Thorin was outside and also escaped. Thrór was killed in Moria in T.A. 2790. Thráin then led the Dwarves in the war against the Orcs and fought at Azanulbizar in T.A. 2799, where he lost an eye.\n\nAfterwards he wandered to Dunland and then settled in the Blue Mountains. In T.A. 2841 he set out to return to Erebor. Servants of Sauron hunted him. He was taken prisoner in Dol Guldur, and his Ring was taken from him.\n\nGandalf found him there in T.A. 2850 as he lay dying. Thráin gave Gandalf the map and key of the Lonely Mountain, and he died soon after.",
+  "book": "Thráin II was the son of Thrór and the father of Thorin, Frerin and Dís. He was heir to the Kings under the Mountain and carried the last of the Seven Rings.\n\nWhen Smaug took Erebor in T.A. 2770, Thráin escaped with his father by a secret door. Thorin was outside and also escaped. Thrór was killed in Moria in T.A. 2790. Thráin then led the Dwarves in the war against the Orcs and fought at Azanulbizar in T.A. 2799, where he lost the sight of one eye.\n\nAfterwards he wandered to Dunland and then settled in the Blue Mountains. In T.A. 2841 he set out to return to Erebor. Servants of Sauron hunted him. He was taken prisoner in Dol Guldur, and his Ring was taken from him.\n\nGandalf found him there in T.A. 2850 as he lay dying. Thráin gave Gandalf the map and key of the Lonely Mountain, and he died soon after.",
   "film": "Antony Sher plays the old Thráin, whom Gandalf finds as a prisoner in Dol Guldur. A younger Thráin appears in the scenes of Erebor and Azanulbizar.",
   "series": "",
   "facts": {
@@ -746,7 +817,15 @@
    "The Lord of the Rings, Appendix A",
    "The Hobbit"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://irc.tolkiengateway.net/wiki/Thorin",
+    "https://tolkiengateway.net/wiki/Battle_of_Azanulbizar",
+    "https://www.encyclopedia-of-arda.com/t/thrainii.php"
+   ]
+  }
  },
  {
   "id": "person:thror",
@@ -757,7 +836,7 @@
    "Thrór son of Dáin"
   ],
   "blurb": "Thrór was the last King under the Mountain before Smaug, and Azog killed him in Moria in T.A. 2790.",
-  "book": "Thrór was the son of Dáin I and the grandfather of Thorin Oakenshield. He was born in T.A. 2542 and was King of Durin's Folk.\n\nHis father Dáin I was slain by a cold-drake in the Grey Mountains. In T.A. 2590 Thrór led his people back to Erebor, and the kingdom grew rich. His wealth drew Smaug, who attacked in T.A. 2770. Thrór escaped and wandered with his family. He gave his Ring to his son Thráin.\n\nIn T.A. 2790 the old king went to Moria against the advice of his friends. Azog the Orc killed him inside and threw his body out at the gate. Azog cut his own name on the head of the king. This outrage began the War of the Dwarves and Orcs.",
+  "book": "Thrór was the son of Dáin I and the grandfather of Thorin Oakenshield. He was born in T.A. 2542 and was King of Durin's Folk.\n\nHis father Dáin I was slain by a cold-drake in the Grey Mountains. In T.A. 2590 Thrór led his people back to Erebor, and the kingdom grew rich. His wealth drew Smaug, who attacked in T.A. 2770. Thrór escaped and wandered with his family. He gave his Ring to his son Thráin.\n\nIn T.A. 2790 the old king went to Moria against the advice of his friends. Azog the Orc killed him inside, cut off his head and branded his own name on it. The head was flung out at the gate. This outrage began the War of the Dwarves and Orcs.",
   "film": "Jeffrey Thomas plays Thrór in the prologue of The Hobbit: An Unexpected Journey, where greed for gold overcomes him.",
   "series": "",
   "facts": {
@@ -788,7 +867,7 @@
    {
     "id": "TO066",
     "role": "died",
-    "note": "Is slain by Azog inside Moria; his body is cast out at the East-gate in T.A. 2790."
+    "note": "Is slain by Azog inside Moria; his head is flung out at the East-gate in T.A. 2790."
    }
   ],
   "offmap": [],
@@ -806,7 +885,14 @@
    "The Lord of the Rings, Appendix A",
    "The Hobbit"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Thr%C3%B3r",
+    "https://tolkiengateway.net/wiki/Battle_of_Azanulbizar"
+   ]
+  }
  },
  {
   "id": "person:frerin",
@@ -843,7 +929,13 @@
   "sources": [
    "The Lord of the Rings, Appendix A"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Frerin"
+   ]
+  }
  },
  {
   "id": "person:fundin",
@@ -879,7 +971,13 @@
   "sources": [
    "The Lord of the Rings, Appendix A"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Fundin"
+   ]
+  }
  },
  {
   "id": "person:dis",
@@ -917,7 +1015,13 @@
   "sources": [
    "The Lord of the Rings, Appendix A"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/D%C3%ADs"
+   ]
+  }
  },
  {
   "id": "person:nain",
@@ -925,11 +1029,10 @@
   "group": "Dwarves",
   "kind": "Dwarf lord of the Iron Hills, father of Dáin",
   "aka": [
-   "Náin son of Grór",
-   "Náin II"
+   "Náin son of Grór"
   ],
   "blurb": "Náin was Dáin Ironfoot's father, who was slain by Azog before the East-gate of Moria in T.A. 2799.",
-  "book": "Náin was the son of Grór and the father of Dáin Ironfoot. He belonged to Durin's Folk and lived in the Iron Hills.\n\nWhen the War of the Dwarves and Orcs came, Náin brought his people to the great battle at Azanulbizar in T.A. 2799. Azog killed him before the East-gate of Moria.\n\nDáin, who fought at Náin's side, avenged his father by slaying Azog.",
+  "book": "Náin was the son of Grór and the father of Dáin Ironfoot. He belonged to Durin's Folk and lived in the Iron Hills.\n\nWhen the War of the Dwarves and Orcs came, Náin brought his people to the great battle at Azanulbizar in T.A. 2799. Azog killed him before the East-gate of Moria.\n\nDáin, who was also in the battle, avenged his father by slaying Azog.",
   "film": "",
   "series": "",
   "facts": {
@@ -961,7 +1064,14 @@
   "sources": [
    "The Lord of the Rings, Appendix A"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/N%C3%A1in_son_of_Gr%C3%B3r",
+    "https://tolkiengateway.net/wiki/Battle_of_Azanulbizar"
+   ]
+  }
  },
  {
   "id": "person:thorin-iii-stonehelm",
@@ -1004,7 +1114,13 @@
   "sources": [
    "The Lord of the Rings, Appendix A"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Thorin_Stonehelm"
+   ]
+  }
  },
  {
   "id": "person:bard",
@@ -1086,7 +1202,7 @@
    {
     "id": "IS003",
     "role": "other",
-    "note": "Keeps the Carrock as a lookout and cuts steps up its side."
+    "note": "Calls the rock the Carrock and cuts steps up its side."
    },
    {
     "id": "battle:five-armies",
@@ -1105,7 +1221,13 @@
    "The Hobbit",
    "The Lord of the Rings, Book II"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Beorn"
+   ]
+  }
  },
  {
   "id": "person:master-of-lake-town",
@@ -1145,7 +1267,13 @@
   "sources": [
    "The Hobbit"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Master_of_Lake-town"
+   ]
+  }
  },
  {
   "id": "person:brand",
@@ -1186,6 +1314,12 @@
   "sources": [
    "The Lord of the Rings, Appendix A"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Brand"
+   ]
+  }
  }
 ]

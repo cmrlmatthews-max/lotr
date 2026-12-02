@@ -22,7 +22,7 @@
   },
   "outcome": "The Elves destroyed the Orc host, but Denethor was slain.",
   "blurb": "Elves of Beleriand beat the first Orc army, at the cost of Denethor.",
-  "book": "Morgoth returns to Middle-earth and sends Orcs south into Beleriand. They fall upon the Elves, who have few good weapons. Thingol of Doriath calls his people to war.\n\nDenethor, leader of the Green-elves, brings his folk north from Ossiriand to help. The two hosts fight the Orcs, and the Orcs are driven back with heavy losses. Denethor falls on the hill of Amon Ereb in the east.\n\nThe victory is real, but it shows the Elves how weak their arms are. Afterwards Thingol and Melian raise the Girdle of Melian around the heart of the land. The Green-elves lose their king and never again have one.",
+  "book": "Morgoth returns to Middle-earth and sends Orcs south into Beleriand. They fall upon the Elves, who have few good weapons. Thingol of Doriath calls his people to war.\n\nDenethor, leader of the Green-elves, brings his folk north from Ossiriand to help. The two hosts fight the Orcs, and the Orcs are driven back with heavy losses. Denethor falls on the hill of Amon Ereb in the east.\n\nThe victory is real, but it shows the Elves how weak their arms are. Afterwards Melian raises the Girdle of Melian around the heart of the land. The Green-elves lose their king and never again have one.",
   "film": "",
   "series": "",
   "related": [
@@ -33,7 +33,14 @@
   "sources": [
    "The Silmarillion, Of the Sindar; Of Beleriand and its Realms"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/First_Battle_of_Beleriand",
+    "https://tolkiengateway.net/wiki/Girdle_of_Melian"
+   ]
+  }
  },
  {
   "id": "battle:dagor-nuin-giliath",
@@ -102,7 +109,13 @@
   "sources": [
    "The Silmarillion, Of the Sun and Moon and the Hiding of Valinor"
   ],
-  "confidence": "low"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Battle_of_lammoth"
+   ]
+  }
  },
  {
   "id": "battle:dagor-aglareb",
@@ -177,7 +190,13 @@
   "sources": [
    "The Silmarillion, Of the Return of the Noldor"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/First_Age_260"
+   ]
+  }
  },
  {
   "id": "battle:dagor-bragollach",
@@ -293,7 +312,14 @@
   "sources": [
    "The Silmarillion, Of the Ruin of Beleriand and the Fall of Fingolfin"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Tol_Sirion",
+    "https://www.encyclopedia-of-arda.com/t/tolsirion.html"
+   ]
+  }
  },
  {
   "id": "battle:end-of-barahirs-outlaws",
@@ -365,7 +391,13 @@
   "sources": [
    "The Silmarillion, Of Beren and Lúthien"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Quest_for_the_Silmaril"
+   ]
+  }
  },
  {
   "id": "battle:hunting-of-carcharoth",
@@ -404,7 +436,13 @@
   "sources": [
    "The Silmarillion, Of Beren and Lúthien"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Quest_for_the_Silmaril"
+   ]
+  }
  },
  {
   "id": "battle:nirnaeth-arnoediad",
@@ -487,7 +525,13 @@
   "sources": [
    "The Silmarillion, Of the Fifth Battle: Nirnaeth Arnoediad"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Fall_of_the_Falas"
+   ]
+  }
  },
  {
   "id": "battle:fall-of-bar-en-danwedh",
@@ -523,7 +567,14 @@
   "sources": [
    "The Silmarillion, Of Túrin Turambar"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Bar-en-Danwedh",
+    "https://tolkiengateway.net/wiki/M%C3%AEm"
+   ]
+  }
  },
  {
   "id": "battle:battle-of-tumhalad",
@@ -633,7 +684,13 @@
   "sources": [
    "The Silmarillion, Of the Ruin of Doriath"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Of_the_Ruin_of_Doriath"
+   ]
+  }
  },
  {
   "id": "battle:battle-of-sarn-athrad",
@@ -669,7 +726,13 @@
   "sources": [
    "The Silmarillion, Of the Ruin of Doriath"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Battle_of_Sarn_Athrad"
+   ]
+  }
  },
  {
   "id": "battle:second-kinslaying",
@@ -694,7 +757,7 @@
   },
   "outcome": "Dior was slain and Doriath fell, but Elwing escaped with the Silmaril.",
   "blurb": "The sons of Fëanor attack Doriath and kill Dior to take the Silmaril.",
-  "book": "Dior, son of Beren and Lúthien, rules Doriath and holds the Silmaril. The sons of Fëanor send him a demand for it. He does not answer.\n\nThe sons attack Menegroth in winter. Celegorm, Curufin, and Caranthir are killed. Dior and his wife Nimloth are slain, and their young sons are lost. A servant carries their daughter Elwing away with the Silmaril, and she flees to the Mouths of Sirion.\n\nThe sons of Fëanor take Menegroth but do not find the Silmaril. Many Elves die on both sides, and Doriath is never restored.",
+  "book": "Dior, son of Beren and Lúthien, rules Doriath and holds the Silmaril. The sons of Fëanor send him a demand for it. He does not answer.\n\nThe sons attack Menegroth in winter. Celegorm, Curufin, and Caranthir are killed. Dior and his wife Nimloth are slain, and their young sons are lost. Their daughter Elwing escapes with the Silmaril and some survivors, and she flees to the Mouths of Sirion.\n\nThe sons of Fëanor take Menegroth but do not find the Silmaril. Many Elves die on both sides, and Doriath is never restored.",
   "film": "",
   "series": "",
   "related": [
@@ -705,7 +768,14 @@
   "sources": [
    "The Silmarillion, Of the Ruin of Doriath"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Second_Kinslaying",
+    "https://tolkiengateway.net/wiki/Of_the_Ruin_of_Doriath"
+   ]
+  }
  },
  {
   "id": "battle:fall-of-gondolin",
@@ -774,7 +844,7 @@
   },
   "outcome": "The Fëanorians took the Havens, but Elwing leapt into the sea with the Silmaril.",
   "blurb": "The last sons of Fëanor attack the Havens for the Silmaril.",
-  "book": "Elwing and the refugees of Gondolin and Doriath have settled at the mouths of Sirion. Maedhros and Maglor learn that she holds the Silmaril. They send a last demand.\n\nElwing and her people refuse, and the sons of Fëanor attack. Many of the people die, and Amrod and Amras are slain. Elwing throws herself into the sea with the jewel.\n\nUlmo carries her as a bird to her husband Eärendil. Maglor takes her sons Elrond and Elros into his care. The Fëanorians remain, but the Silmaril is lost to them.",
+  "book": "Elwing and the refugees of Gondolin and Doriath have settled at the mouths of Sirion. Maedhros learns that she holds the Silmaril and sends a last demand.\n\nElwing and her people refuse, and the sons of Fëanor attack. Many of the people die, and Amrod and Amras are slain. Elwing throws herself into the sea with the jewel.\n\nUlmo carries her as a bird to her husband Eärendil. Maglor takes her sons Elrond and Elros into his care. The Fëanorians remain, but the Silmaril is lost to them.",
   "film": "",
   "series": "",
   "related": [
@@ -785,7 +855,13 @@
   "sources": [
    "The Silmarillion, Of the Voyage of Eärendil and the War of Wrath"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Third_Kinslaying"
+   ]
+  }
  },
  {
   "id": "battle:war-of-wrath",

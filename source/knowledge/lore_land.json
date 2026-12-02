@@ -156,7 +156,13 @@
   "sources": [
    "The Silmarillion, Quenta Silmarillion, chapters 5 and 9"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Alqualonde"
+   ]
+  }
  },
  {
   "id": "lore:land-tol-eressea",
@@ -187,7 +193,13 @@
   "sources": [
    "The Silmarillion, Quenta Silmarillion, chapters 5 and 20; Akallabêth; Letters"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Lonely_Isle"
+   ]
+  }
  },
  {
   "id": "lore:land-pelori-calacirya",
@@ -217,7 +229,13 @@
   "sources": [
    "The Silmarillion, Quenta Silmarillion, chapters 1, 3 and 5; Akallabêth"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Pel%C3%B3ri"
+   ]
+  }
  },
  {
   "id": "lore:land-helcaraxe",
@@ -247,7 +265,13 @@
   "sources": [
    "The Silmarillion, Quenta Silmarillion, chapters 9 to 11"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Helcarax%C3%AB"
+   ]
+  }
  },
  {
   "id": "lore:land-almaren-two-lamps",
@@ -278,7 +302,13 @@
   "sources": [
    "The Silmarillion, Quenta Silmarillion, chapters 1 and 3"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Almaren"
+   ]
+  }
  },
  {
   "id": "lore:land-utumno",
@@ -307,7 +337,13 @@
   "sources": [
    "The Silmarillion, Quenta Silmarillion, chapters 1, 3 and 4"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Utumno"
+   ]
+  }
  },
  {
   "id": "lore:land-cuvienen",
@@ -336,7 +372,13 @@
   "sources": [
    "The Silmarillion, Quenta Silmarillion, chapters 3 and 4"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Cuivienen"
+   ]
+  }
  },
  {
   "id": "lore:land-hildorien",
@@ -365,7 +407,13 @@
   "sources": [
    "The Silmarillion, Quenta Silmarillion, chapters 11, 12 and 17"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Hildorien"
+   ]
+  }
  },
  {
   "id": "lore:land-numenor",
@@ -399,7 +447,13 @@
   "sources": [
    "The Silmarillion, Akallabêth; Unfinished Tales, The Description of the Island of Númenor"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/N%C3%BAmenor"
+   ]
+  }
  },
  {
   "id": "lore:land-armenelos",
@@ -430,7 +484,13 @@
   "sources": [
    "The Silmarillion, Akallabêth; Unfinished Tales, A Description of the Island of Númenor"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Armenelos"
+   ]
+  }
  },
  {
   "id": "lore:land-romenna",
@@ -459,7 +519,14 @@
   "sources": [
    "The Silmarillion, Akallabêth; Unfinished Tales, Aldarion and Erendis"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/R%C3%B3menna",
+    "https://tolkiengateway.net/wiki/Aldarion"
+   ]
+  }
  },
  {
   "id": "lore:land-andunie",
@@ -488,7 +555,14 @@
   "sources": [
    "The Silmarillion, Akallabêth; Unfinished Tales"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/And%C3%BAni%C3%AB",
+    "https://tolkiengateway.net/wiki/Amandil"
+   ]
+  }
  },
  {
   "id": "lore:land-meneltarma",
@@ -517,7 +591,14 @@
   "sources": [
    "The Silmarillion, Akallabêth; Unfinished Tales"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Meneltarma",
+    "https://tolkiengateway.net/wiki/Hallow_of_Eru"
+   ]
+  }
  },
  {
   "id": "lore:land-harad",
@@ -553,7 +634,13 @@
   "sources": [
    "The Lord of the Rings, Appendix A and B; The Two Towers, Book IV, chapter 4; The Return of the King, Book V, chapter 6, and Book VI, chapter 5"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Harad"
+   ]
+  }
  },
  {
   "id": "lore:land-umbar",
@@ -591,7 +678,13 @@
   "sources": [
    "The Lord of the Rings, Appendix A (I, iv) and Appendix B; The Return of the King, Book V, chapter 9"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Umbar"
+   ]
+  }
  },
  {
   "id": "lore:land-khand",
@@ -621,7 +714,13 @@
   "sources": [
    "The Lord of the Rings, Appendix A (I, iv); The Return of the King, Book V, chapter 6; general map"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Khand"
+   ]
+  }
  },
  {
   "id": "lore:land-dorwinion",
@@ -654,7 +753,13 @@
   "sources": [
    "The Hobbit, chapter 9; Tolkien's notes on the Pauline Baynes map"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Dorwinion"
+   ]
+  }
  },
  {
   "id": "lore:land-far-east-south",
@@ -694,7 +799,14 @@
    "Unfinished Tales, The Istari",
    "Tolkien, Letters, no. 211"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Far_Harad",
+    "https://tolkiengateway.net/wiki/Khand"
+   ]
+  }
  },
  {
   "id": "lore:land-straight-road",
@@ -731,7 +843,13 @@
   "sources": [
    "The Silmarillion, Akallabêth; The Lord of the Rings, Book VI, chapter 9"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Straight_Road"
+   ]
+  }
  },
  {
   "id": "lore:land-void-doors-night",
@@ -763,7 +881,13 @@
   "sources": [
    "The Silmarillion, Ainulindalë and Quenta Silmarillion, chapter 24"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Door_of_Night"
+   ]
+  }
  },
  {
   "id": "lore:land-beleriand-survivors",

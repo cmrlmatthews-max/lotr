@@ -35,7 +35,7 @@ def make_land(tag, datadir, cardsdir, meta, regions=None):
         names = {k: f['attrs'][k].replace('"', '') for k in LANG if k in f.get('attrs', {}) and f['attrs'][k].strip().lower() != title.lower()}
         names.update({k: v for k, v in (c.get('names') or {}).items() if v})
         it = {'id': f['id'], 'type': 'place', 'layer': f['layer'], 'x': f['x'], 'y': f['y'], 'title': title, 'kind': c.get('kind') or KIND.get(f['layer'], 'Place'),
-              'tier': c.get('tier') if c.get('tier') in (1, 2, 3) else 3, 'confidence': c.get('confidence', 'low' if not c else 'medium'), 'names': names}
+              'tier': c.get('tier') if c.get('tier') in (1, 2, 3) else 3, 'confidence': c.get('confidence', 'low' if not c else 'medium'), 'names': names, **({'check': c['check']} if c and c.get('check') else {})}
         if 'area' in f: it['area'] = f['area']
         it.update(clean(c, ['blurb', 'book', 'film', 'series', 'facts', 'sources']))
         if not c: it['book'] = 'No card text is available for this place yet.'
@@ -56,10 +56,10 @@ def make_land(tag, datadir, cardsdir, meta, regions=None):
     for r in rp.get('realms', []):
         rg = regions.get(r.get('id')); xy = (rg['x'], rg['y']) if rg else at(r.get('center'))
         if not xy: warn.append(f'{tag}: realm without centre: ' + str(r.get('id'))); continue
-        it = {'id': r['id'], 'type': 'realm', 'rtype': (rg or r).get('type', 'realm'), 'x': xy[0], 'y': xy[1], 'radius': (rg or r).get('radius_km', 200), 'tier': (rg or r).get('tier', 2), 'confidence': r.get('confidence', 'medium')}
+        it = {'id': r['id'], 'type': 'realm', 'rtype': (rg or r).get('type', 'realm'), 'x': xy[0], 'y': xy[1], 'radius': (rg or r).get('radius_km', 200), 'tier': (rg or r).get('tier', 2), 'confidence': r.get('confidence', 'medium'), **({'check': r['check']} if r.get('check') else {})}
         it.update(clean(r, ['title', 'kind', 'status', 'blurb', 'book', 'film', 'series', 'facts', 'sources', 'peoples', 'related', 'names'])); items[r['id']] = it
     for p in rp.get('peoples', []):
-        it = {'id': p['id'], 'type': 'people', 'confidence': p.get('confidence', 'medium')}
+        it = {'id': p['id'], 'type': 'people', 'confidence': p.get('confidence', 'medium'), **({'check': p['check']} if p.get('check') else {})}
         it.update(clean(p, ['title', 'kind', 'blurb', 'book', 'film', 'series', 'facts', 'sources', 'realms', 'related'])); items[p['id']] = it
     # a realm card that repeats a mapped place gives way to the place card
     pk = {}
@@ -71,7 +71,7 @@ def make_land(tag, datadir, cardsdir, meta, regions=None):
     for b in load(cardsdir + '/battles.json', []):
         xy = at(b.get('at'))
         if not xy: warn.append(f'{tag}: battle without site: ' + str(b.get('id'))); continue
-        it = {'id': b['id'], 'type': 'battle', 'x': xy[0], 'y': xy[1], 'tier': b.get('tier', 2), 'confidence': b.get('confidence', 'medium')}
+        it = {'id': b['id'], 'type': 'battle', 'x': xy[0], 'y': xy[1], 'tier': b.get('tier', 2), 'confidence': b.get('confidence', 'medium'), **({'check': b['check']} if b.get('check') else {})}
         it.update(clean(b, ['title', 'date', 'year_sort', 'war', 'sides', 'outcome', 'blurb', 'book', 'film', 'series', 'sources', 'related'])); it['kind'] = b.get('kind') if tag in ('num', 'ama') and b.get('kind') else 'Battle'
         if tag in ('num', 'ama'): it['neutral'] = 1   # these events list the two parties without a victor-first order
         items[b['id']] = it
@@ -178,7 +178,7 @@ def _load(pat):
         d = json.load(open(f)); out += d if isinstance(d, list) else next(iter(d.values()))
     return out
 land_ids = {l['id'] for l in lands}
-PLACE_KEYS = ('id', 'title', 'kind', 'tier', 'blurb', 'book', 'film', 'series', 'facts', 'related', 'sources', 'confidence', 'layer', 'x', 'y', 'land', 'names')
+PLACE_KEYS = ('id', 'title', 'kind', 'tier', 'blurb', 'book', 'film', 'series', 'facts', 'related', 'sources', 'confidence', 'layer', 'x', 'y', 'land', 'names', 'check')
 nplaces = 0
 for c in _load('newplaces_*.json'):
     if c.get('land') not in land_ids: continue
@@ -196,7 +196,7 @@ for tag, P in PLANS.items():
     lf = R + '/' + SHEETS[tag][1] + '/links.json'
     if os.path.exists(lf):
         for k, v in json.load(open(lf)).items(): XLINKS.setdefault(k, []).extend(dict(p, id=PREFIX[tag] + p['id']) for p in v)
-LORE_KEYS = ('id', 'title', 'kind', 'group', 'aka', 'blurb', 'book', 'film', 'series', 'facts', 'sources', 'confidence')
+LORE_KEYS = ('id', 'title', 'kind', 'group', 'aka', 'blurb', 'book', 'film', 'series', 'facts', 'sources', 'confidence', 'check')
 lore = []
 for typ, pat in (('person', 'people_*.json'), ('thing', 'things_*.json')):
     for c in _load(pat):

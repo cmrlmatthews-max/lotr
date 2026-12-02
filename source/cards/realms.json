@@ -272,7 +272,13 @@
    "sources": [
     "The Lord of the Rings, Appendix A (I)"
    ],
-   "confidence": "medium"
+   "confidence": "high",
+   "check": {
+    "d": "2026-12",
+    "refs": [
+     "https://tolkiengateway.net/wiki/Cardolan"
+    ]
+   }
   },
   {
    "id": "realm:rhudaur",
@@ -288,11 +294,11 @@
    },
    "radius_km": 130,
    "blurb": "The north-eastern part of Arnor, where hill-men soon fell under the sway of Angmar.",
-   "book": "Rhudaur was the north-eastern part of Arnor, between the Weather Hills, the Misty Mountains and the Hoarwell. After T.A. 861 the Dúnedain there were few, and hill-men of evil mind gained power. A king, who was an ally of Angmar, then held the realm.\n\nIts forces killed King Argeleb I of Arthedain in T.A. 1356. Afterwards the land fell under the Witch-king's rule. It was later nearly empty, with trolls in the Trollshaws. The Great East Road crosses its southern part, and the Last Bridge over the Hoarwell stands near its edge. In the story, Frodo passes through it on the way to Rivendell.",
+   "book": "Rhudaur was the north-eastern part of Arnor, between the Ettenmoors, the Weather Hills and the Misty Mountains. After T.A. 861 the Dúnedain there were few, and hill-men of evil mind gained power. An evil lord of the hill-men, who was secretly allied with Angmar, then took the rule.\n\nIts forces killed King Argeleb I of Arthedain in T.A. 1356. Afterwards the land fell under the Witch-king's rule. It was later nearly empty, with trolls in the Trollshaws. The Great East Road crosses its southern part, and the Last Bridge over the Hoarwell stands near its edge. In the story, Frodo passes through it on the way to Rivendell.",
    "film": "",
    "series": "",
    "facts": {
-    "Location": "Between Hoarwell and Weather Hills",
+    "Location": "Between the Ettenmoors, Weather Hills and Misty Mountains",
     "Fell": "Under Angmar by T.A. 1356",
     "People": "Hill-men, Dúnedain"
    },
@@ -308,7 +314,14 @@
    "sources": [
     "The Lord of the Rings, Appendix A (I)"
    ],
-   "confidence": "medium"
+   "confidence": "medium",
+   "check": {
+    "d": "2026-12",
+    "refs": [
+     "https://tolkiengateway.net/wiki/Rhudaur",
+     "https://tolkiengateway.net/wiki/Argeleb_I"
+    ]
+   }
   },
   {
    "id": "realm:angmar",
@@ -702,7 +715,13 @@
    "sources": [
     "The Lord of the Rings, Book V, chapters 1 and 5"
    ],
-   "confidence": "medium"
+   "confidence": "medium",
+   "check": {
+    "d": "2026-12",
+    "refs": [
+     "https://tolkiengateway.net/wiki/Anórien"
+    ]
+   }
   },
   {
    "id": "realm:ithilien",
@@ -775,7 +794,13 @@
    "sources": [
     "The Lord of the Rings, Book V, chapters 1 and 6"
    ],
-   "confidence": "medium"
+   "confidence": "high",
+   "check": {
+    "d": "2026-12",
+    "refs": [
+     "https://tolkiengateway.net/wiki/Lossarnach"
+    ]
+   }
   },
   {
    "id": "realm:lebennin",
@@ -812,7 +837,13 @@
    "sources": [
     "The Lord of the Rings, Book V, chapters 1 and 9"
    ],
-   "confidence": "medium"
+   "confidence": "high",
+   "check": {
+    "d": "2026-12",
+    "refs": [
+     "https://tolkiengateway.net/wiki/Lebennin"
+    ]
+   }
   },
   {
    "id": "realm:belfalas",
@@ -864,7 +895,7 @@
    },
    "radius_km": 70,
    "blurb": "A hill-country of Gondor in the south of the White Mountains, under Angbor.",
-   "book": "Lamedon is a mountain province of Gondor, in the south of the White Mountains, near Calembel and Linhir. Its lord in T.A. 3019 is Angbor the Fearless. When the Dead pass through the land, the people of Lamedon are afraid. Angbor offers aid, and the men of Lamedon follow Aragorn.",
+   "book": "Lamedon is a province of Gondor, a country of hills and valleys in the south of the White Mountains, near Calembel and Linhir. Its lord in T.A. 3019 is Angbor the Fearless. When the Dead pass through the land, the people of Lamedon are afraid. Angbor offers aid, and the men of Lamedon follow Aragorn.",
    "film": "",
    "series": "",
    "facts": {
@@ -884,7 +915,13 @@
    "sources": [
     "The Lord of the Rings, Book V, chapters 2 and 9"
    ],
-   "confidence": "medium"
+   "confidence": "high",
+   "check": {
+    "d": "2026-12",
+    "refs": [
+     "https://tolkiengateway.net/wiki/Lamedon"
+    ]
+   }
   },
   {
    "id": "realm:anfalas",
@@ -900,7 +937,7 @@
    },
    "radius_km": 90,
    "blurb": "A long coastal land of western Gondor, called Langstrand in the Common Speech.",
-   "book": "Anfalas, or Langstrand, is the western coast of Gondor, beyond Dol Amroth. The people there are mostly fishers and herders, and they live in small, scattered holdings far from the great cities. Their lord in T.A. 3019 is Golasgil. He leads many of them to Minas Tirith to help.",
+   "book": "Anfalas, or Langstrand, is the western coast of Gondor, beyond Dol Amroth. The people there are hunters, herdsmen and folk of small villages, and they live far from the great cities. Their lord in T.A. 3019 is Golasgil. He leads many of them to Minas Tirith to help.",
    "film": "",
    "series": "",
    "facts": {
@@ -918,7 +955,13 @@
    "sources": [
     "The Lord of the Rings, Book V, chapter 1"
    ],
-   "confidence": "medium"
+   "confidence": "high",
+   "check": {
+    "d": "2026-12",
+    "refs": [
+     "https://tolkiengateway.net/wiki/Anfalas"
+    ]
+   }
   },
   {
    "id": "realm:mordor",
@@ -998,7 +1041,13 @@
    "sources": [
     "The Lord of the Rings, Appendix A (II)"
    ],
-   "confidence": "medium"
+   "confidence": "medium",
+   "check": {
+    "d": "2026-12",
+    "refs": [
+     "https://tolkiengateway.net/wiki/Dunland"
+    ]
+   }
   },
   {
    "id": "realm:enedwaith",
@@ -1034,7 +1083,13 @@
    "sources": [
     "The Lord of the Rings, Appendix A (I)"
    ],
-   "confidence": "medium"
+   "confidence": "medium",
+   "check": {
+    "d": "2026-12",
+    "refs": [
+     "https://tolkiengateway.net/wiki/Enedwaith"
+    ]
+   }
   },
   {
    "id": "realm:minhiriath",
@@ -1070,7 +1125,13 @@
    "sources": [
     "The Lord of the Rings, Prologue and Appendix A"
    ],
-   "confidence": "low"
+   "confidence": "medium",
+   "check": {
+    "d": "2026-12",
+    "refs": [
+     "https://tolkiengateway.net/wiki/Minhiriath"
+    ]
+   }
   },
   {
    "id": "realm:rhovanion",
@@ -1114,7 +1175,14 @@
     "The Hobbit",
     "The Lord of the Rings, Appendix A (I) and Appendix B"
    ],
-   "confidence": "medium"
+   "confidence": "high",
+   "check": {
+    "d": "2026-12",
+    "refs": [
+     "https://tolkiengateway.net/wiki/Rhovanion",
+     "https://tolkiengateway.net/wiki/Wainriders"
+    ]
+   }
   },
   {
    "id": "realm:woodland-realm",
@@ -1414,7 +1482,13 @@
    "sources": [
     "The Lord of the Rings, Book III and Book IV"
    ],
-   "confidence": "low"
+   "confidence": "low",
+   "check": {
+    "d": "2026-12",
+    "refs": [
+     "https://tolkiengateway.net/wiki/Brown_Lands"
+    ]
+   }
   },
   {
    "id": "realm:dagorlad",
@@ -1484,7 +1558,13 @@
     "The Lord of the Rings, Appendix A and B",
     "Unfinished Tales"
    ],
-   "confidence": "medium"
+   "confidence": "medium",
+   "check": {
+    "d": "2026-12",
+    "refs": [
+     "https://tolkiengateway.net/wiki/Rhun"
+    ]
+   }
   },
   {
    "id": "realm:harondor",
@@ -1520,7 +1600,13 @@
    "sources": [
     "The Lord of the Rings, Appendix A (I)"
    ],
-   "confidence": "medium"
+   "confidence": "medium",
+   "check": {
+    "d": "2026-12",
+    "refs": [
+     "https://tolkiengateway.net/wiki/Harondor"
+    ]
+   }
   },
   {
    "id": "realm:harad",
@@ -1555,7 +1641,13 @@
    "sources": [
     "The Lord of the Rings, Book IV and Book V"
    ],
-   "confidence": "medium"
+   "confidence": "medium",
+   "check": {
+    "d": "2026-12",
+    "refs": [
+     "https://tolkiengateway.net/wiki/Harad"
+    ]
+   }
   },
   {
    "id": "realm:forodwaith",
@@ -1589,7 +1681,13 @@
    "sources": [
     "The Lord of the Rings, Appendix A (I)"
    ],
-   "confidence": "medium"
+   "confidence": "medium",
+   "check": {
+    "d": "2026-12",
+    "refs": [
+     "https://tolkiengateway.net/wiki/Lossoth"
+    ]
+   }
   },
   {
    "id": "realm:ered-luin",
@@ -1625,7 +1723,13 @@
     "The Hobbit, chapter 1",
     "The Lord of the Rings, Appendix A (III)"
    ],
-   "confidence": "medium"
+   "confidence": "medium",
+   "check": {
+    "d": "2026-12",
+    "refs": [
+     "https://tolkiengateway.net/wiki/Ered_Luin"
+    ]
+   }
   },
   {
    "id": "realm:old-forest",
@@ -1868,7 +1972,7 @@
    "kind": "Hill-men of Dunland",
    "blurb": "Wild hill-men of the west, who were driven from Rohan and hate the Rohirrim.",
    "book": "The Dunlendings are a dark-haired, rough people of the hills between the Misty Mountains and the sea. They are the remnant of the old Men who once lived in the White Mountains' valleys and in Enedwaith. They speak their own tongue, which is unlike that of Rohan.\n\nThey remember that the land of Rohan was once theirs. For generations they have resented the Rohirrim as invaders. In T.A. 2758 the Dunlending Wulf took Edoras for a short time. Helm Hammerhand was besieged at Helm's Deep in the same war.\n\nIn T.A. 3019 Saruman uses their old hatred to gather an army. They fight beside the Uruk-hai at the Fords of Isen and at Helm's Deep. After the battle, many yield and are allowed to return home.",
-   "film": "In the films, Dunlendings are shown in Saruman's army and in Helm's Deep, in rough clothing and war-paint.",
+   "film": "In the Extended Edition of The Two Towers, Saruman stirs up the Wild Men of Dunland against Rohan. They burn villages of the Westfold.",
    "series": "",
    "facts": {
     "Homeland": "Dunland",
@@ -1889,7 +1993,14 @@
    "sources": [
     "The Lord of the Rings, Appendix A (II)"
    ],
-   "confidence": "medium"
+   "confidence": "medium",
+   "check": {
+    "d": "2026-12",
+    "refs": [
+     "https://tolkiengateway.net/wiki/Dunlanders",
+     "https://tolkiengateway.net/wiki/Wulf"
+    ]
+   }
   },
   {
    "id": "people:druedain",
@@ -1947,7 +2058,13 @@
     "The Hobbit, chapter 7",
     "The Lord of the Rings, Appendix B"
    ],
-   "confidence": "medium"
+   "confidence": "medium",
+   "check": {
+    "d": "2026-12",
+    "refs": [
+     "https://tolkiengateway.net/wiki/Beornings"
+    ]
+   }
   },
   {
    "id": "people:men-of-dale-and-the-lake",
@@ -2008,14 +2125,20 @@
    "sources": [
     "The Lord of the Rings, Appendix A (I) and B"
    ],
-   "confidence": "medium"
+   "confidence": "medium",
+   "check": {
+    "d": "2026-12",
+    "refs": [
+     "https://tolkiengateway.net/wiki/Easterling"
+    ]
+   }
   },
   {
    "id": "people:haradrim",
    "title": "Haradrim (Southrons)",
    "kind": "Men of the South",
    "blurb": "Dark-skinned Men of the hot southern lands, many of whom serve Sauron.",
-   "book": "The Haradrim, called Southrons by the people of Gondor, live in the hot lands south of Mordor and Gondor. They are many peoples, with their own chiefs, war-banners and customs. Some are tall and black-skinned, and others are brown. They breed great war-beasts called oliphaunts.\n\nGondor and Harad have been enemies for ages. Rebels from Gondor seized the haven of Umbar in T.A. 1448. Their heirs, the Corsairs, became allies of Harad. Many of the southern princes serve Sauron.\n\nIn T.A. 3019 a great army of Haradrim comes north to Gondor. They fight at the Pelennor with oliphaunts and are broken by Rohan and Aragorn. Faramir's Rangers ambush a column of them in Ithilien.\n\nThey speak many tongues, and the western people know little of them.",
+   "book": "The Haradrim, called Southrons by the people of Gondor, live in the hot lands south of Mordor and Gondor. They are many peoples, with their own chiefs, war-banners and customs. Some are tall and black-skinned, and others are brown. They tame great war-beasts called oliphaunts.\n\nGondor and Harad have been enemies for ages. Rebels from Gondor seized the haven of Umbar in T.A. 1448. Their heirs, the Corsairs, became allies of Harad. Many of the southern princes serve Sauron.\n\nIn T.A. 3019 a great army of Haradrim comes north to Gondor. They fight at the Pelennor with oliphaunts and are broken by Rohan and Aragorn. Faramir's Rangers ambush a column of them in Ithilien.\n\nThey speak many tongues, and the western people know little of them.",
    "film": "In the films, the Haradrim ride great oliphaunts, called mûmakil, in the Battle of the Pelennor Fields.",
    "series": "",
    "facts": {
@@ -2037,7 +2160,14 @@
    "sources": [
     "The Lord of the Rings, Book IV, chapter 4 and Book V, chapter 6"
    ],
-   "confidence": "medium"
+   "confidence": "high",
+   "check": {
+    "d": "2026-12",
+    "refs": [
+     "https://tolkiengateway.net/wiki/Haradrim",
+     "https://tolkiengateway.net/wiki/Umbar"
+    ]
+   }
   },
   {
    "id": "people:noldor",
@@ -2100,7 +2230,15 @@
     "The Silmarillion",
     "The Lord of the Rings, Appendix B"
    ],
-   "confidence": "medium"
+   "confidence": "high",
+   "check": {
+    "d": "2026-12",
+    "refs": [
+     "https://tolkiengateway.net/wiki/Thranduil",
+     "https://tolkiengateway.net/wiki/C%C3%ADrdan",
+     "https://www.encyclopedia-of-arda.com/s/sindar.html"
+    ]
+   }
   },
   {
    "id": "people:silvan-elves",
@@ -2131,7 +2269,14 @@
     "The Lord of the Rings, Appendix B",
     "The Hobbit"
    ],
-   "confidence": "medium"
+   "confidence": "medium",
+   "check": {
+    "d": "2026-12",
+    "refs": [
+     "https://tolkiengateway.net/wiki/Wood-elves",
+     "https://tolkiengateway.net/wiki/Arondir"
+    ]
+   }
   },
   {
    "id": "people:durins-folk",
@@ -2282,7 +2427,13 @@
     "The Hobbit, chapter 2",
     "The Lord of the Rings, Appendix F"
    ],
-   "confidence": "medium"
+   "confidence": "high",
+   "check": {
+    "d": "2026-12",
+    "refs": [
+     "https://tolkiengateway.net/wiki/Troll"
+    ]
+   }
   },
   {
    "id": "people:great-eagles",
@@ -2344,7 +2495,15 @@
     "The Lord of the Rings, Appendix B",
     "Unfinished Tales, The Istari"
    ],
-   "confidence": "medium"
+   "confidence": "high",
+   "check": {
+    "d": "2026-12",
+    "refs": [
+     "https://tolkiengateway.net/wiki/Order_of_Wizards",
+     "https://www.encyclopedia-of-arda.com/w/wizards.php",
+     "https://tolkiengateway.net/wiki/Gr%C3%ADma_Wormtongue"
+    ]
+   }
   },
   {
    "id": "people:nazgul",
@@ -2400,7 +2559,14 @@
    "sources": [
     "The Lord of the Rings, Appendix A (I)"
    ],
-   "confidence": "medium"
+   "confidence": "medium",
+   "check": {
+    "d": "2026-12",
+    "refs": [
+     "https://tolkiengateway.net/wiki/Lossoth",
+     "https://www.encyclopedia-of-arda.com/l/lossoth.html"
+    ]
+   }
   }
  ]
 }

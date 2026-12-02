@@ -37,7 +37,13 @@
    "The Lord of the Rings, Book III",
    "The Lord of the Rings, Book V"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/G%C3%BAthwine"
+   ]
+  }
  },
  {
   "id": "thing:palantir-of-orthanc",
@@ -96,7 +102,13 @@
    "The Lord of the Rings, Book III",
    "The Lord of the Rings, Book V"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Orthanc-stone"
+   ]
+  }
  },
  {
   "id": "thing:anor-stone",
@@ -109,7 +121,7 @@
   ],
   "blurb": "The Anor-stone was the seeing-stone of Minas Tirith. Denethor II used it, and it showed him what Sauron wished him to see.",
   "book": "The Anor-stone was one of the palantíri of Gondor, kept in the White Tower of Minas Tirith. It belonged to the city when it was called Minas Anor.\n\nFor many years the Stewards did not use it. Denethor II looked into it to learn what Sauron was doing. He was strong in will and could turn the stone for a time.\n\nSauron could not take it from him, but he showed Denethor images of Gondor's doom. This helped to break Denethor's hope. He burned himself on a pyre in T.A. 3019 with the stone in his hands. Afterwards, those who looked into it saw only two old hands withering in fire.",
-  "film": "In Peter Jackson's films, Denethor is shown with a palantír, and it is linked to his despair.",
+  "film": "",
   "series": "",
   "facts": {
    "Kind": "Palantír",
@@ -141,7 +153,14 @@
    "The Lord of the Rings, Book V",
    "The Lord of the Rings, Appendix A"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Anor-stone",
+    "https://en.wikipedia.org/wiki/Palant%C3%ADr"
+   ]
+  }
  },
  {
   "id": "thing:ithil-stone",
@@ -191,13 +210,19 @@
    "The Lord of the Rings, Book III",
    "Unfinished Tales"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Ithil-stone"
+   ]
+  }
  },
  {
   "id": "thing:elostirion-stone",
   "title": "Stone of Elostirion",
   "group": "Seeing-stones",
-  "kind": "Master seeing-stone looking west",
+  "kind": "Palantír that looked only west over the Sea",
   "aka": [
    "Elendil's Stone",
    "Stone of Elostirion"
@@ -236,7 +261,13 @@
    "The Silmarillion",
    "Unfinished Tales"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Elendil%27s_Stone"
+   ]
+  }
  },
  {
   "id": "thing:red-book",
@@ -248,7 +279,7 @@
    "There and Back Again"
   ],
   "blurb": "The Red Book was Bilbo's and Frodo's account of the Quest. It was the source of the tales of the Hobbit and the Ring.",
-  "book": "Bilbo Baggins wrote the story of his journey at Bag End. Later, in Rivendell, he added translations from Elvish lore.\n\nFrodo added the story of the War of the Ring at Bag End. Samwise Gamgee received the book when Frodo left Middle-earth in T.A. 3021, and he completed it.\n\nSam gave the book to his daughter Elanor, and her heirs, the Fairbairns of the Towers, kept it at Undertowers. A copy made in Gondor, called the Thain's Book, was kept at Great Smials. The tales of The Hobbit and The Lord of the Rings are said to come from these books.",
+  "book": "Bilbo Baggins wrote the story of his journey at Bag End. Later, in Rivendell, he added translations from Elvish lore.\n\nFrodo added the story of the War of the Ring at Bag End. Samwise Gamgee received the book when Frodo left Middle-earth in T.A. 3021, and he completed it.\n\nSam gave the book to his daughter Elanor, and her heirs, the Fairbairns of the Towers, kept it at Undertowers. A copy, the Thain's Book, was made for King Elessar, and Peregrin Took brought it to Minas Tirith. Findegil later copied it in Gondor, and that copy was kept at Great Smials. The tales of The Hobbit and The Lord of the Rings are said to come from these books.",
   "film": "",
   "series": "",
   "facts": {
@@ -290,7 +321,15 @@
    "The Lord of the Rings, Book VI",
    "The Lord of the Rings, Appendix B"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Thain%27s_Book",
+    "https://tolkiengateway.net/wiki/Red_Book",
+    "https://en.wikipedia.org/wiki/Red_Book_of_Westmarch"
+   ]
+  }
  },
  {
   "id": "thing:thrors-map",
@@ -391,7 +430,13 @@
   "sources": [
    "The Lord of the Rings, Book II"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Book_of_Mazarbul"
+   ]
+  }
  },
  {
   "id": "thing:horn-of-gondor",
@@ -438,7 +483,14 @@
    "The Lord of the Rings, Book V",
    "The Lord of the Rings, Appendix A"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Great_Horn",
+    "https://encyclopedia-of-arda.com/g/greathorn.html"
+   ]
+  }
  },
  {
   "id": "thing:horn-of-the-mark",
@@ -499,7 +551,7 @@
    "Crown of the Kings"
   ],
   "blurb": "The Crown of Gondor was the winged white crown of the Kings. It was set on Aragorn's head in T.A. 3019.",
-  "book": "The crown of Gondor was tall and white, shaped like the helms of the Guards of the Citadel. Wings of pearl and silver rose on its sides, and it was set with gems of adamant. It was the crown of the Kings of Gondor.\n\nThe last King, Eärnur, left the crown on his father's tomb in the Hallows when he rode to his death. The Stewards ruled in the King's place and never wore it.\n\nOn 1 May T.A. 3019 Faramir had the crown brought in a casket before the Gate of Minas Tirith. Aragorn had Frodo bring it to him, and Gandalf set it on his head as King Elessar.",
+  "book": "The crown of Gondor was tall and white, shaped like the helms of the Guards of the Citadel. Wings of pearl and silver rose on its sides, and it was set with gems of adamant. It was the crown of the Kings of Gondor.\n\nThe last King, Eärnur, left the crown on his father's tomb in the Hallows when he rode to his death. The Stewards ruled in the King's place and never wore it.\n\nOn 1 May T.A. 3019 Faramir had the crown brought in a casket before the Gate of Minas Tirith. Aragorn called for Frodo, who bore it to Gandalf, and Gandalf set it on his head as King Elessar.",
   "film": "In the films, Aragorn is crowned and Gandalf holds the crown, after which Aragorn bows to the hobbits.",
   "series": "",
   "facts": {
@@ -531,7 +583,14 @@
    "The Lord of the Rings, Book VI",
    "The Lord of the Rings, Appendix A"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Crown_of_Gondor",
+    "https://tolkiengateway.net/wiki/The_Steward_and_the_King"
+   ]
+  }
  },
  {
   "id": "thing:sceptre-of-annuminas",
@@ -579,7 +638,13 @@
    "The Lord of the Rings, Book VI",
    "The Lord of the Rings, Appendix A"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Sceptre_of_Annúminas"
+   ]
+  }
  },
  {
   "id": "thing:standard-of-elendil",
@@ -633,7 +698,14 @@
    "The Lord of the Rings, Book V",
    "The Lord of the Rings, Appendix A"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Standard_of_Elendil",
+    "https://www.encyclopedia-of-arda.com/t/treeandstars.html"
+   ]
+  }
  },
  {
   "id": "thing:white-tree",
@@ -644,7 +716,7 @@
    "White Tree of Gondor"
   ],
   "blurb": "The White Tree grew in the court of Minas Tirith, descended from Nimloth. Aragorn found a new sapling on Mindolluin.",
-  "book": "The White Tree was the royal tree of Gondor, descended from Nimloth of Númenor. Isildur saved a fruit of Nimloth and planted its seedling in Minas Ithil.\n\nSauron's forces burned that tree in S.A. 3429, but Isildur saved a seedling. He planted it in Minas Anor, later called Minas Tirith. In later years the tree died and was renewed from its seed. The last tree died in T.A. 2852, and no seedling could be found. The Stewards left the dead tree standing.\n\nIn T.A. 3019 Gandalf led Aragorn up the slopes of Mindolluin. They found a young sapling high on the mountain, near the snow. Aragorn planted it in the court, and the dead tree was laid to rest in Rath Dínen.",
+  "book": "The White Tree was the royal tree of Gondor, descended from Nimloth of Númenor. Isildur saved a fruit of Nimloth and planted its seedling in Minas Ithil.\n\nSauron's forces burned that tree in S.A. 3429, but Isildur saved a seedling. He planted it in Minas Anor, later called Minas Tirith. In later years the tree died and was renewed from its seed. The last tree died in T.A. 2872, and no seedling could be found. The Stewards left the dead tree standing.\n\nIn T.A. 3019 Gandalf led Aragorn up the slopes of Mindolluin. They found a young sapling high on the mountain, near the snow. Aragorn planted it in the court, and the dead tree was laid to rest in Rath Dínen.",
   "film": "In the films, the White Tree stands dead in the court of Minas Tirith. A new tree appears at the end.",
   "series": "",
   "facts": {
@@ -687,7 +759,13 @@
    "The Lord of the Rings, Appendix A",
    "The Silmarillion"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/White_Tree_of_Gondor"
+   ]
+  }
  },
  {
   "id": "thing:mallorn",
@@ -777,7 +855,14 @@
    "The Lord of the Rings, Book I",
    "The Lord of the Rings, Book V"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Athelas",
+    "https://middle-earth.xenite.org/?p=1247"
+   ]
+  }
  },
  {
   "id": "thing:lembas",
@@ -866,7 +951,13 @@
   "sources": [
    "The Lord of the Rings, Book II"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Miruvor"
+   ]
+  }
  },
  {
   "id": "thing:mithril",
@@ -903,7 +994,14 @@
    "The Lord of the Rings, Book II",
    "The Hobbit"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Mithril",
+    "https://tolkiengateway.net/wiki/A_Journey_in_the_Dark_(scene)"
+   ]
+  }
  },
  {
   "id": "thing:pipe-weed",
@@ -951,7 +1049,13 @@
    "The Lord of the Rings, Prologue",
    "The Lord of the Rings, Book III"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Pipe-weed"
+   ]
+  }
  },
  {
   "id": "thing:simbelmyne",
@@ -987,6 +1091,12 @@
    "The Lord of the Rings, Book III",
    "The Lord of the Rings, Book VI"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Simbelmynë"
+   ]
+  }
  }
 ]

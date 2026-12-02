@@ -37,7 +37,13 @@
    "The Silmarillion, Of the Rings of Power and the Third Age",
    "The Lord of the Rings, Appendix B"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Sack_of_Eregion"
+   ]
+  }
  },
  {
   "id": "battle:dagorlad",
@@ -154,7 +160,13 @@
    "The Lord of the Rings, Appendix A",
    "The Lord of the Rings, Book I chapter 11"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Fall_of_Amon_Sûl"
+   ]
+  }
  },
  {
   "id": "battle:burning-of-osgiliath",
@@ -190,7 +202,14 @@
   "sources": [
    "The Lord of the Rings, Appendix A"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Kin-strife",
+    "https://tolkiengateway.net/wiki/Osgiliath"
+   ]
+  }
  },
  {
   "id": "battle:crossings-of-erui",
@@ -214,7 +233,7 @@
   },
   "outcome": "Castamir is killed and Eldacar regains his throne.",
   "blurb": "Eldacar defeats the usurper at the river crossings of southern Gondor.",
-  "book": "After ten years of exile, Eldacar returned from Rhovanion with an army of northern men. He met Castamir near the crossings of the river Erui, in the south of Gondor. Castamir was slain in the battle. His followers retreated to Pelargir and held it under siege for a year before they sailed away to Umbar. They settled there and became enemies of Gondor in later ages.",
+  "book": "After ten years of exile, Eldacar returned from Rhovanion with an army of northern men. He met Castamir near the crossings of the river Erui, in the south of Gondor. Castamir was slain in the battle. His followers retreated to Pelargir, where Eldacar besieged them for a year before they sailed away to Umbar. They settled there and became enemies of Gondor in later ages.",
   "film": "",
   "series": "",
   "related": [
@@ -225,7 +244,13 @@
   "sources": [
    "The Lord of the Rings, Appendix A"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Kin-strife"
+   ]
+  }
  },
  {
   "id": "battle:battle-of-the-camp",
@@ -260,7 +285,13 @@
   "sources": [
    "The Lord of the Rings, Appendix A"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Battle_of_the_Camp"
+   ]
+  }
  },
  {
   "id": "battle:fornost",
@@ -285,9 +316,9 @@
     "Army of Angmar"
    ]
   },
-  "outcome": "Angmar is destroyed and the Witch-king flees to Mordor.",
+  "outcome": "Angmar is destroyed and the Witch-king flees into the dark.",
   "blurb": "A Gondorian force and Elves destroy the army of Angmar before Fornost.",
-  "book": "The Witch-king's attacks finished the northern kingdom of Arthedain. Its last king, Arvedui, was lost at sea. Help came from Gondor with a fleet and an army, led by Prince Eärnur, with Elves from Lindon under Círdan. They joined near Fornost and crushed the host of Angmar in the plain of Fornost. The Witch-king himself fled to Mordor. A prophecy was spoken then that no living man would slay him. That prophecy was fulfilled in the War of the Ring.",
+  "book": "The Witch-king's attacks finished the northern kingdom of Arthedain. Its last king, Arvedui, was lost at sea. Help came from Gondor with a fleet and an army, led by Prince Eärnur, with Elves from Lindon under Círdan. They crushed the host of Angmar in the plain of Fornost. The Witch-king himself fled into the darkness and reached Mordor later. A prophecy was spoken then that no living man would slay him. That prophecy was fulfilled in the War of the Ring.",
   "film": "",
   "series": "",
   "related": [
@@ -299,7 +330,13 @@
   "sources": [
    "The Lord of the Rings, Appendix A"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Battle_of_Fornost"
+   ]
+  }
  },
  {
   "id": "battle:fall-of-minas-ithil",
@@ -336,7 +373,13 @@
   "sources": [
    "The Lord of the Rings, Appendix A"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Second_Fall_of_Minas_Ithil"
+   ]
+  }
  },
  {
   "id": "battle:field-of-celebrant",
@@ -411,7 +454,13 @@
   "sources": [
    "The Lord of the Rings, Prologue and Appendix A"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Battle_of_Greenfields"
+   ]
+  }
  },
  {
   "id": "battle:hornburg-long-winter",
@@ -449,7 +498,13 @@
    "The Lord of the Rings, Appendix A",
    "The Lord of the Rings, Book III chapter 7"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Long_Winter"
+   ]
+  }
  },
  {
   "id": "battle:sack-of-erebor",
@@ -541,7 +596,7 @@
   "tier": 3,
   "sides": {
    "a": [
-    "White Council (Saruman, Gandalf, Galadriel, Elrond, Celeborn)"
+    "White Council (Saruman, Gandalf, Galadriel, Elrond)"
    ],
    "b": [
     "Sauron"
@@ -562,7 +617,14 @@
    "The Lord of the Rings, Appendix B",
    "The Hobbit, chapter 7"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Attack_on_Dol_Guldur",
+    "https://tolkiengateway.net/wiki/White_Council"
+   ]
+  }
  },
  {
   "id": "battle:five-armies",
@@ -754,7 +816,13 @@
    "The Lord of the Rings, Book III chapters 5 and 8",
    "Unfinished Tales, The Battles of the Fords of Isen"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Battles_of_the_Fords_of_Isen"
+   ]
+  }
  },
  {
   "id": "battle:parth-galen",
@@ -828,7 +896,13 @@
    "The Lord of the Rings, Book III chapter 7",
    "Unfinished Tales, The Battles of the Fords of Isen"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Battle_of_the_Fords_of_Isen"
+   ]
+  }
  },
  {
   "id": "battle:ents-of-isengard",
@@ -943,7 +1017,13 @@
   "sources": [
    "The Lord of the Rings, Book V chapters 1 and 4"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Osgiliath"
+   ]
+  }
  },
  {
   "id": "battle:assaults-on-lothlorien",
@@ -980,7 +1060,13 @@
   "sources": [
    "The Lord of the Rings, Appendix B"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Assaults_on_Lothlórien"
+   ]
+  }
  },
  {
   "id": "battle:pelargir",
@@ -1084,7 +1170,7 @@
   },
   "outcome": "The Elves hold Mirkwood's northern realm against Dol Guldur.",
   "blurb": "Thranduil's Elves beat back Orcs of Dol Guldur in northern Mirkwood.",
-  "book": "As war spread across the north, armies of Dol Guldur marched against the Wood-elves in the north of Mirkwood. Thranduil's Elves met them among the trees. They repelled the attackers and held their realm. The fighting was fierce, but their halls stayed safe. In the same days, Lothlórien and Dale also fought. After Sauron's fall the Wood-elves cleared the forest.",
+  "book": "As war spread across the north, armies of Dol Guldur marched against the Wood-elves in the north of Mirkwood. Thranduil's Elves met them among the trees. They repelled the attackers and held their realm. The fighting was fierce, but their halls stayed safe. In the same days, Lothlórien and Dale also fought. After Sauron's fall, Celeborn led the host of Lothlórien against Dol Guldur.",
   "film": "",
   "series": "",
   "related": [
@@ -1096,7 +1182,14 @@
   "sources": [
    "The Lord of the Rings, Appendix B"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Battle_under_the_trees",
+    "https://tolkiengateway.net/wiki/Assaults_on_Lothlórien"
+   ]
+  }
  },
  {
   "id": "battle:battle-of-dale",
@@ -1207,7 +1300,13 @@
   "sources": [
    "The Lord of the Rings, Appendix B and Book VI chapter 9"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Fall_of_Dol_Guldur"
+   ]
+  }
  },
  {
   "id": "battle:bywater",
@@ -1244,6 +1343,12 @@
   "sources": [
    "The Lord of the Rings, Book VI chapter 8"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Battle_of_Bywater"
+   ]
+  }
  }
 ]

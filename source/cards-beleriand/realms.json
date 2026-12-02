@@ -141,7 +141,13 @@
     "The Silmarillion: Quenta Silmarillion (Of the Return of the Noldor; Of Tuor and the Fall of Gondolin)",
     "Unfinished Tales: Of Tuor and His Coming to Gondolin"
    ],
-   "confidence": "medium"
+   "confidence": "high",
+   "check": {
+    "d": "2026-12",
+    "refs": [
+     "https://tolkiengateway.net/wiki/Nevrast"
+    ]
+   }
   },
   {
    "id": "RG05",
@@ -298,7 +304,13 @@
     "The Silmarillion: Of Men; Of Túrin Turambar",
     "Unfinished Tales: The Wanderings of Húrin"
    ],
-   "confidence": "medium"
+   "confidence": "medium",
+   "check": {
+    "d": "2026-12",
+    "refs": [
+     "https://tolkiengateway.net/wiki/Brethil"
+    ]
+   }
   },
   {
    "id": "RG09",
@@ -312,11 +324,11 @@
    "film": "",
    "series": "",
    "names": {
-    "Meaning": "Sindarin name; the sense is uncertain"
+    "Meaning": "Sindarin name, probably meaning sad dwelling-place"
    },
    "facts": {
     "Chief place": "Crissaegrim to the north",
-    "People": "March-wardens of Doriath at times",
+    "People": "No settlements named in the books",
     "Fate": "Not told in detail"
    },
    "peoples": [
@@ -331,7 +343,13 @@
    "sources": [
     "The Silmarillion: Quenta Silmarillion (Of the Return of the Noldor; Of Túrin Turambar)"
    ],
-   "confidence": "low"
+   "confidence": "medium",
+   "check": {
+    "d": "2026-12",
+    "refs": [
+     "https://tolkiengateway.net/wiki/Dimbar"
+    ]
+   }
   },
   {
    "id": "RG10",
@@ -362,7 +380,13 @@
    "sources": [
     "The Silmarillion: Quenta Silmarillion (Of Beren and Lúthien; Of the Sindar)"
    ],
-   "confidence": "medium"
+   "confidence": "high",
+   "check": {
+    "d": "2026-12",
+    "refs": [
+     "https://tolkiengateway.net/wiki/Nan_Dungortheb"
+    ]
+   }
   },
   {
    "id": "RG11",
@@ -432,7 +456,13 @@
    "sources": [
     "The Silmarillion: Quenta Silmarillion (Of the Return of the Noldor; Of the Fifth Battle)"
    ],
-   "confidence": "medium"
+   "confidence": "high",
+   "check": {
+    "d": "2026-12",
+    "refs": [
+     "https://tolkiengateway.net/wiki/Himlad"
+    ]
+   }
   },
   {
    "id": "RG13",
@@ -466,7 +496,13 @@
    "sources": [
     "The Silmarillion: Quenta Silmarillion (Of the Return of the Noldor; Of the Fifth Battle; Nírnaeth Arnoediad)"
    ],
-   "confidence": "medium"
+   "confidence": "medium",
+   "check": {
+    "d": "2026-12",
+    "refs": [
+     "https://tolkiengateway.net/wiki/March_of_Maedhros"
+    ]
+   }
   },
   {
    "id": "RG14",
@@ -497,7 +533,14 @@
    "sources": [
     "The Silmarillion: Quenta Silmarillion (Of the Return of the Noldor; Of the Fifth Battle)"
    ],
-   "confidence": "low"
+   "confidence": "medium",
+   "check": {
+    "d": "2026-12",
+    "refs": [
+     "https://tolkiengateway.net/wiki/Lothlann",
+     "https://tolkiengateway.net/wiki/Himring"
+    ]
+   }
   },
   {
    "id": "RG15",
@@ -534,7 +577,13 @@
    "sources": [
     "The Silmarillion: Quenta Silmarillion (Of the Return of the Noldor; Of Men; Of the Fifth Battle)"
    ],
-   "confidence": "medium"
+   "confidence": "medium",
+   "check": {
+    "d": "2026-12",
+    "refs": [
+     "https://tolkiengateway.net/wiki/Thargelion"
+    ]
+   }
   },
   {
    "id": "RG16",
@@ -607,7 +656,14 @@
    "sources": [
     "The Silmarillion: Quenta Silmarillion (Of Men)"
    ],
-   "confidence": "medium"
+   "confidence": "medium",
+   "check": {
+    "d": "2026-12",
+    "refs": [
+     "https://tolkiengateway.net/wiki/Estolad",
+     "https://tolkiengateway.net/wiki/Thargelion"
+    ]
+   }
   },
   {
    "id": "RG18",
@@ -617,7 +673,7 @@
    "tier": 1,
    "status": "Lost in the ruin of Beleriand",
    "blurb": "East Beleriand is the land east of the Sirion, from Doriath to the Gelion and the Ered Luin.",
-   "book": "East Beleriand is the half of Beleriand east of the River Sirion. It reaches to the River Gelion and the foothills of the Ered Luin. Doriath, the greatest of its realms, lies in its western half. Estolad, Himlad and Thargelion lie farther east and north.\n\nSindar lived in the forests of this land from the earliest days. The Noldor of the House of Fëanor settled the eastern plains. The Edain of Bëor and Marach later camped between the Celon and the Gelion. Dwarves from the Blue Mountains traded along the Dwarf-road, which crossed the Gelion at Sarn Athrad.\n\nThe hill of Amon Ereb stood alone in the plain, and Elves of Ossiriand fell there in the first battle. The sons of Fëanor held the northern part of the land for many years. After the Dagor Bragollach and the Nírnaeth Arnoediad, the Orcs broke through to the south.\n\nEast Beleriand fell into Morgoth's hands piece by piece. Its western part, Doriath, lasted longest, behind the Girdle of Melian. Most of the land sank in the War of Wrath.",
+   "book": "East Beleriand is the half of Beleriand east of the River Sirion. It reaches to the River Gelion and the foothills of the Ered Luin. Doriath, the greatest of its realms, lies in its western half. Estolad, Himlad and Thargelion lie farther east and north.\n\nSindar lived in the forests of this land from the earliest days. The Noldor of the House of Fëanor settled the eastern plains. The Edain of Bëor and Marach later camped between the Celon and the Gelion. Dwarves from the Blue Mountains traded along the Dwarf-road, which crossed the Gelion at Sarn Athrad.\n\nThe hill of Amon Ereb stood alone in the plain, and Elves of Ossiriand fell there in the first battle. The sons of Fëanor held the lands east of the Aros for many years. After the Dagor Bragollach and the Nírnaeth Arnoediad, the Orcs broke through to the south.\n\nEast Beleriand fell into Morgoth's hands piece by piece. Its western part, Doriath, lasted longest, behind the Girdle of Melian. Most of the land sank in the War of Wrath.",
    "film": "",
    "series": "",
    "names": {
@@ -644,7 +700,13 @@
    "sources": [
     "The Silmarillion: Quenta Silmarillion (Of the Sindar; Of Men; Of the Ruin of Doriath)"
    ],
-   "confidence": "medium"
+   "confidence": "medium",
+   "check": {
+    "d": "2026-12",
+    "refs": [
+     "https://tolkiengateway.net/wiki/East_Beleriand"
+    ]
+   }
   },
   {
    "id": "RG19",
@@ -654,7 +716,7 @@
    "tier": 1,
    "status": "Drowned in the War of Wrath",
    "blurb": "West Beleriand is the land west of the Sirion, from the Falas coast to the Narog.",
-   "book": "West Beleriand is the half of Beleriand west of the River Sirion. It stretches from the northern hills to the sea. The Falas, the western shore, is its coast. The Narog, the Teiglin and the Nenning drain the land, and they run toward the Sirion or the sea.\n\nThe Sindar and the Noldor ruled it in two realms. Círdan the Shipwright held the Falas and the Havens. Finrod Felagund and his heirs held Nargothrond and the lands around it. The hills of Taur-en-Faroth stood in the north, and the Guarded Plain lay beside them. Far south, near the meeting of the Narog and the Sirion, lay the fair land of Nan-tathren.\n\nAfter the Nírnaeth Arnoediad, the Orcs came down across the Narog and the Sirion. The Havens of the Falas fell in the year after the battle. Nargothrond fell to Glaurung in F.A. 495. In the end the lands west of the Sirion were swallowed by the sea.",
+   "book": "West Beleriand is the half of Beleriand west of the River Sirion. It stretches from the northern hills to the sea. The Falas, the western shore, is its coast. The Narog, the Teiglin and the Nenning drain the land, and they run toward the Sirion or the sea.\n\nThe Sindar and the Noldor ruled it in two realms. Círdan the Shipwright held the Falas and the Havens. Finrod Felagund and his heirs held Nargothrond and the lands around it. The hills of Taur-en-Faroth rose west of the Narog, and the Guarded Plain lay east of the river. Far south, near the meeting of the Narog and the Sirion, lay the fair land of Nan-tathren.\n\nAfter the Nírnaeth Arnoediad, the Orcs came down across the Narog and the Sirion. The Havens of the Falas fell in the year after the battle. Nargothrond fell to Glaurung in F.A. 495. In the end the lands west of the Sirion were swallowed by the sea.",
    "film": "",
    "series": "",
    "names": {
@@ -681,7 +743,13 @@
    "sources": [
     "The Silmarillion: Quenta Silmarillion (Of the Sindar; Of the Ruin of Beleriand)"
    ],
-   "confidence": "medium"
+   "confidence": "medium",
+   "check": {
+    "d": "2026-12",
+    "refs": [
+     "https://tolkiengateway.net/wiki/West_Beleriand"
+    ]
+   }
   },
   {
    "id": "RG20",
@@ -754,7 +822,13 @@
    "sources": [
     "The Silmarillion: Quenta Silmarillion (Of the Coming of the Elves; Of Beren and Lúthien; Of the Voyage of Eärendil)"
    ],
-   "confidence": "medium"
+   "confidence": "medium",
+   "check": {
+    "d": "2026-12",
+    "refs": [
+     "https://tolkiengateway.net/wiki/Dor_Daedeloth"
+    ]
+   }
   },
   {
    "id": "RG22",
@@ -788,7 +862,13 @@
    "sources": [
     "The Silmarillion: Quenta Silmarillion (Of the Voyage of Eärendil and the War of Wrath)"
    ],
-   "confidence": "medium"
+   "confidence": "medium",
+   "check": {
+    "d": "2026-12",
+    "refs": [
+     "https://tolkiengateway.net/wiki/Arvernien"
+    ]
+   }
   },
   {
    "id": "RG23",
@@ -797,8 +877,8 @@
    "kind": "Region of Hithlum",
    "tier": 2,
    "status": "Echoing waste of the north-west",
-   "blurb": "Lammoth is the narrow echoing country below the Ered Lómin, beside the Firth of Drengist.",
-   "book": "Lammoth is a stretch of land along the north-western coast of Beleriand. It lies below the Ered Lómin, the Echoing Mountains, and beside the Firth of Drengist. Its name means great echo.\n\nThe country owes its name to Morgoth's cry. When Ungoliant turned on Morgoth there, he gave a terrible cry. The cry rang along the shore and the mountains. Echoes of it lingered, and any loud voice there woke them.\n\nLammoth lay west of Hithlum, outside its mountain wall. Few people lived in Lammoth, and the books give no ruler for it.",
+   "blurb": "Lammoth is the narrow echoing country west of the Ered Lómin, north of the Firth of Drengist.",
+   "book": "Lammoth is a stretch of land along the north-western coast of Beleriand. It lies west of the Ered Lómin, the Echoing Mountains, and north of the Firth of Drengist. Its name means great echo.\n\nThe country owes its name to Morgoth's cry. When Ungoliant turned on Morgoth there, he gave a terrible cry. The cry rang along the shore and the mountains. Echoes of it lingered, and any loud voice there woke them.\n\nLammoth lay west of Hithlum, outside its mountain wall. Few people lived in Lammoth, and the books give no ruler for it.",
    "film": "",
    "series": "",
    "names": {
@@ -820,7 +900,13 @@
    "sources": [
     "The Silmarillion: Quenta Silmarillion (Of the Flight of the Noldor; Of the Return of the Noldor)"
    ],
-   "confidence": "low"
+   "confidence": "medium",
+   "check": {
+    "d": "2026-12",
+    "refs": [
+     "https://tolkiengateway.net/wiki/Lammoth"
+    ]
+   }
   },
   {
    "id": "RG24",
@@ -857,7 +943,14 @@
     "The Silmarillion: Quenta Silmarillion (Of Túrin Turambar)",
     "The Children of Húrin"
    ],
-   "confidence": "medium"
+   "confidence": "medium",
+   "check": {
+    "d": "2026-12",
+    "refs": [
+     "https://tolkiengateway.net/wiki/Talath_Dirnen",
+     "https://tolkiengateway.net/wiki/Tumhalad"
+    ]
+   }
   },
   {
    "id": "RG25",
@@ -888,7 +981,13 @@
    "sources": [
     "The Silmarillion: Quenta Silmarillion (Of Men; Of the Fifth Battle)"
    ],
-   "confidence": "medium"
+   "confidence": "medium",
+   "check": {
+    "d": "2026-12",
+    "refs": [
+     "https://tolkiengateway.net/wiki/Ladros"
+    ]
+   }
   },
   {
    "id": "RG27",
@@ -917,7 +1016,13 @@
    "sources": [
     "The Silmarillion: Quenta Silmarillion (Of the Sindar; Of Beren and Lúthien)"
    ],
-   "confidence": "low"
+   "confidence": "medium",
+   "check": {
+    "d": "2026-12",
+    "refs": [
+     "https://tolkiengateway.net/wiki/Dor_Dínen"
+    ]
+   }
   },
   {
    "id": "RG26",
@@ -1133,7 +1238,14 @@
     "The Silmarillion: Quenta Silmarillion (Of Men; Of Túrin Turambar)",
     "Unfinished Tales"
    ],
-   "confidence": "medium"
+   "confidence": "high",
+   "check": {
+    "d": "2026-12",
+    "refs": [
+     "https://tolkiengateway.net/wiki/House_of_Haleth",
+     "https://www.encyclopedia-of-arda.com/h/haladin.html"
+    ]
+   }
   },
   {
    "id": "people:house-of-hador",
@@ -1168,7 +1280,7 @@
    "title": "Easterlings",
    "kind": "Swarthy Men of the east",
    "blurb": "The Easterlings are Men from the east, some loyal to the Elves and many sworn to Morgoth.",
-   "book": "The Easterlings are Men who came into Beleriand from the east after the Edain. The Silmarillion calls them swarthy or dark Men. Their chiefs Bór and Ulfang came through the Ered Luin and took service with the sons of Fëanor. Bór followed Maedhros and Maglor, and Ulfang followed Caranthir.\n\nBór and his sons stayed loyal to Maedhros. Ulfang and his sons were secretly aligned with Morgoth. In the Nírnaeth Arnoediad, Ulfang's sons Uldor, Ulfast and Ulwarth joined the Union of Maedhros but turned on the Elves at the key moment. After the battle Lorgan led an Easterling folk into Hithlum and enslaved the Edain who remained. Other Easterlings lived in the lands of the east and fought for Morgoth.\n\nThe Elves held the Easterlings in fear and scorn. The sons of Bór died in the Nírnaeth fighting Morgoth's army.",
+   "book": "The Easterlings are Men who came into Beleriand from the east after the Edain. The Silmarillion calls them swarthy or dark Men. Their chiefs Bór and Ulfang came through the Ered Luin and took service with the sons of Fëanor. Bór followed Maedhros and Maglor, and Ulfang followed Caranthir.\n\nBór and his sons stayed loyal to Maedhros. Ulfang and his sons were secretly aligned with Morgoth. In the Nírnaeth Arnoediad, Ulfang's sons Uldor, Ulfast and Ulwarth joined the Union of Maedhros but turned on the Elves at the key moment. After the battle Lorgan led an Easterling folk into Hithlum and enslaved the Edain who remained. Other Easterlings lived in the lands of the east and fought for Morgoth.\n\nThe sons of Bór died in the Nírnaeth fighting Morgoth's army.",
    "film": "",
    "series": "",
    "facts": {
@@ -1188,7 +1300,14 @@
    "sources": [
     "The Silmarillion: Quenta Silmarillion (Of Men; Nírnaeth Arnoediad)"
    ],
-   "confidence": "medium"
+   "confidence": "medium",
+   "check": {
+    "d": "2026-12",
+    "refs": [
+     "https://tolkiengateway.net/wiki/Easterling",
+     "https://tolkiengateway.net/wiki/Ulfang_the_Black"
+    ]
+   }
   },
   {
    "id": "people:dwarves-of-belegost-and-nogrod",
@@ -1245,7 +1364,13 @@
     "The Silmarillion: Quenta Silmarillion (Of Túrin Turambar)",
     "The Children of Húrin"
    ],
-   "confidence": "medium"
+   "confidence": "medium",
+   "check": {
+    "d": "2026-12",
+    "refs": [
+     "https://tolkiengateway.net/wiki/Petty-dwarves"
+    ]
+   }
   },
   {
    "id": "people:druedain",
@@ -1271,7 +1396,14 @@
     "Unfinished Tales: The Drúedain",
     "The Lord of the Rings: Appendix F"
    ],
-   "confidence": "low"
+   "confidence": "medium",
+   "check": {
+    "d": "2026-12",
+    "refs": [
+     "https://tolkiengateway.net/wiki/Woses",
+     "https://en.wikipedia.org/wiki/Dr%C3%BAedain"
+    ]
+   }
   },
   {
    "id": "people:orcs",
@@ -1299,7 +1431,13 @@
    "sources": [
     "The Silmarillion: Quenta Silmarillion (Of the Coming of the Elves; Of the Fifth Battle; Nírnaeth Arnoediad)"
    ],
-   "confidence": "medium"
+   "confidence": "medium",
+   "check": {
+    "d": "2026-12",
+    "refs": [
+     "https://tolkiengateway.net/wiki/Orc"
+    ]
+   }
   },
   {
    "id": "people:balrogs",
@@ -1384,7 +1522,13 @@
     "The Silmarillion: Quenta Silmarillion (Of Beren and Lúthien)",
     "Beren and Lúthien"
    ],
-   "confidence": "medium"
+   "confidence": "medium",
+   "check": {
+    "d": "2026-12",
+    "refs": [
+     "https://tolkiengateway.net/wiki/Draugluin"
+    ]
+   }
   },
   {
    "id": "people:eagles",
@@ -1411,7 +1555,13 @@
    "sources": [
     "The Silmarillion: Quenta Silmarillion (Of the Return of the Noldor; Of Beren and Lúthien; Of the Fifth Battle)"
    ],
-   "confidence": "medium"
+   "confidence": "high",
+   "check": {
+    "d": "2026-12",
+    "refs": [
+     "https://tolkiengateway.net/wiki/Thorondor"
+    ]
+   }
   },
   {
    "id": "people:ainur-in-beleriand",
@@ -1466,7 +1616,13 @@
     "The Lord of the Rings: The Two Towers, Treebeard",
     "The Silmarillion: Quenta Silmarillion (Of Aulë and Yavanna)"
    ],
-   "confidence": "low"
+   "confidence": "high",
+   "check": {
+    "d": "2026-12",
+    "refs": [
+     "https://tolkiengateway.net/wiki/Ent"
+    ]
+   }
   }
  ]
 }

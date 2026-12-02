@@ -403,7 +403,14 @@
       "The Lord of the Rings",
       "The Silmarillion"
     ],
-    "confidence": "medium"
+    "confidence": "medium",
+    "check": {
+      "d": "2026-12",
+      "refs": [
+        "https://www.tolkiengateway.net/wiki/Glorfindel",
+        "https://en.wikipedia.org/wiki/Glorfindel"
+      ]
+    }
   },
   {
     "id": "person:erestor",
@@ -954,7 +961,13 @@
       "The Lord of the Rings, Appendix B",
       "The Silmarillion"
     ],
-    "confidence": "medium"
+    "confidence": "high",
+    "check": {
+      "d": "2026-12",
+      "refs": [
+        "https://irc.tolkiengateway.net/wiki/Celebrimbor"
+      ]
+    }
   },
   {
     "id": "person:thranduil",
@@ -1058,7 +1071,13 @@
       "Unfinished Tales",
       "The Lord of the Rings, Appendix B"
     ],
-    "confidence": "medium"
+    "confidence": "high",
+    "check": {
+      "d": "2026-12",
+      "refs": [
+        "https://tolkiengateway.net/wiki/Oropher"
+      ]
+    }
   },
   {
     "id": "person:halbarad",

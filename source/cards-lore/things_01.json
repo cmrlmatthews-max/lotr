@@ -130,7 +130,13 @@
    "The Lord of the Rings, Appendix B",
    "The Silmarillion, Of the Rings of Power and the Third Age"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Narya"
+   ]
+  }
  },
  {
   "id": "thing:nenya",
@@ -195,7 +201,13 @@
    "The Lord of the Rings, Book II and Appendix B",
    "The Silmarillion, Of the Rings of Power and the Third Age"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Nenya"
+   ]
+  }
  },
  {
   "id": "thing:vilya",
@@ -311,7 +323,14 @@
    "The Silmarillion, Of the Rings of Power and the Third Age",
    "The Lord of the Rings, Appendix A"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Seven_Rings",
+    "https://irc.tolkiengateway.net/wiki/Seven_Rings"
+   ]
+  }
  },
  {
   "id": "thing:nine-rings",
@@ -357,7 +376,13 @@
    "The Silmarillion, Of the Rings of Power and the Third Age",
    "The Lord of the Rings, Appendix B"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Nine_Rings"
+   ]
+  }
  },
  {
   "id": "thing:ring-of-thror",
@@ -409,7 +434,13 @@
    "The Lord of the Rings, Appendix A (Durin's Folk)",
    "The Silmarillion, Of the Rings of Power and the Third Age"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Ring_of_Thr%C3%B3r"
+   ]
+  }
  },
  {
   "id": "thing:arkenstone",
@@ -477,7 +508,7 @@
    "Elessar"
   ],
   "blurb": "A green gem in a silver eagle brooch, given by Galadriel to Aragorn, who took its name as his own.",
-  "book": "The Elessar was a clear green gem set in a silver brooch shaped like an eagle with spread wings. Light through it was said to heal and renew living things.\n\nIn The Lord of the Rings, Galadriel says that she gave the stone to her daughter Celebrían, and Celebrían gave it to Arwen. Unfinished Tales gives two older tales of its making. In one, Enerdhil of Gondolin made it. In the other, Celebrimbor made it for Galadriel.\n\nGaladriel gave the Elfstone to Aragorn in Lothlórien in T.A. 3019, as the Fellowship left. It was a token of hope, and she told him to take the name that had been foretold for him.\n\nAragorn wore it in the War of the Ring. After the victory he took Elessar as his royal name, and his house was called the House of Elessar.",
+  "book": "The Elessar was a clear green gem set in a silver brooch shaped like an eagle with spread wings. Light through it was said to heal and renew living things.\n\nIn The Lord of the Rings, Galadriel says that she gave the stone to her daughter Celebrían, and Celebrían gave it to Arwen. Unfinished Tales gives two older tales of its making. In one, Enerdhil of Gondolin made it. In the other, Celebrimbor made it for Galadriel.\n\nGaladriel gave the Elfstone to Aragorn in Lothlórien in T.A. 3019, as the Fellowship left. It was a token of hope, and she told him to take the name that had been foretold for him.\n\nAragorn wore it in the War of the Ring. After the victory he took Elessar as his royal name.",
   "film": "In the films Arwen gives Aragorn a jewel on a chain in Rivendell. That pendant is a different object from the brooch of the book.",
   "series": "",
   "facts": {
@@ -512,7 +543,14 @@
    "The Lord of the Rings, Appendix A",
    "Unfinished Tales"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Elfstone",
+    "https://tolkiengateway.net/wiki/Elessar_of_E%C3%A4rendil"
+   ]
+  }
  },
  {
   "id": "thing:elendilmir",
@@ -571,7 +609,13 @@
    "The Lord of the Rings, Book V and Appendix A",
    "Unfinished Tales, The Disaster of the Gladden Fields"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Elendilmir"
+   ]
+  }
  },
  {
   "id": "thing:necklace-of-girion",
@@ -633,7 +677,7 @@
    "Star-glass of Galadriel"
   ],
   "blurb": "A small crystal phial holding the light of Eärendil's star, given by Galadriel to Frodo in Lothlórien.",
-  "book": "The Phial of Galadriel was a small crystal vessel that held the light of Eärendil's star. Galadriel had caught that light in the water of her fountain.\n\nShe gave it to Frodo in Lothlórien in T.A. 3019. She said it would be a light to him in dark places when other lights failed.\n\nFrodo held it up in Shelob's lair, and its light drove her back. Sam later used it against Shelob when she attacked Frodo. Sam also used it to pass the Two Watchers at the gate of the Tower of Cirith Ungol.\n\nIn the Sammath Naur the power of the Phial grew faint. Sam gave it back to Frodo, and the books do not tell its later fate.",
+  "book": "The Phial of Galadriel was a small crystal vessel that held the light of Eärendil's star. Galadriel had caught that light in the water of her fountain.\n\nShe gave it to Frodo in Lothlórien in T.A. 3019. She said it would be a light to him in dark places when other lights failed.\n\nFrodo held it up in Shelob's lair, and its light drove her back. Sam later used it against Shelob when she attacked Frodo. Sam also used it to pass the Two Watchers at the gate of the Tower of Cirith Ungol.\n\nIn the Sammath Naur the light of the Phial grew faint. The Lord of the Rings does not tell its later fate.",
   "film": "In the films Frodo raises the Phial in Shelob's lair, and Sam later uses it when he fights her.",
   "series": "",
   "facts": {
@@ -672,7 +716,13 @@
   "sources": [
    "The Lord of the Rings, Book II, Chapter 8 and Book IV"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Phial_of_Galadriel"
+   ]
+  }
  },
  {
   "id": "thing:anduril",
@@ -805,7 +855,13 @@
    "The Hobbit, Chapters 2 and 8",
    "The Lord of the Rings, Book I and Book IV"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Sting"
+   ]
+  }
  },
  {
   "id": "thing:glamdring",
@@ -861,7 +917,13 @@
    "The Hobbit, Chapters 2 and 3",
    "The Lord of the Rings, Book II, Chapter 5"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Glamdring"
+   ]
+  }
  },
  {
   "id": "thing:orcrist",
@@ -916,7 +978,13 @@
   "sources": [
    "The Hobbit, Chapters 2, 3, 8 and 18"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Orcrist"
+   ]
+  }
  },
  {
   "id": "thing:mithril-coat",
@@ -990,7 +1058,13 @@
    "The Hobbit, Chapter 13",
    "The Lord of the Rings, Book II, Book V and Book VI"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Mithril-coat"
+   ]
+  }
  },
  {
   "id": "thing:black-arrow",
@@ -1095,7 +1169,13 @@
   "sources": [
    "The Lord of the Rings, Book I, Chapter 8 and Book V"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Daggers_of_Westernesse"
+   ]
+  }
  },
  {
   "id": "thing:morgul-knife",
@@ -1190,6 +1270,12 @@
   "sources": [
    "The Lord of the Rings, Book V, Chapter 4"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Grond_(battering_ram)"
+   ]
+  }
  }
 ]

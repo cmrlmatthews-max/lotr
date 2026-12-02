@@ -274,7 +274,13 @@
    "The Lord of the Rings, The Two Towers",
    "The Lord of the Rings, Appendix A"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Théodred"
+   ]
+  }
  },
  {
   "id": "person:hama",
@@ -318,7 +324,13 @@
   "sources": [
    "The Lord of the Rings, The Two Towers"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Háma"
+   ]
+  }
  },
  {
   "id": "person:gamling",
@@ -331,7 +343,7 @@
   ],
   "blurb": "Gamling was an old Rider of Rohan who held Helm's Dike and fought on the Deeping Wall in T.A. 3019.",
   "book": "Gamling was an old Rider of Rohan. When Théoden came to Helm's Deep in T.A. 3019, Gamling commanded the men who held Helm's Dike before the Deep.\n\nIn the night battle he fought on the Deeping Wall with Éomer and Aragorn. He knew the tongue of the Dunlendings and told the others what they shouted against the Rohirrim.\n\nHe survived the battle. The books tell little else of his life.",
-  "film": "Played by Bruce Hopkins. He is a captain of the king's guard and survives the Battle of Helm's Deep.",
+  "film": "Played by Bruce Hopkins. He is a trusted lieutenant of the king and survives the Battle of Helm's Deep.",
   "series": "",
   "facts": {
    "Race": "Man of Rohan",
@@ -359,7 +371,13 @@
   "sources": [
    "The Lord of the Rings, The Two Towers"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Gamling"
+   ]
+  }
  },
  {
   "id": "person:erkenbrand",
@@ -408,7 +426,13 @@
   "sources": [
    "The Lord of the Rings, The Two Towers"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Erkenbrand"
+   ]
+  }
  },
  {
   "id": "person:elfhelm",
@@ -456,7 +480,13 @@
   "sources": [
    "The Lord of the Rings, The Return of the King"
   ],
-  "confidence": "low"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Elfhelm"
+   ]
+  }
  },
  {
   "id": "person:grimbold",
@@ -503,7 +533,13 @@
    "The Lord of the Rings, The Two Towers",
    "The Lord of the Rings, The Return of the King"
   ],
-  "confidence": "low"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Grimbold"
+   ]
+  }
  },
  {
   "id": "person:eorl-the-young",
@@ -570,7 +606,13 @@
    "The Lord of the Rings, Appendix A",
    "Unfinished Tales"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Eorl"
+   ]
+  }
  },
  {
   "id": "person:brego",
@@ -661,7 +703,13 @@
    "The Lord of the Rings, Appendix A",
    "The Lord of the Rings, The Return of the King"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Baldor"
+   ]
+  }
  },
  {
   "id": "person:helm-hammerhand",
@@ -726,7 +774,7 @@
    "Thengel the King"
   ],
   "blurb": "Thengel was King of Rohan from T.A. 2953. He lived many years in Gondor and was the father of Théoden.",
-  "book": "Thengel was the son of Fengel and the father of Théoden. He quarrelled with his father and left to live in Gondor, where he served the Steward Turgon.\n\nHe wed Morwen of Lossarnach late in life. Their son Théoden was born in Gondor in T.A. 2948. When Fengel died in T.A. 2953, Thengel returned to Rohan as king.\n\nHe ruled well until he died in T.A. 2980, and Théoden succeeded him. His youngest child Théodwyn was the mother of Éomer and Éowyn. The speech of Gondor was used in his house, and not all his people liked that.",
+  "book": "Thengel was the son of Fengel and the father of Théoden. He quarrelled with his father and left to live in Gondor, where he served the Steward Turgon.\n\nHe wed Morwen of Lossarnach in T.A. 2943. Their son Théoden was born in Gondor in T.A. 2948. When Fengel died in T.A. 2953, Thengel returned to Rohan as king.\n\nHe ruled well until he died in T.A. 2980, and Théoden succeeded him. His youngest child Théodwyn was the mother of Éomer and Éowyn. The speech of Gondor was used in his house, and not all his people liked that.",
   "film": "",
   "series": "",
   "facts": {
@@ -760,7 +808,13 @@
   "sources": [
    "The Lord of the Rings, Appendix A"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Thengel"
+   ]
+  }
  },
  {
   "id": "person:eomund",
@@ -801,7 +855,13 @@
    "The Lord of the Rings, Appendix A",
    "The Lord of the Rings, The Two Towers"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Éomund"
+   ]
+  }
  },
  {
   "id": "person:ghan-buri-ghan",
@@ -934,7 +994,13 @@
   "sources": [
    "The Lord of the Rings, Appendix A"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Freca"
+   ]
+  }
  },
  {
   "id": "person:wulf",
@@ -974,7 +1040,14 @@
   "sources": [
    "The Lord of the Rings, Appendix A"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Wulf",
+    "https://tolkiengateway.net/wiki/Haleth_son_of_Helm"
+   ]
+  }
  },
  {
   "id": "person:saruman",
@@ -1116,7 +1189,13 @@
    "The Lord of the Rings, Appendix A",
    "Unfinished Tales"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Felaróf"
+   ]
+  }
  },
  {
   "id": "person:hasufel",
@@ -1161,7 +1240,13 @@
   "sources": [
    "The Lord of the Rings, The Two Towers"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Hasufel"
+   ]
+  }
  },
  {
   "id": "person:arod",
@@ -1211,7 +1296,13 @@
   "sources": [
    "The Lord of the Rings, The Two Towers"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Arod"
+   ]
+  }
  },
  {
   "id": "person:scatha",
@@ -1223,7 +1314,7 @@
    "Long-worm"
   ],
   "blurb": "Scatha was a great dragon of the Grey Mountains, slain by Fram of the Éothéod.",
-  "book": "Scatha was a great long-worm, a dragon of the Grey Mountains. He held a hoard taken from the Dwarves.\n\nFram son of Frumgar, a lord of the Éothéod, slew the dragon and took the hoard. The Dwarves claimed the treasure, and Fram refused them. He sent them Scatha's teeth made into a necklace, and it is said the Dwarves later slew him. There was little love between the Éothéod and the Dwarves after that.\n\nA silver horn from Scatha's hoard came down to the Kings of Rohan. Éowyn and Éomer later gave it to Merry.",
+  "book": "Scatha was a great long-worm, a dragon of the Grey Mountains. He held a great hoard of treasure.\n\nFram son of Frumgar, a lord of the Éothéod, slew the dragon and took the hoard. The Dwarves claimed the treasure, and Fram refused them. He sent them Scatha's teeth made into a necklace, and it is said the Dwarves later slew him. There was little love between the Éothéod and the Dwarves after that.\n\nA silver horn from Scatha's hoard came down to the Kings of Rohan. Éowyn later gave it to Merry.",
   "film": "",
   "series": "",
   "facts": {
@@ -1247,6 +1338,12 @@
   "sources": [
    "The Lord of the Rings, Appendix A"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Scatha"
+   ]
+  }
  }
 ]

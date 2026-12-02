@@ -154,7 +154,13 @@
    "sources": [
     "The Silmarillion, Quenta Silmarillion chapters 7, 9 and 24"
    ],
-   "confidence": "medium"
+   "confidence": "medium",
+   "check": {
+    "d": "2026-12",
+    "refs": [
+     "https://tolkiengateway.net/wiki/Araman"
+    ]
+   }
   },
   {
    "id": "RG05",
@@ -187,7 +193,13 @@
    "sources": [
     "The Silmarillion, Quenta Silmarillion chapter 8"
    ],
-   "confidence": "medium"
+   "confidence": "medium",
+   "check": {
+    "d": "2026-12",
+    "refs": [
+     "https://tolkiengateway.net/wiki/Avathar"
+    ]
+   }
   },
   {
    "id": "RG06",
@@ -197,7 +209,7 @@
    "tier": 2,
    "status": "Unchanged waste",
    "blurb": "Oiomúrë is the misty coast of Araman near the Helcaraxë.",
-   "book": "Oiomúrë is a region of mists in the far north of Aman, close to the Helcaraxë, the Grinding Ice. This map puts it on the coast of Araman.\n\nThe Silmarillion names it only once, in the tale of the Darkening of Valinor, when Melkor fled north. It says nothing more of the place. The text gives no towns or people for it. Its extent on this map is a guess.\n\nThis map also places it on the road of the Noldor to the ice. The books do not say that they passed through it.",
+   "book": "Oiomúrë is a region of mists in the far north of Aman, close to the Helcaraxë, the Grinding Ice. This map puts it on the coast of Araman.\n\nThe published books name it only in passing and say little more of the place. The text gives no towns or people for it. Its extent on this map is a guess.\n\nThis map also places it on the road of the Noldor to the ice. The books do not say that they passed through it.",
    "film": "",
    "series": "",
    "names": {},
@@ -215,7 +227,13 @@
    "sources": [
     "The Silmarillion, Quenta Silmarillion chapter 8"
    ],
-   "confidence": "low"
+   "confidence": "low",
+   "check": {
+    "d": "2026-12",
+    "refs": [
+     "https://tolkiengateway.net/wiki/Oiomúrë"
+    ]
+   }
   },
   {
    "id": "RG07",
@@ -251,7 +269,13 @@
    "sources": [
     "The Silmarillion, Quenta Silmarillion chapters 9 and 13"
    ],
-   "confidence": "medium"
+   "confidence": "medium",
+   "check": {
+    "d": "2026-12",
+    "refs": [
+     "https://tolkiengateway.net/wiki/Helcaraxë"
+    ]
+   }
   },
   {
    "id": "RG08",
@@ -282,7 +306,13 @@
     "The Silmarillion, Quenta Silmarillion chapter 11",
     "The Silmarillion, Quenta Silmarillion chapter 24"
    ],
-   "confidence": "medium"
+   "confidence": "medium",
+   "check": {
+    "d": "2026-12",
+    "refs": [
+     "https://tolkiengateway.net/wiki/Shadowy_Seas"
+    ]
+   }
   },
   {
    "id": "RG09",
@@ -292,7 +322,7 @@
    "tier": 2,
    "status": "Hidden with Valinor",
    "blurb": "The Pastures of Yavanna are the fields of the Vala of growing things in southern Valinor.",
-   "book": "The Pastures of Yavanna lie in the south of Valinor. They are the fields of Yavanna, the Vala who loves growing things and the beasts of the earth. The books describe the place only in general terms, so its position on this map is approximate.\n\nThe woods of Oromë, the Huntsman, also lie in the south, below Hyarmentir. Yavanna sang the Two Trees into life on Ezellohar, and her fields are one source of the richness of Valinor.\n\nThe Silmarillion tells of no battles here. The fields are part of the fair land that was hidden from the world after the Flight of the Noldor.",
+   "book": "The Pastures of Yavanna lie in the south of Valinor. They are the fields of Yavanna, the Vala who loves growing things and the beasts of the earth. The books describe the place only in general terms, so its position on this map is approximate.\n\nThe woods of Oromë, the Huntsman, also lie in the south, east of the pastures and before Hyarmentir. Yavanna sang the Two Trees into life on Ezellohar, and her fields are one source of the richness of Valinor.\n\nThe Silmarillion tells of no battles here. The fields are part of the fair land that was hidden from the world after the Flight of the Noldor.",
    "film": "",
    "series": "",
    "names": {},
@@ -316,7 +346,13 @@
     "The Silmarillion, Valaquenta",
     "The Silmarillion, Quenta Silmarillion chapter 8"
    ],
-   "confidence": "low"
+   "confidence": "low",
+   "check": {
+    "d": "2026-12",
+    "refs": [
+     "https://tolkiengateway.net/wiki/Pastures_of_Yavanna"
+    ]
+   }
   }
  ],
  "peoples": [
@@ -382,7 +418,13 @@
     "The Silmarillion, Valaquenta",
     "The Silmarillion, Quenta Silmarillion chapters 1 and 24"
    ],
-   "confidence": "medium"
+   "confidence": "high",
+   "check": {
+    "d": "2026-12",
+    "refs": [
+     "https://tolkiengateway.net/wiki/Maiar"
+    ]
+   }
   },
   {
    "id": "people:vanyar",

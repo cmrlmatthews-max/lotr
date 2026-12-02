@@ -22,7 +22,13 @@
    "The Lord of the Rings, Appendix A",
    "Unfinished Tales"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Aldburg"
+   ]
+  }
  },
  {
   "id": "TO006",
@@ -48,7 +54,13 @@
    "The Lord of the Rings, Appendix A",
    "The Silmarillion, Of the Rings of Power"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Annúminas"
+   ]
+  }
  },
  {
   "id": "TO007",
@@ -72,7 +84,14 @@
   "sources": [
    "The Fellowship of the Ring, Book I"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Archet",
+    "https://tolkiengateway.net/wiki/Bree-land"
+   ]
+  }
  },
  {
   "id": "TO011",
@@ -107,7 +126,7 @@
   "kind": "Hobbit village in Buckland",
   "tier": 3,
   "blurb": "A small Hobbit village in Buckland, near the southern end of the land.",
-  "book": "Breredon is a Hobbit village in Buckland, near Haysend at the southern end of the land. The name is found only on maps, not in the text of the books. It plays no part in the story.",
+  "book": "Breredon is a Hobbit village in Buckland, near Haysend at the southern end of the land. Tolkien names it in a poem of the Bombadil book, not in The Lord of the Rings. It plays no part in the story.",
   "film": "",
   "series": "",
   "facts": {
@@ -120,9 +139,16 @@
    "TO014"
   ],
   "sources": [
-   "The Fellowship of the Ring, Prologue map"
+   "The Adventures of Tom Bombadil, Bombadil Goes Boating"
   ],
-  "confidence": "low"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Breredon",
+    "https://tolkiengateway.net/wiki/Haysend"
+   ]
+  }
  },
  {
   "id": "TO014",
@@ -172,7 +198,13 @@
   "sources": [
    "The Fellowship of the Ring, Book I"
   ],
-  "confidence": "low"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Budgeford"
+   ]
+  }
  },
  {
   "id": "TO016",
@@ -223,7 +255,13 @@
   "sources": [
    "The Return of the King, Book V"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Calembel"
+   ]
+  }
  },
  {
   "id": "TO018",
@@ -259,14 +297,14 @@
   "kind": "Fortress of Angmar",
   "tier": 2,
   "blurb": "The chief fortress of the Witch-king's realm of Angmar, in the far north.",
-  "book": "Carn Dûm is a stronghold in the Mountains of Angmar. It is the chief fortress of Angmar, the northern realm that the Witch-king founded around T.A. 1300.\n\nFrom here, the Witch-king launched his long war against the Dúnedain of Arnor. His wars wore down the three realms that Arnor had split into in T.A. 861. In T.A. 1974, he captured Fornost with a great army, and Arthedain fell.\n\nIn T.A. 1975, the Elves of Lindon and a force from Gondor defeated Angmar in the Battle of Fornost. The Witch-king fled. Carn Dûm was later left empty, and its fate is not told in detail.",
+  "book": "Carn Dûm is a stronghold in the Mountains of Angmar. It is the chief fortress of Angmar, the northern realm that the Witch-king founded around T.A. 1300.\n\nFrom here, the Witch-king launched his long war against the Dúnedain of Arnor. His wars wore down the three realms that Arnor had split into in T.A. 861. In T.A. 1974, he captured Fornost with a great army, and Arthedain fell.\n\nIn T.A. 1975, the Elves of Lindon and a force from Gondor defeated Angmar in the Battle of Fornost. The Witch-king fled. The published books do not tell the later fate of Carn Dûm.",
   "film": "The films do not show Carn Dûm. The Witch-king appears only as the Nazgûl lord.",
   "series": "",
   "facts": {
    "Realm": "Angmar",
-   "People": "Orcs, Hill-men, evil creatures",
+   "People": "Orcs, evil Men, evil creatures",
    "Founded": "c. T.A. 1300",
-   "Fate": "Fell after T.A. 1975"
+   "Fate": "Not told after T.A. 1975"
   },
   "related": [
    "TO035",
@@ -278,7 +316,13 @@
    "The Lord of the Rings, Appendix A",
    "The Lord of the Rings, Appendix B"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Carn_Dum"
+   ]
+  }
  },
  {
   "id": "TO021",
@@ -302,7 +346,15 @@
   "sources": [
    "The Fellowship of the Ring, Book I"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Combe",
+    "https://tolkiengateway.net/wiki/Bree-land",
+    "https://tolkiengateway.net/wiki/Staddle"
+   ]
+  }
  },
  {
   "id": "TO022",
@@ -380,7 +432,13 @@
   "sources": [
    "The Fellowship of the Ring, Prologue map"
   ],
-  "confidence": "low"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Deephallow"
+   ]
+  }
  },
  {
   "id": "TO026",
@@ -432,7 +490,13 @@
   "sources": [
    "The Fellowship of the Ring, Prologue map"
   ],
-  "confidence": "low"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Dwaling"
+   ]
+  }
  },
  {
   "id": "TO028",
@@ -460,7 +524,13 @@
    "The Fellowship of the Ring, Book II",
    "Unfinished Tales"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Edhellond"
+   ]
+  }
  },
  {
   "id": "TO029",
@@ -542,7 +612,13 @@
    "The Silmarillion, Of the Rings of Power",
    "The Lord of the Rings, Appendix B"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Forlond"
+   ]
+  }
  },
  {
   "id": "TO035",
@@ -601,7 +677,7 @@
   "kind": "Hobbit village",
   "tier": 2,
   "blurb": "A Hobbit village on the Great East Road in the Eastfarthing.",
-  "book": "Frogmorton is a Hobbit village in the Eastfarthing, near the Great East Road, close to the Brandywine Bridge. A well-known inn, the Floating Log, stands here.\n\nThe Shirriffs, the Hobbit constables, keep a house here. In T.A. 3019, the ruffians of Sharkey control the Shire. Frodo and his friends are stopped by Shirriffs at Frogmorton, but the travellers soon go on, and Merry rouses the Hobbits at Bywater.",
+  "book": "Frogmorton is a Hobbit village in the Eastfarthing, on the East Road, about twenty-two miles from the Brandywine Bridge. A well-known inn, the Floating Log, stands here.\n\nThe Shirriffs, the Hobbit constables, keep a house here. In T.A. 3019, the ruffians of Sharkey control the Shire. Shirriffs arrest Frodo and his friends at Frogmorton, but the travellers soon go on, and Merry rouses the Hobbits at Bywater.",
   "film": "The films do not show Frogmorton.",
   "series": "",
   "facts": {
@@ -619,7 +695,13 @@
    "The Return of the King, Book VI",
    "The Lord of the Rings, Prologue"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Frogmorton"
+   ]
+  }
  },
  {
   "id": "TO038",
@@ -627,13 +709,13 @@
   "kind": "Hobbit village",
   "tier": 3,
   "blurb": "A Hobbit village in the Shire, linked to the origin of the name Gamgee.",
-  "book": "Gamwich is a small Hobbit village in the Westfarthing of the Shire. Hamfast of Gamwich, an early ancestor of Sam Gamgee, came from here, and the family name Gamgee grew from the village name. It is not visited in the story.",
+  "book": "Gamwich is a small Hobbit village in the Shire. The books do not say where it lies. Hamfast of Gamwich, an early ancestor of Sam Gamgee, came from here, and the family name Gamgee grew from the village name. It is not visited in the story.",
   "film": "",
   "series": "",
   "facts": {
    "Realm": "The Shire",
    "People": "Hobbits",
-   "Location": "Westfarthing"
+   "Location": "Exact place not given"
   },
   "related": [
    "TO050",
@@ -644,7 +726,13 @@
    "The Lord of the Rings, Appendix C",
    "The Lord of the Rings, Appendix F"
   ],
-  "confidence": "low"
+  "confidence": "low",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Gamwich"
+   ]
+  }
  },
  {
   "id": "TO039",
@@ -678,7 +766,7 @@
   "kind": "Hobbit village",
   "tier": 3,
   "blurb": "A Hobbit village in the Far Downs, in the west of the Shire.",
-  "book": "Greenholm is a small Hobbit village in the Shire, near the Far Downs in the far west. It appears only on the map and not in the story.",
+  "book": "Greenholm is a small Hobbit village near the Far Downs in the far west of the Shire. Appendix B names Fastred of Greenholm, who married Elanor, the daughter of Sam Gamgee.",
   "film": "",
   "series": "",
   "facts": {
@@ -692,9 +780,15 @@
    "HI048"
   ],
   "sources": [
-   "The Lord of the Rings, Prologue map"
+   "The Lord of the Rings, Appendix B"
   ],
-  "confidence": "low"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Greenholm"
+   ]
+  }
  },
  {
   "id": "TO043",
@@ -771,7 +865,14 @@
    "The Silmarillion, Of the Rings of Power",
    "The Lord of the Rings, Appendix B"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Harlond_(Lindon)",
+    "https://tolkiengateway.net/wiki/Forlond"
+   ]
+  }
  },
  {
   "id": "TO049",
@@ -794,7 +895,13 @@
   "sources": [
    "The Fellowship of the Ring, Book I"
   ],
-  "confidence": "low"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Haysend"
+   ]
+  }
  },
  {
   "id": "TO050",
@@ -886,7 +993,7 @@
   "kind": "Port of southern Gondor",
   "tier": 3,
   "blurb": "A town on the Gilrain in Lebennin, taken by Corsairs and then freed.",
-  "book": "Linhir is a town on the river Gilrain in Lebennin, southern Gondor. In T.A. 3019, the Corsairs attack it. Aragorn and his company, with the Dead, fight and drive the enemy from Linhir. They then ride on to Pelargir.",
+  "book": "Linhir is a town on the river Gilrain in Lebennin, southern Gondor. In T.A. 3019, the Corsairs attack it. Aragorn arrives with the Grey Company and the Dead, and the attackers and defenders alike flee in terror. Aragorn then moves on toward Pelargir.",
   "film": "",
   "series": "",
   "facts": {
@@ -902,7 +1009,13 @@
   "sources": [
    "The Return of the King, Book V"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Linhir"
+   ]
+  }
  },
  {
   "id": "TO055",
@@ -926,6 +1039,12 @@
   "sources": [
    "The Lord of the Rings, Prologue map"
   ],
-  "confidence": "low"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Little_Delving"
+   ]
+  }
  }
 ]

@@ -9,6 +9,8 @@ import { initChat } from './chat.js';
 import { initTimeline } from './timeline.js';
 import { initTour } from './tour.js';
 import { initTrees } from './trees.js';
+import { initModels } from './models.js';
+import { initFx } from './fx.js';
 
 const $ = (s, el = document) => el.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -456,6 +458,12 @@ canvas.addEventListener('dblclick', e => { const L = hitLabel(e.clientX, e.clien
 const card = $('#card');
 const paras = t => String(t || '').split(/\n\s*\n/).map(p => `<p>${esc(p.trim()).replace(/\n/g, '<br>')}</p>`).join('');
 const chip = id => ITEMS[id] ? `<a class="chip" data-go="${esc(id)}">${esc(ITEMS[id].title)}</a>` : '';
+function refLink(u) {   // a short name for a reference page: the site and the page title from the address
+  let host = '', page = ''; try { const x = new URL(u); host = x.hostname.replace(/^www\./, ''); page = decodeURIComponent(x.pathname.split('/').filter(Boolean).pop() || '').replace(/_/g, ' '); } catch (e) { return ''; }
+  const site = /tolkiengateway/.test(host) ? 'Tolkien Gateway' : /glyphweb|arda/.test(host) ? 'Encyclopedia of Arda' : /wikipedia/.test(host) ? 'Wikipedia' : host;
+  if (/\.\w{2,5}$/.test(page) || /^\d+$/.test(page)) page = '';   // a file name or a number says nothing to the reader
+  return `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(site)}${page && page.length < 60 ? ': ' + esc(page) : ''}</a>`;
+}
 function renderCard(it, refresh) {
   let h = `<button class="x" data-close title="Close (Esc)">&times;</button><div class="kind">${esc(it.kind || TYPE_NAME[it.type])}${it.status ? ' &middot; ' + esc(it.status) : ''}</div><h2>${esc(it.title)}</h2>`;
   if (it.date || it.dates) h += `<div class="date">${esc(it.date || it.dates)}${it.war ? ' &middot; ' + esc(it.war) : ''}</div>`;
@@ -486,6 +494,7 @@ function renderCard(it, refresh) {
   { const extra = []; runHooks(hooks.card, it, extra); h += extra.join(''); }
   if (it.sources && it.sources.length) h += `<p class="sources"><b>Where to read:</b> ${it.sources.map(esc).join('; ')}</p>`;
   if (!it.hidden) h += `<p class="conf c-${esc(it.confidence || 'medium')}">Confidence: ${esc(it.confidence || 'medium')}${it.confidence === 'high' ? '' : '. Check this card against the books.'}</p>`;
+  if (it.check && it.check.refs && it.check.refs.length) h += `<p class="checked">Fact check, ${it.check.d === '2026-12' ? 'December 2026' : esc(it.check.d)}. Compared with: ${it.check.refs.map(refLink).join(', ')}.</p>`;
   const wasOpen = card.classList.contains('open');
   card.innerHTML = '<div class="grab" title="Drag to change the size"><i></i></div>' + h; card.scrollTop = 0; card.classList.add('open'); card.setAttribute('aria-label', it.title || 'Details'); setSnap(card.dataset.snap === 'full' ? 'full' : 'half');
   if (!refresh) {
@@ -653,9 +662,17 @@ function buildPanel() {
       el.innerHTML = Object.keys(g).sort((a, b) => (GROUP_ORDER.indexOf(a) + 99) % 99 - (GROUP_ORDER.indexOf(b) + 99) % 99).map(k => `<details><summary>${esc(k)} <em>${g[k].length}</em></summary>${type === 'lore' ? `<div class="lorelist">${g[k].sort((a, b) => a.ord - b.ord).map(p => `<a data-go="${esc(p.id)}">${esc(p.title)}</a>`).join('')}</div>` : `<div class="chips">${g[k].sort((a, b) => a.title.localeCompare(b.title)).map(p => `<a class="chip" data-go="${esc(p.id)}">${esc(p.title)}</a>`).join('')}</div>`}</details>`).join('') || '<p class="muted">None loaded.</p>'; el.dataset.done = 1; };
     groups('person', $('#personlist')); groups('thing', $('#thinglist')); groups('lore', $('#lorelist'));
   }
+  const pl = $('#placelist'); if (pl) { pl.innerHTML = ''; pl.dataset.land = ''; if (pl.parentElement.open) fillPlaces(); }
   const nl = t => Object.values(ITEMS).filter(i => i.type === t && !i.hidden).length;
   $('#counts').textContent = `${nl('person')} persons · ${nl('thing')} things · ${nl('lore')} lore entries · ${by('place').length} places · ${rs.length} realms · ${by('people').length} peoples · ${bs.length} battles · ${by('journey').length} journeys`;
 }
+const PLACE_GROUPS = [['settle', 'Towns and havens'], ['strong', 'Strongholds, gates, walls'], ['landmark', 'Halls, inns, bridges, tombs'], ['relief', 'Mountains, hills, vales'], ['woods', 'Forests and marshes'], ['water', 'Rivers and lakes'], ['roads', 'Roads'], ['', 'Other places']];
+function fillPlaces() {   // every place of the sheet, by kind; main places first
+  const pl = $('#placelist'); if (!pl || !LAND || pl.dataset.land === LAND.id) return; pl.dataset.land = LAND.id;
+  const g = {}; for (const i of Object.values(ITEMS)) if (i.type === 'place' && i.land === LAND.id && !i.hidden) { const k = LAYER_GROUP[i.layer] || ''; (g[k] = g[k] || []).push(i); }
+  pl.innerHTML = PLACE_GROUPS.filter(([k]) => g[k]).map(([k, name]) => `<details><summary>${esc(name)} <em>${g[k].length}</em></summary><div class="chips">${g[k].sort((a, b) => (a.tier || 3) - (b.tier || 3) || a.title.localeCompare(b.title)).map(p => `<a class="chip${p.tier === 1 ? ' t1' : ''}" data-go="${esc(p.id)}">${esc(p.title)}</a>`).join('')}</div></details>`).join('') || '<p class="muted">None loaded.</p>';
+}
+$('#placelist').parentElement.addEventListener('toggle', e => { if (e.target.open) fillPlaces(); });
 $('#panel').addEventListener('click', e => { const g = e.target.closest('[data-go]'); if (g) { document.body.classList.remove('menu'); if (S.journey === g.dataset.go) stopJourney(); else select(g.dataset.go); } });
 $('#panel').addEventListener('change', e => {
   const t = e.target; if (t.dataset.layer) { S.layers[t.dataset.layer] = t.checked; if (/woods|water/.test(t.dataset.layer)) redraw(); syncInk(); syncUrl(); }
@@ -704,9 +721,9 @@ window.addEventListener('keydown', e => {
 $('#btn-about').addEventListener('click', () => $('#about').classList.add('open'));
 $('#about').addEventListener('click', e => { if (e.target.id === 'about' || e.target.closest('[data-close]')) $('#about').classList.remove('open'); });
 $('#btn-north').addEventListener('click', () => { const off = camera.position.clone().sub(controls.target); const sph = new THREE.Spherical().setFromVector3(off); sph.theta = 0; camera.position.setFromSpherical(sph).add(controls.target); camera.lookAt(controls.target); dirty = true; });
-$('#btn-home').addEventListener('click', home);
+$('#btn-home').addEventListener('click', () => home());
 const togglePanel = () => { document.body.classList.toggle('nopanel'); dirty = true; }; $('#btn-panel').addEventListener('click', togglePanel); $('#btn-panel2').addEventListener('click', togglePanel);
-function home() { tween = null; const k = Math.max(W, H * 1.13) / 2352, cx = W * 0.489, cy = H * 0.487; controls.target.set(wx(cx), 0, wz(cy)); camera.position.set(wx(cx), 2350 * k * VF, wz(cy) + 2050 * k * VF); camera.lookAt(controls.target); dirty = true; }
+function home(start) { tween = null; const z = start === true && PHONE && !LANDSCAPE ? 0.6 : 1, k = Math.max(W, H * 1.13) / 2352 * z, cx = W * 0.489, cy = H * 0.487; controls.target.set(wx(cx), 0, wz(cy)); camera.position.set(wx(cx), (z < 1 ? 2750 : 2350) * k * VF, wz(cy) + (z < 1 ? 1500 : 2050) * k * VF); camera.lookAt(controls.target); dirty = true; }
 function clearLand() {
   runHooks(hooks.clear); if (J) stopJourney(true); closeCard(); hiLines.forEach(dropLine); hiLines = [];
   for (const k of ['water', 'roads', 'realms']) { ink[k].forEach(dropLine); ink[k] = []; }
@@ -731,7 +748,7 @@ function setLand(id, view) {
     buildTerrain(); redraw(); setLoad(0.8); await yieldPaint(); if (LAND !== L) return;
     buildInk(); syncInk(); buildLabels(); buildSprites(); setLoad(0.92); await yieldPaint(); if (LAND !== L) return;
     buildPanel(); runHooks(hooks.land, L);
-    controls.maxDistance = Math.max(W, H) * 1.85 * VF; if (view) applyView(view); else home(); landBusy = null; dirty = true; syncUrl(); noteResume(null);
+    controls.maxDistance = Math.max(W, H) * 1.85 * VF; if (view) applyView(view); else home(true); landBusy = null; dirty = true; syncUrl(); noteResume(null);
   })();
   return landBusy;
 }
@@ -751,7 +768,8 @@ function applyPhone() {
   $('#chat').setAttribute('aria-modal', PHONE ? 'true' : 'false'); syncLayers();
   TOPB = PHONE && !LANDSCAPE ? Math.max(TOPH, Math.round($('#topbar').getBoundingClientRect().bottom) + 8) : TOPH;
   const qEl = $('#q'), rEl = $('#results'), inTop = qEl.parentElement.id === 'topq';
-  if (PHONE && !inTop) { $('#topq').append(qEl, rEl); qEl.placeholder = 'Search people, places, things…'; }
+  if (PHONE && !inTop) $('#topq').append(qEl, rEl);
+  if (PHONE) qEl.placeholder = window.innerWidth < 380 ? 'Search' : 'Search people, places, things…';
   else if (!PHONE && inTop) { $('#btn-ask').before(qEl); $('#panel header').append(rEl); qEl.placeholder = 'Search people, places, things…  ( / )'; }
   const vf = PHONE && !LANDSCAPE ? clamp(0.505 / (0.325 * window.innerWidth / window.innerHeight), 1, 2.4) : 1;
   if (vf !== VF) { VF = vf; scene.fog.density = 0.00011 / VF; if (LAND) controls.maxDistance = Math.max(W, H) * 1.85 * VF; }
@@ -1007,6 +1025,8 @@ const MOD = {
 const TIMELINE = initTimeline(MOD);
 const TOUR = initTour(MOD);
 const TREES = initTrees(MOD);
+const MODELS = initModels(MOD);
+const FX = initFx(MOD);
 const CHAT = initChat({ ITEMS, D, S, TYPE_NAME, ROLE_NAME, esc, fold, select, showPlaces, landId: () => (LAND ? LAND.id : null), onLayout: () => { dirty = true; } });
 window.__api = { MOD, TIMELINE, TOUR, TREES, get MODE() { return MODE; }, get RM() { return RM; }, get tween() { return tween; }, syncUrl, finishTween, S, ITEMS, D, CHAT, showPlaces, setSnap, showHint, get PHONE() { return PHONE; }, get VF() { return VF; }, setLand, get LAND() { return LAND; }, select, flyTo, startJourney, stopJourney, setPlaying, gotoStage, home, get J() { return J; }, camera, controls, labels };
 boot().catch(e => { document.body.classList.add('ready'); $('#loading').textContent = 'The map did not load: ' + e.message; console.error(e); });

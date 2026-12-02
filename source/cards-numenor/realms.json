@@ -181,7 +181,13 @@
    "sources": [
     "Unfinished Tales, 'A Description of the Island of Númenor'"
    ],
-   "confidence": "medium"
+   "confidence": "medium",
+   "check": {
+    "d": "2026-12",
+    "refs": [
+     "https://tolkiengateway.net/wiki/Orrostar"
+    ]
+   }
   },
   {
    "id": "RG06",
@@ -295,7 +301,14 @@
     "Unfinished Tales, 'A Description of the Island of Númenor'",
     "Unfinished Tales, 'Aldarion and Erendis'"
    ],
-   "confidence": "medium"
+   "confidence": "medium",
+   "check": {
+    "d": "2026-12",
+    "refs": [
+     "https://tolkiengateway.net/wiki/Emerië",
+     "https://tolkiengateway.net/wiki/Ancalimë"
+    ]
+   }
   },
   {
    "id": "RG09",
@@ -342,7 +355,7 @@
    "tier": 3,
    "status": "Drowned S.A. 3319",
    "blurb": "Hyarastorni is a sheep-land of Númenor, held by Hallatan, a kinsman of Aldarion; its place is approximate.",
-   "book": "Hyarastorni is a sheep-land of Númenor. The books name Hallatan, a kinsman of Aldarion, as its lord. It is known only from the tale of Aldarion and Erendis.\n\nAncalimë, the daughter of Aldarion and Erendis, went for a time to the household of Hallatan there. She later married Hallacar, the son of Hallatan.\n\nThe books do not give its exact place, and the map shows it only approximately. It was drowned with the rest of Númenor in S.A. 3319.",
+   "book": "Hyarastorni is a sheep-land of Númenor. The books name Hallatan, a kinsman of Aldarion, as its lord. It is known only from the tale of Aldarion and Erendis.\n\nAncalimë, the daughter of Aldarion and Erendis, hid for a time on a farm at the edge of Hallatan's lands. There she met Hallacar, the son of Hallatan, and later married him.\n\nThe books do not give its exact place, and the map shows it only approximately. It was drowned with the rest of Númenor in S.A. 3319.",
    "film": "",
    "series": "",
    "names": {},
@@ -360,7 +373,14 @@
    "sources": [
     "Unfinished Tales, 'Aldarion and Erendis'"
    ],
-   "confidence": "low"
+   "confidence": "medium",
+   "check": {
+    "d": "2026-12",
+    "refs": [
+     "https://tolkiengateway.net/wiki/Hyarastorni",
+     "https://tolkiengateway.net/wiki/Hallacar"
+    ]
+   }
   }
  ],
  "peoples": [
@@ -428,7 +448,14 @@
     "The Silmarillion, Akallabêth",
     "Unfinished Tales, 'The Line of Elros'"
    ],
-   "confidence": "medium"
+   "confidence": "medium",
+   "check": {
+    "d": "2026-12",
+    "refs": [
+     "https://tolkiengateway.net/wiki/Faithful",
+     "https://tolkiengateway.net/wiki/Amandil"
+    ]
+   }
   },
   {
    "id": "people:kings-men",
@@ -457,7 +484,14 @@
    "sources": [
     "The Silmarillion, Akallabêth"
    ],
-   "confidence": "medium"
+   "confidence": "medium",
+   "check": {
+    "d": "2026-12",
+    "refs": [
+     "https://tolkiengateway.net/wiki/King%27s_Men",
+     "https://tolkiengateway.net/wiki/Armenelos"
+    ]
+   }
   },
   {
    "id": "people:guild-of-venturers",
@@ -488,14 +522,21 @@
    "sources": [
     "Unfinished Tales, 'Aldarion and Erendis'"
    ],
-   "confidence": "medium"
+   "confidence": "high",
+   "check": {
+    "d": "2026-12",
+    "refs": [
+     "https://tolkiengateway.net/wiki/Aldarion",
+     "https://tolkiengateway.net/wiki/Tol_Uinen"
+    ]
+   }
   },
   {
    "id": "people:lords-of-andunie",
    "title": "Lords of Andúnië",
    "kind": "Chief house of the Faithful",
    "blurb": "The Lords of Andúnië are the line of Valandil, chiefs of the Faithful, who ruled the west of Númenor.",
-   "book": "The Lords of Andúnië were the descendants of Valandil, the son of Silmariën. Silmariën was the daughter of King Tar-Elendil, and her line was close to the royal house. Valandil was the first Lord of Andúnië. His line ruled the Andustar from the haven of Andúnië in the far west.\n\nThe Lords were chiefs of the Faithful and friends of the Eldar. Their line was long, and in the later days of Númenor they were among the few who still honoured the Valar. In the reign of Ar-Gimilzôr, they moved to Rómenna.\n\nAmandil was the last Lord, and his son Elendil is the best known. When Ar-Pharazôn grew proud, Amandil sailed west to ask for the pardon of the Valar. He never returned. Elendil escaped the Downfall and founded the Realms in Exile.",
+   "book": "The Lords of Andúnië were the descendants of Valandil, the son of Silmariën. Silmariën was the daughter of King Tar-Elendil, and her line was close to the royal house. Valandil was the first Lord of Andúnië. His line ruled the Andustar from the haven of Andúnië in the far west.\n\nThe Lords were chiefs of the Faithful and friends of the Eldar. Their line was long, and in the later days of Númenor they were among the few who still honoured the Valar. Under Ar-Pharazôn, Amandil withdrew to Rómenna and gathered the Faithful in secret.\n\nAmandil was the last Lord, and his son Elendil is the best known. When Ar-Pharazôn grew proud, Amandil sailed west to ask for the pardon of the Valar. He never returned. Elendil escaped the Downfall and founded the Realms in Exile.",
    "film": "",
    "series": "",
    "facts": {
@@ -519,7 +560,14 @@
     "The Silmarillion, Akallabêth",
     "Unfinished Tales, 'The Line of Elros'"
    ],
-   "confidence": "medium"
+   "confidence": "medium",
+   "check": {
+    "d": "2026-12",
+    "refs": [
+     "https://tolkiengateway.net/wiki/Amandil",
+     "https://tolkiengateway.net/wiki/Silmari%C3%ABn"
+    ]
+   }
   },
   {
    "id": "people:eagles-of-manwe",
@@ -547,7 +595,14 @@
     "The Silmarillion, Akallabêth",
     "Unfinished Tales, 'A Description of the Island of Númenor'"
    ],
-   "confidence": "medium"
+   "confidence": "medium",
+   "check": {
+    "d": "2026-12",
+    "refs": [
+     "https://tolkiengateway.net/wiki/Witnesses_of_Manw%C3%AB",
+     "https://tolkiengateway.net/wiki/Sorontil"
+    ]
+   }
   },
   {
    "id": "people:shepherds-of-the-mittalmar",
@@ -578,7 +633,15 @@
     "Unfinished Tales, 'Aldarion and Erendis'",
     "Unfinished Tales, 'A Description of the Island of Númenor'"
    ],
-   "confidence": "medium"
+   "confidence": "medium",
+   "check": {
+    "d": "2026-12",
+    "refs": [
+     "https://tolkiengateway.net/wiki/Hallatan",
+     "https://tolkiengateway.net/wiki/Emeri%C3%AB",
+     "https://tolkiengateway.net/wiki/Tar-Ancalim%C3%AB"
+    ]
+   }
   }
  ]
 }

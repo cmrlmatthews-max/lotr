@@ -1497,9 +1497,16 @@
       "Unfinished Tales",
       "The Lord of the Rings"
     ],
-    "confidence": "medium",
+    "confidence": "high",
     "film": "",
     "series": "",
-    "offmap": []
+    "offmap": [],
+    "check": {
+      "d": "2026-12",
+      "refs": [
+        "https://tolkiengateway.net/wiki/Khamul",
+        "https://www.encyclopedia-of-arda.com/k/khamul.html"
+      ]
+    }
   }
 ]

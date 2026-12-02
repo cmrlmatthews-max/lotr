@@ -82,7 +82,13 @@
    "The Lord of the Rings, Book II",
    "The Lord of the Rings, Book VI"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Sam%27s_garden_box"
+   ]
+  }
  },
  {
   "id": "thing:mirror-of-galadriel",
@@ -167,7 +173,13 @@
    "The Lord of the Rings, Book II",
    "The Lord of the Rings, Book III"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Elven_cloak"
+   ]
+  }
  },
  {
   "id": "thing:silmarils",
@@ -328,7 +340,13 @@
   "sources": [
    "The Silmarillion"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://www.encyclopedia-of-arda.com/n/necklaceofthedwarves.html"
+   ]
+  }
  },
  {
   "id": "thing:ring-of-barahir",
@@ -393,7 +411,13 @@
    "The Silmarillion",
    "The Lord of the Rings, Appendix A"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Barahir_ring"
+   ]
+  }
  },
  {
   "id": "thing:gurthang",
@@ -456,7 +480,13 @@
   "sources": [
    "The Silmarillion"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Gurthang"
+   ]
+  }
  },
  {
   "id": "thing:anguirel",
@@ -500,7 +530,13 @@
    "The Silmarillion",
    "Unfinished Tales"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Anguirel"
+   ]
+  }
  },
  {
   "id": "thing:ringil",
@@ -539,7 +575,13 @@
   "sources": [
    "The Silmarillion"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Ringil"
+   ]
+  }
  },
  {
   "id": "thing:aeglos",
@@ -550,7 +592,7 @@
    "Snow-point"
   ],
   "blurb": "Aeglos was the long spear of Gil-galad, High King of the Noldor, borne in the Last Alliance of Elves and Men.",
-  "book": "Aeglos was the spear of Gil-galad, last High King of the Noldor in Middle-earth. Its name means snow-point. No other spear was as feared, and few could stand against it.\n\nGil-galad bore Aeglos in the Last Alliance, in the war against Sauron in the Second Age. The Alliance won the Battle of Dagorlad and then besieged Barad-dûr for seven years.\n\nIn the final combat on the slopes of Orodruin, Sauron himself came forth. Elendil and Gil-galad both died there, but Sauron was overthrown. The books do not say what became of Aeglos.",
+  "book": "Aeglos was the spear of Gil-galad, last High King of the Noldor in Middle-earth. Its name means snow-point. Elrond later said that none could withstand Aeglos or Narsil.\n\nGil-galad bore Aeglos in the Last Alliance, in the war against Sauron in the Second Age. The Alliance won the Battle of Dagorlad and then besieged Barad-dûr for seven years.\n\nIn the final combat on the slopes of Orodruin, Sauron himself came forth. Elendil and Gil-galad both died there, but Sauron was overthrown. The books do not say what became of Aeglos.",
   "film": "Gil-galad fights with a spear in the prologue of The Fellowship of the Ring. The spear is not named in the film.",
   "series": "",
   "facts": {
@@ -582,7 +624,14 @@
    "The Silmarillion, Of the Rings of Power and the Third Age",
    "The Lord of the Rings, Book II, Chapter 2"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Aeglos",
+    "https://www.encyclopedia-of-arda.com/s/spearofgilgalad.html"
+   ]
+  }
  },
  {
   "id": "thing:angrist",
@@ -625,7 +674,13 @@
   "sources": [
    "The Silmarillion"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Angrist"
+   ]
+  }
  },
  {
   "id": "thing:dragon-helm",
@@ -637,7 +692,7 @@
    "Dragon-helm of Hador"
   ],
   "blurb": "The Dragon-helm was a great helm with a dragon crest, handed down in the House of Hador and worn by Túrin.",
-  "book": "The Dragon-helm of Dor-lómin was an heirloom of the House of Hador. Telchar of Nogrod made it, and it bore the image of Glaurung as its crest. It was said that its wearer was guarded from wounds.\n\nTelchar made it for Azaghâl of Belegost, who gave it to Maedhros. Maedhros gave it to Fingon, and Fingon gave it to Hador Lórindol. It passed through Galdor to Húrin.\n\nThe helm came to Doriath, and Thingol gave it to Túrin when he joined Beleg on the northern marches. Túrin wore it in battle there and later on Amon Rûdh, where the land became the Land of Bow and Helm. The helm made his name known to Morgoth. The books do not say what became of it after Túrin's capture.",
+  "book": "The Dragon-helm of Dor-lómin was an heirloom of the House of Hador. Telchar of Nogrod made it, and it bore the image of Glaurung as its crest. It was said that its wearer was guarded from wounds.\n\nTelchar made it for Azaghâl of Belegost, who gave it to Maedhros. Maedhros gave it to Fingon, and Fingon gave it to Hador Lórindol. It passed through Galdor to Húrin.\n\nThe helm came to Doriath, and Thingol gave it to Túrin when he asked for it to fight on the northern marches. Túrin wore it in battle there. Beleg later brought it to him on Amon Rûdh, where the land became the Land of Bow and Helm. Túrin took the name Gorthol, the Dread Helm, from it. By the helm, Morgoth learned who he was. The Silmarillion does not say what became of it after Túrin's capture.",
   "film": "",
   "series": "",
   "facts": {
@@ -677,7 +732,14 @@
    "The Silmarillion",
    "Unfinished Tales, Narn i Hîn Húrin"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Dragon-helm",
+    "https://www.encyclopedia-of-arda.com/d/dragonhelmofdorlomin.html"
+   ]
+  }
  },
  {
   "id": "thing:belthronding",
@@ -716,7 +778,13 @@
   "sources": [
    "The Silmarillion"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Belthronding"
+   ]
+  }
  },
  {
   "id": "thing:iron-crown",
@@ -765,7 +833,13 @@
   "sources": [
    "The Silmarillion"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Iron_Crown"
+   ]
+  }
  },
  {
   "id": "thing:vingilot",
@@ -776,7 +850,7 @@
    "Foam-flower"
   ],
   "blurb": "Vingilot was the ship in which Eärendil sailed to Valinor, and which later bore him and a Silmaril across the sky.",
-  "book": "Vingilot, whose name means foam-flower, was built by Eärendil with the help of Círdan the Shipwright. Its timbers were white, its oars golden and its sails silver. Its timber came from the birch forest of Nimbrethil.\n\nEärendil sailed in Vingilot from the Havens of Sirion in search of Valinor. He sought the aid of the Valar for the war against Morgoth. He carried one Silmaril, given to him by Elwing.\n\nThe Valar heard his plea and sent the host that fought the War of Wrath. Vingilot was lifted into the heavens, and Eärendil sails it above the world as a bright star, bearing the Silmaril.",
+  "book": "Vingilot, whose name means foam-flower, was built by Eärendil with the help of Círdan the Shipwright. Its timbers were white, its oars golden and its sails silver. Its timber came from the birch forest of Nimbrethil.\n\nEärendil sailed in Vingilot from the Havens of Sirion in search of Valinor. He sought the aid of the Valar for the war against Morgoth. On the last voyage Elwing came to him in the form of a bird, bearing a Silmaril, and he wore it on his brow.\n\nThe Valar heard his plea and sent the host that fought the War of Wrath. Vingilot was lifted into the heavens, and Eärendil sails it above the world as a bright star, bearing the Silmaril.",
   "film": "",
   "series": "",
   "facts": {
@@ -820,7 +894,13 @@
   "sources": [
    "The Silmarillion"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Vingilot"
+   ]
+  }
  },
  {
   "id": "thing:swan-ships",
@@ -911,7 +991,14 @@
   "sources": [
    "The Silmarillion"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://www.encyclopedia-of-arda.com/t/twotrees.html",
+    "https://tolkiengateway.net/wiki/Laurelin"
+   ]
+  }
  },
  {
   "id": "thing:nimloth",
@@ -955,7 +1042,13 @@
    "The Silmarillion (Akallabêth)",
    "The Lord of the Rings, Appendix A"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Nimloth_of_N%C3%BAmenor"
+   ]
+  }
  },
  {
   "id": "thing:lamps-of-the-valar",

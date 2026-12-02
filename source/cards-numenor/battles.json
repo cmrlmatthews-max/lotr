@@ -87,7 +87,13 @@
    "The Silmarillion, Akallabêth"
   ],
   "confidence": "medium",
-  "kind": "Burning and sacrifice"
+  "kind": "Burning and sacrifice",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Nimloth_(tree)"
+   ]
+  }
  },
  {
   "id": "battle:isildur-and-the-fruit-of-nimloth",
@@ -126,7 +132,14 @@
    "The Silmarillion, Akallabêth"
   ],
   "confidence": "medium",
-  "kind": "Daring raid for the White Tree"
+  "kind": "Daring raid for the White Tree",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Isildur",
+    "https://tolkiengateway.net/wiki/Nimloth_(tree)"
+   ]
+  }
  },
  {
   "id": "battle:persecution-of-the-faithful",
@@ -169,6 +182,12 @@
    "Unfinished Tales, The Line of Elros"
   ],
   "confidence": "medium",
-  "kind": "Persecution of the Faithful"
+  "kind": "Persecution of the Faithful",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Faithful"
+   ]
+  }
  }
 ]

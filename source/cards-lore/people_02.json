@@ -46,7 +46,13 @@
    "The Lord of the Rings, Book I",
    "The Lord of the Rings, Book VI"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Gaffer_Gamgee"
+   ]
+  }
  },
  {
   "id": "person:rose-cotton",
@@ -134,7 +140,14 @@
   "sources": [
    "The Lord of the Rings, Book VI"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Tolman_Cotton",
+    "https://tolkiengateway.net/wiki/Farmer_Cotton"
+   ]
+  }
  },
  {
   "id": "person:fredegar-bolger",
@@ -191,7 +204,13 @@
    "The Lord of the Rings, Book I",
    "The Lord of the Rings, Book VI"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Fredegar_Bolger"
+   ]
+  }
  },
  {
   "id": "person:lobelia-sackville-baggins",
@@ -203,8 +222,8 @@
    "Mrs. Sackville-Baggins"
   ],
   "blurb": "Lobelia Sackville-Baggins was Bilbo's grasping cousin who wanted Bag End and became its owner in T.A. 3018.",
-  "book": "Lobelia was born a Bracegirdle. She was the wife of Otho Sackville-Baggins and the mother of Lotho. She and Otho long hoped to inherit Bag End from their cousin Bilbo.\n\nIn T.A. 2941 Bilbo came home from his journey to find his goods being sold, and Lobelia was among the buyers. In T.A. 3001 Bilbo left Bag End to Frodo. When Frodo sold Bag End in T.A. 3018, Lobelia and Lotho bought it.\n\nWhen the ruffians ruled the Shire, Lobelia was an old woman. She went at their leader with her umbrella, and they shut her in the Lockholes.\n\nShe was freed after the Scouring and went to live with her Bracegirdle kin. She left Bag End to Frodo and her money to help homeless hobbits. She died in the spring of T.A. 3020.",
-  "film": "Lobelia appears in The Fellowship of the Ring, played by Elizabeth Moody. She is shown as a grasping relative who tries to take spoons from Bag End.",
+  "book": "Lobelia was born a Bracegirdle. She was the wife of Otho Sackville-Baggins and the mother of Lotho. She and Otho long hoped to inherit Bag End from their cousin Bilbo.\n\nIn T.A. 2941 Bilbo came home from his journey to find his goods being sold, and Lobelia was among the buyers. In T.A. 3001 Bilbo left Bag End to Frodo. When Frodo sold Bag End in T.A. 3018, Lobelia bought it.\n\nWhen the ruffians ruled the Shire, Lobelia was an old woman. She went at their leader with her umbrella, and they shut her in the Lockholes.\n\nShe was freed after the Scouring and went to live with her Bracegirdle kin. She left Bag End to Frodo and her money to help homeless hobbits. She died in the spring of T.A. 3020.",
+  "film": "Lobelia appears in the Extended Edition of The Fellowship of the Ring, played by Elizabeth Moody. She tries to take silver spoons from Bag End, and Frodo takes them back.",
   "series": "",
   "facts": {
    "Race": "Hobbit",
@@ -241,7 +260,15 @@
    "The Lord of the Rings, Book I",
    "The Lord of the Rings, Book VI"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Lobelia",
+    "https://www.encyclopedia-of-arda.com/l/lobeliasackvillebaggins.html",
+    "https://tolkiengateway.net/wiki/Otho_Sackville-Baggins"
+   ]
+  }
  },
  {
   "id": "person:lotho-sackville-baggins",
@@ -284,7 +311,13 @@
   "sources": [
    "The Lord of the Rings, Book VI"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Lotho_Sackville-Baggins"
+   ]
+  }
  },
  {
   "id": "person:farmer-maggot",
@@ -325,7 +358,13 @@
   "sources": [
    "The Lord of the Rings, Book I"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Farmer_Maggot"
+   ]
+  }
  },
  {
   "id": "person:drogo-baggins",
@@ -364,7 +403,14 @@
   "sources": [
    "The Lord of the Rings, Prologue and Appendix B"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Drogo_Baggins",
+    "https://tolkiengateway.net/wiki/Primula_Brandybuck"
+   ]
+  }
  },
  {
   "id": "person:primula-brandybuck",
@@ -406,7 +452,13 @@
   "sources": [
    "The Lord of the Rings, Prologue and Appendix B"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Primula_Brandybuck"
+   ]
+  }
  },
  {
   "id": "person:paladin-took",
@@ -451,7 +503,13 @@
    "The Lord of the Rings, Prologue",
    "The Lord of the Rings, Book VI"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Paladin_Took_II"
+   ]
+  }
  },
  {
   "id": "person:saradoc-brandybuck",
@@ -496,7 +554,14 @@
    "The Lord of the Rings, Prologue",
    "The Lord of the Rings, Book I"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Saradoc_Brandybuck",
+    "https://tolkiengateway.net/wiki/Primula_Brandybuck"
+   ]
+  }
  },
  {
   "id": "person:elanor-gamgee",
@@ -546,7 +611,13 @@
    "The Lord of the Rings, Appendix B",
    "The Lord of the Rings, Prologue"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Elanor_Gamgee"
+   ]
+  }
  },
  {
   "id": "person:ted-sandyman",
@@ -585,7 +656,13 @@
    "The Lord of the Rings, Book I",
    "The Lord of the Rings, Book VI"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Ted_Sandyman"
+   ]
+  }
  },
  {
   "id": "person:will-whitfoot",
@@ -597,7 +674,7 @@
    "Flourdumpling"
   ],
   "blurb": "Will Whitfoot was Mayor of Michel Delving and was shut in the Lockholes by the ruffians in T.A. 3019.",
-  "book": "Will Whitfoot was the Mayor of Michel Delving. The Mayor was the chief officer of the Shire and ran the Shirriffs and the Post.\n\nWhen Lotho's ruffians took control, Will marched to Bag End to protest. They seized him and put him in the Lockholes at Michel Delving. He grew thin there.\n\nHe was freed after the Battle of Bywater. Frodo acted as Deputy Mayor while Will recovered, and then Will took up the office again.",
+  "book": "Will Whitfoot was the Mayor of Michel Delving. The Mayor was the chief officer of the Shire and ran the Shirriffs and the Post.\n\nWhen Lotho's ruffians took control, Will set out for Bag End to protest, but they seized him on the way and put him in the Lockholes at Michel Delving. He grew thin there.\n\nHe was freed after the Battle of Bywater. Frodo acted as Deputy Mayor while Will recovered, and then Will took up the office again.",
   "film": "",
   "series": "",
   "facts": {
@@ -627,7 +704,13 @@
   "sources": [
    "The Lord of the Rings, Book VI"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Will_Whitfoot"
+   ]
+  }
  },
  {
   "id": "person:bandobras-took",
@@ -664,7 +747,13 @@
    "The Hobbit, Chapter 1",
    "The Lord of the Rings, Prologue"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Bandobras_Took"
+   ]
+  }
  },
  {
   "id": "person:gerontius-took",
@@ -676,7 +765,7 @@
    "Old Took"
   ],
   "blurb": "Gerontius Took, called the Old Took, was Thain of the Shire, grandfather of Bilbo, who died in T.A. 2920 aged 130.",
-  "book": "Gerontius Took was the Thain of the Shire and head of the Took family. He became known as the Old Took because he lived so long.\n\nHe died in T.A. 2920 at the age of 130. He was the father of Belladonna Took and so the grandfather of Bilbo Baggins.\n\nThe Took family was thought a little odd by other hobbits. They were said to have adventurous blood, and some Tooks went on journeys.\n\nGandalf the Grey was a friend of the Old Took, and he used to bring fireworks for the Took parties.",
+  "book": "Gerontius Took was the Thain of the Shire and head of the Took family. He became known as the Old Took, and he lived to a great age.\n\nHe died in T.A. 2920 at the age of 130. He was the father of Belladonna Took and so the grandfather of Bilbo Baggins.\n\nThe Took family was thought a little odd by other hobbits. They were said to have adventurous blood, and some Tooks went on journeys.\n\nGandalf the Grey was a friend of the Old Took, and he used to bring fireworks for the Took parties.",
   "film": "",
   "series": "",
   "facts": {
@@ -710,7 +799,15 @@
    "The Hobbit, Chapter 1",
    "The Lord of the Rings, Prologue"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Gerontius_Took",
+    "https://tolkiengateway.net/wiki/Old_Took",
+    "https://www.encyclopedia-of-arda.com/g/gerontiustook.html"
+   ]
+  }
  },
  {
   "id": "person:belladonna-took",
@@ -746,7 +843,13 @@
    "The Hobbit, Chapter 1",
    "The Lord of the Rings, Prologue"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Belladonna_Took"
+   ]
+  }
  },
  {
   "id": "person:nob",
@@ -755,7 +858,7 @@
   "kind": "Hobbit servant at the Prancing Pony",
   "aka": [],
   "blurb": "Nob was a hobbit servant at the Prancing Pony in Bree who worked for Barliman Butterbur in T.A. 3018.",
-  "book": "Nob was a hobbit who worked at the Prancing Pony inn in Bree. He served under the landlord Barliman Butterbur, who often shouted for him.\n\nHe helped look after Frodo's party when they stayed at the inn in T.A. 3018. On that night Nob found Merry lying dazed in the street after a Black Rider had passed, and brought him back.\n\nHe does not play a large part in the story.",
+  "book": "Nob was a hobbit who worked at the Prancing Pony inn in Bree. He served under the landlord Barliman Butterbur, who often shouted for him.\n\nHe helped look after Frodo's party when they stayed at the inn in T.A. 3018. On that night Nob found Merry lying dazed on the road near Bill Ferny's house after a Black Rider had passed, and brought him back.\n\nHe does not play a large part in the story.",
   "film": "",
   "series": "",
   "facts": {
@@ -778,7 +881,13 @@
   "sources": [
    "The Lord of the Rings, Book I"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Nob"
+   ]
+  }
  },
  {
   "id": "person:barliman-butterbur",
@@ -822,7 +931,13 @@
    "The Lord of the Rings, Book I",
    "The Lord of the Rings, Book VI"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Barliman_Butterbur"
+   ]
+  }
  },
  {
   "id": "person:bill-ferny",
@@ -859,7 +974,14 @@
    "The Lord of the Rings, Book I",
    "The Lord of the Rings, Book VI"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Bill_Ferny",
+    "https://tolkiengateway.net/wiki/Squint-eyed_southerner"
+   ]
+  }
  },
  {
   "id": "person:harry-goatleaf",
@@ -871,7 +993,7 @@
    "Harry"
   ],
   "blurb": "Harry Goatleaf was the gatekeeper of the West-gate of Bree and a friend of Bill Ferny.",
-  "book": "Harry Goatleaf was a Man of Bree who kept the West-gate. In T.A. 3018 he was surly to travellers who came at night.\n\nHe let Frodo's party into Bree only after questioning them through the gate. The hobbits found him suspicious.\n\nHe was a friend of Bill Ferny, and he went to Ferny's house after the hobbits passed. The books do not make his end plain.",
+  "book": "Harry Goatleaf was a Man of Bree who kept the West-gate. In T.A. 3018 he was surly to travellers who came at night.\n\nHe let Frodo's party into Bree only after questioning them through the gate. The hobbits found him suspicious.\n\nHe was a friend of Bill Ferny and later sided with the ruffians. The books do not make his end plain.",
   "film": "An unnamed Bree gatekeeper appears in The Fellowship of the Ring, played by Martyn Sanderson.",
   "series": "",
   "facts": {
@@ -895,7 +1017,13 @@
    "The Lord of the Rings, Book I",
    "The Lord of the Rings, Book VI"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Harry_Goatleaf"
+   ]
+  }
  },
  {
   "id": "person:tom-bombadil",
@@ -953,7 +1081,13 @@
    "The Lord of the Rings, Book I",
    "The Lord of the Rings, Book II"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Tom_Bombadil"
+   ]
+  }
  },
  {
   "id": "person:goldberry",
@@ -1030,7 +1164,13 @@
   "sources": [
    "The Lord of the Rings, Book I"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Old_Man_Willow"
+   ]
+  }
  },
  {
   "id": "person:fatty-lumpkin",
@@ -1040,8 +1180,8 @@
   "aka": [
    "Fatty"
   ],
-  "blurb": "Fatty Lumpkin was the fat, wise pony of Tom Bombadil, who lived at his house near the Old Forest.",
-  "book": "Fatty Lumpkin was the pony of Tom Bombadil. He was fat and sleek, and Tom was fond of him.\n\nHe lived at Tom's house near the Old Forest. After Tom saved the hobbits from the Barrow-wight, he brought back their runaway ponies and rode Fatty Lumpkin. Tom then guided the hobbits to the edge of his land near the East Road.",
+  "blurb": "Fatty Lumpkin was the fat pony of Tom Bombadil, who lived at his house near the Old Forest.",
+  "book": "Fatty Lumpkin was the pony of Tom Bombadil. He was plumper than the hobbits' ponies, which gave him his name, and he often roamed free on the Barrow-downs.\n\nHe lived at Tom's house near the Old Forest. After Tom saved the hobbits from the Barrow-wight, he brought back their runaway ponies and rode Fatty Lumpkin. Tom then guided the hobbits to the edge of his land near the East Road.",
   "film": "",
   "series": "",
   "facts": {
@@ -1071,6 +1211,13 @@
   "sources": [
    "The Lord of the Rings, Book I"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Fatty_Lumpkin",
+    "https://encyclopedia-of-arda.com/f/fattylumpkin.html"
+   ]
+  }
  }
 ]

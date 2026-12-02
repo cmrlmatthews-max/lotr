@@ -49,7 +49,13 @@
    "The Lord of the Rings, Book II",
    "The Lord of the Rings, Appendix A"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Durin_I"
+   ]
+  }
  },
  {
   "id": "person:durin-vi",
@@ -138,7 +144,13 @@
    "The Lord of the Rings, Appendix A",
    "The Hobbit"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Thr%C3%A1in_I"
+   ]
+  }
  },
  {
   "id": "person:narvi",
@@ -253,7 +265,13 @@
    "The Lord of the Rings, Book II",
    "Unfinished Tales"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Telchar"
+   ]
+  }
  },
  {
   "id": "person:mim",
@@ -302,7 +320,13 @@
    "The Silmarillion",
    "Unfinished Tales"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/M%C3%AEm"
+   ]
+  }
  },
  {
   "id": "person:ibun",
@@ -344,7 +368,13 @@
    "The Silmarillion",
    "Unfinished Tales"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/M%C3%AEm"
+   ]
+  }
  },
  {
   "id": "person:khim",
@@ -382,7 +412,13 @@
    "The Silmarillion",
    "Unfinished Tales"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Kh%C3%AEm"
+   ]
+  }
  },
  {
   "id": "person:smaug",
@@ -534,7 +570,13 @@
   "sources": [
    "The Hobbit"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/William_Huggins"
+   ]
+  }
  },
  {
   "id": "person:tom-the-troll",
@@ -784,7 +826,14 @@
   "sources": [
    "The Hobbit"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Ro%C3%A4c",
+    "https://tolkiengateway.net/wiki/The_Gathering_of_the_Clouds"
+   ]
+  }
  },
  {
   "id": "person:gwaihir",
@@ -849,7 +898,13 @@
   "sources": [
    "The Lord of the Rings, Books II, III and VI"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Gwaihir"
+   ]
+  }
  },
  {
   "id": "person:landroval",
@@ -895,7 +950,13 @@
   "sources": [
    "The Lord of the Rings, Book VI"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Landroval"
+   ]
+  }
  },
  {
   "id": "person:meneldor",
@@ -935,7 +996,13 @@
   "sources": [
    "The Lord of the Rings, Book VI"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Meneldor"
+   ]
+  }
  },
  {
   "id": "person:huan",
@@ -1076,7 +1143,13 @@
   "sources": [
    "The Silmarillion"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Draugluin"
+   ]
+  }
  },
  {
   "id": "person:thuringwethil",
@@ -1115,6 +1188,12 @@
   "sources": [
    "The Silmarillion"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Thuringwethil"
+   ]
+  }
  }
 ]

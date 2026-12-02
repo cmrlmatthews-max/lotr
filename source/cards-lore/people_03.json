@@ -209,7 +209,13 @@
   "sources": [
    "The Lord of the Rings, Book V"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Bergil"
+   ]
+  }
  },
  {
   "id": "person:imrahil",
@@ -334,7 +340,13 @@
   "sources": [
    "The Lord of the Rings, Book V"
   ],
-  "confidence": "low"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Húrin_of_the_Keys"
+   ]
+  }
  },
  {
   "id": "person:mablung-of-ithilien",
@@ -374,7 +386,13 @@
   "sources": [
    "The Lord of the Rings, Book IV"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Mablung_of_Ithilien"
+   ]
+  }
  },
  {
   "id": "person:damrod",
@@ -414,7 +432,13 @@
   "sources": [
    "The Lord of the Rings, Book IV"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Damrod"
+   ]
+  }
  },
  {
   "id": "person:forlong",
@@ -456,7 +480,13 @@
   "sources": [
    "The Lord of the Rings, Book V"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Forlong"
+   ]
+  }
  },
  {
   "id": "person:angbor",
@@ -496,7 +526,13 @@
   "sources": [
    "The Lord of the Rings, Book V"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Angbor"
+   ]
+  }
  },
  {
   "id": "person:ecthelion-ii",
@@ -612,7 +648,13 @@
    "The Lord of the Rings, Appendix A",
    "Unfinished Tales"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Cirion"
+   ]
+  }
  },
  {
   "id": "person:earnur",
@@ -623,7 +665,7 @@
    "Last King of Gondor"
   ],
   "blurb": "Eärnur was the last King of Gondor. He rode to Minas Morgul to answer the Witch-king's challenge and was never seen again.",
-  "book": "Eärnur was the son of Eärnil II and the last king of Gondor. He was a bold warrior who loved arms more than counsel.\n\nAfter Angmar overran Arthedain in T.A. 1974, he led a fleet from Gondor to Lindon. He commanded the cavalry at the Battle of Fornost. When the Witch-king rode against him, Eärnur's horse bolted, and the Witch-king escaped.\n\nEärnur became king in T.A. 2043. The Witch-king then challenged him to single combat. Mardil held him back the first time. In T.A. 2050 a second challenge came, and Eärnur rode to Minas Morgul with a few knights. He was never seen again and left no heir.\n\nHis Steward Mardil took charge, and the line of Ruling Stewards began.",
+  "book": "Eärnur was the son of Eärnil II and the last king of Gondor. He was a bold warrior who loved arms more than counsel.\n\nAfter Angmar overran Arthedain in T.A. 1974, he led a fleet from Gondor to Lindon. He commanded the cavalry at the Battle of Fornost. Eärnur rode at the Witch-king, but his horse swerved in terror and bore him away. Then Glorfindel came, and the Witch-king fled into the dark.\n\nEärnur became king in T.A. 2043. The Witch-king then challenged him to single combat. Mardil held him back the first time. In T.A. 2050 a second challenge came, and Eärnur rode to Minas Morgul with a few knights. He was never seen again and left no heir.\n\nHis Steward Mardil took charge, and the line of Ruling Stewards began.",
   "film": "Eärnur does not appear in the films.",
   "series": "",
   "facts": {
@@ -665,7 +707,13 @@
   "sources": [
    "The Lord of the Rings, Appendix A"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Earnur"
+   ]
+  }
  },
  {
   "id": "person:earnil-ii",
@@ -711,7 +759,13 @@
   "sources": [
    "The Lord of the Rings, Appendix A"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Eärnil_II"
+   ]
+  }
  },
  {
   "id": "person:castamir",
@@ -756,7 +810,13 @@
   "sources": [
    "The Lord of the Rings, Appendix A"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Castamir"
+   ]
+  }
  },
  {
   "id": "person:telumehtar",
@@ -796,7 +856,13 @@
   "sources": [
    "The Lord of the Rings, Appendix A"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Umbardacil"
+   ]
+  }
  },
  {
   "id": "person:witch-king",
@@ -903,7 +969,13 @@
   "sources": [
    "The Lord of the Rings, Book V"
   ],
-  "confidence": "low"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Gothmog_(Lieutenant_of_Morgul)"
+   ]
+  }
  },
  {
   "id": "person:mouth-of-sauron",
@@ -1163,7 +1235,13 @@
    "The Lord of the Rings, Appendix A",
    "Unfinished Tales"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Elendur"
+   ]
+  }
  },
  {
   "id": "person:valandil",
@@ -1205,7 +1283,14 @@
   "sources": [
    "The Lord of the Rings, Appendix A"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Valandil",
+    "https://encyclopedia-of-arda.com/v/valandil.html"
+   ]
+  }
  },
  {
   "id": "person:meneldil",
@@ -1240,6 +1325,12 @@
   "sources": [
    "The Lord of the Rings, Appendix A"
   ],
-  "confidence": "low"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Meneldil"
+   ]
+  }
  }
 ]

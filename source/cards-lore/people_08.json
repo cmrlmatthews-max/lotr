@@ -531,7 +531,13 @@
   "sources": [
    "The Silmarillion"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Caranthir"
+   ]
+  }
  },
  {
   "id": "person:fingon",
@@ -1153,7 +1159,7 @@
    "Voronwë son of Aranwë"
   ],
   "blurb": "Voronwë was a mariner of Gondolin who survived shipwreck and led Tuor through the mountains to the Hidden City.",
-  "book": "Voronwë was an Elf of Gondolin, the son of Aranwë. Turgon sent him with other mariners to seek Valinor. A storm wrecked their ships, and Voronwë alone survived.\n\nUlmo's power brought him ashore in Nevrast, near Vinyamar. There he met Tuor and became his guide.\n\nHe led Tuor east from Nevrast through a hard winter. They passed Eithel Ivrin and came at last through the hidden gate to Gondolin.",
+  "book": "Voronwë was an Elf of Gondolin, the son of Aranwë. Turgon sent him with other mariners to seek Valinor. A storm wrecked his ship, and Voronwë alone survived.\n\nUlmo's power brought him ashore in Nevrast, near Vinyamar. There he met Tuor and became his guide.\n\nHe led Tuor east from Nevrast through a hard winter. They passed Eithel Ivrin and came at last through the hidden gate to Gondolin.",
   "film": "",
   "series": "",
   "facts": {
@@ -1195,7 +1201,13 @@
    "Unfinished Tales",
    "The Silmarillion"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Voronw%C3%AB_of_Gondolin"
+   ]
+  }
  },
  {
   "id": "person:ulfang",
@@ -1230,7 +1242,13 @@
   "sources": [
    "The Silmarillion"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Ulfang"
+   ]
+  }
  },
  {
   "id": "person:uldor",
@@ -1266,7 +1284,13 @@
   "sources": [
    "The Silmarillion"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Uldor"
+   ]
+  }
  },
  {
   "id": "person:gothmog-lord-of-balrogs",
@@ -1367,7 +1391,13 @@
   "sources": [
    "The Silmarillion"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Ungoliant"
+   ]
+  }
  },
  {
   "id": "person:glaurung",

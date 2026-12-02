@@ -43,3 +43,21 @@ Text sizes did change (see below). Control edges and the focus ring are not text
 - Inline text links in prose (About, API key note) stay under 44 px high, as the rule allows for inline links.
 - Stage markers on a dense journey can sit closer than 44 px, so their hit areas overlap there. The stage list in the card and the previous and next buttons are the alternative.
 - Not testable here (from the audit): real iPhone Safari (safe-area insets, Home Screen mode, `gesturestart`, text pinch, keyboard), real network load time of the 24 MB file, VoiceOver and TalkBack, exact contrast of text over the parchment texture and the 3D map, real two-finger gestures, tap targets of every map label, offline use of the installed app.
+
+## Pass of 2 December 2026: new modes and layers
+
+This pass added five modules and closed three Low items of the list above. Each module is its own file and gets one context object (`MOD` in `app.js`). A module never reaches into `app.js`.
+
+- **Hooks.** `hooks = { land, clear, frame, draw, card, escape, key }` in `app.js`. A module adds a function to a list. `land` runs after a sheet change, `clear` before the old sheet goes, `frame` each animation frame (return `true` to ask for a redraw), `draw` after the labels, `card` when a card renders, `escape` and `key` for the keyboard.
+- **Bar modes.** The journey bar (`#jbar`) now has one child for each mode, marked `data-m` (`journey`, `tl`, `tour`). `openMode`, `closeMode`, `suspendMode`, and `resumeMode` show one of them at a time. Fix 1 (bar position) and `--jbh` apply to every mode. On an upright phone the bar hides while a card is open and comes back when the card closes.
+- **Dialogs.** `MOD.dialog(name, element, focus)` gives a module dialog the same focus, `inert`, and Escape layers as About (fix 5). The family trees use it.
+- **Timeline** (`timeline.js`): slider with `aria-valuetext` (the date), live region for the day and its events, keys as in the About text, `?tl=<day>` in the address. With reduced motion the day changes in steps and the camera does not follow.
+- **Read-along** (`tour.js`): numbered stop markers reuse the stage marker style and its 44 px hit area. The last stop is saved in `me-explorer.tour`.
+- **Family trees** (`trees.js`): drag, wheel, and pinch inside the dialog only; every box with a card is a button with a name; `?tree=<id>` in the address.
+- **3D landmarks** (`models.js`) and **atmosphere** (`fx.js`): each has a checkbox in Layers. The choice is saved (`me-explorer.models`, `me-explorer.fx`); `?models=0` and `?fx=0` turn them off for one visit. The models and the effects use unlit materials, as the rest of the map does. With reduced motion the effects are a still picture. A phone gets fewer smoke puffs, no cloud shadows, and at most 15 frames each second for the effects.
+- **Low item 13, type scale: done.** Ten size tokens in `:root` (`--fs-xs` 12 px to `--fs-icon` 32 px) replace the 155 literal font sizes. The 12 px floor of fix 2 is now the smallest token.
+- **Low item 15: done.** The search field shows the short word "Search" below 380 px. The first view of an upright phone or tablet is closer, so the map fills the screen and the wood shows less. An upright tablet (700 to 899 px wide) gets a card and a mode bar of at most 680 px in the middle of the screen, and a menu 380 px wide, not the full width of the phone layout.
+- **Low item 17: done.** The menu has **All places of this sheet**: every place by kind, main places first. The list fills when it opens for the first time on a sheet.
+- **Card footer.** A card that passed the fact check of December 2026 shows one line with its reference pages (`.checked`).
+
+Still open after this pass: the `!important` cleanup of item 13 (10 remain), the rest of item 16, and the tests on real devices that the list above names. The new modes were tested in simulated browsers only.

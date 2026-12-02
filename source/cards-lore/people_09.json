@@ -189,7 +189,13 @@
    "The Silmarillion",
    "Unfinished Tales"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Beleg"
+   ]
+  }
  },
  {
   "id": "person:mablung-of-doriath",
@@ -249,7 +255,13 @@
    "The Silmarillion",
    "Unfinished Tales"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Mablung"
+   ]
+  }
  },
  {
   "id": "person:daeron",
@@ -286,7 +298,13 @@
    "The Silmarillion",
    "The Lord of the Rings, Appendix E"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Daeron"
+   ]
+  }
  },
  {
   "id": "person:dior",
@@ -503,7 +521,13 @@
   "sources": [
    "The Silmarillion"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/B%C3%ABor_the_Old"
+   ]
+  }
  },
  {
   "id": "person:barahir",
@@ -686,7 +710,13 @@
   "sources": [
    "The Silmarillion"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Gorlim"
+   ]
+  }
  },
  {
   "id": "person:hador",
@@ -774,7 +804,13 @@
   "sources": [
    "The Silmarillion"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Galdor_(Lord_of_Dor-l%C3%B3min)"
+   ]
+  }
  },
  {
   "id": "person:hurin",
@@ -908,7 +944,13 @@
   "sources": [
    "The Silmarillion"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Huor"
+   ]
+  }
  },
  {
   "id": "person:morwen",
@@ -963,7 +1005,13 @@
    "The Silmarillion",
    "Unfinished Tales"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Morwen"
+   ]
+  }
  },
  {
   "id": "person:rian",
@@ -1008,7 +1056,13 @@
   "sources": [
    "The Silmarillion"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/R%C3%ADan"
+   ]
+  }
  },
  {
   "id": "person:turin",
@@ -1292,7 +1346,13 @@
   "sources": [
    "The Silmarillion"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Haleth"
+   ]
+  }
  },
  {
   "id": "person:brandir",
@@ -1335,7 +1395,13 @@
    "The Silmarillion",
    "Unfinished Tales"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Brandir"
+   ]
+  }
  },
  {
   "id": "person:sador",
@@ -1369,7 +1435,14 @@
   "sources": [
    "Unfinished Tales"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Sador",
+    "https://tolkiengateway.net/wiki/The_Return_of_T%C3%BArin_to_Dor-l%C3%B3min"
+   ]
+  }
  },
  {
   "id": "person:aerin",
@@ -1402,7 +1475,14 @@
   "sources": [
    "Unfinished Tales"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Aerin",
+    "https://tolkiengateway.net/wiki/Brodda"
+   ]
+  }
  },
  {
   "id": "person:androg",
@@ -1439,7 +1519,13 @@
   "sources": [
    "Unfinished Tales"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Andr%C3%B3g"
+   ]
+  }
  },
  {
   "id": "person:brodda",
@@ -1473,7 +1559,13 @@
   "sources": [
    "Unfinished Tales"
   ],
-  "confidence": "low"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Brodda"
+   ]
+  }
  },
  {
   "id": "person:lorgan",
@@ -1506,6 +1598,12 @@
   "sources": [
    "The Silmarillion"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Lorgan"
+   ]
+  }
  }
 ]
