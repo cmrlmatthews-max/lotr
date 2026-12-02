@@ -80,7 +80,15 @@
     "note": "In the midst of the land stands the Meneltarma, whose flat summit is hallowed to Eru Ilúvatar. The people keep it holy, and no building stands on it.",
     "film": ""
    }
-  ]
+  ],
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Númenor",
+    "https://tolkiengateway.net/wiki/Elros",
+    "https://tolkiengateway.net/wiki/Arandor"
+   ]
+  }
  },
  {
   "id": "journey:three-prayers",
@@ -163,7 +171,14 @@
     "note": "On the open summit, with no roof and no altar, the King speaks the prayer to Eru. The people keep silence, and no other voice is heard.",
     "film": ""
    }
-  ]
+  ],
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Three_Prayers",
+    "https://tolkiengateway.net/wiki/Meneltarma"
+   ]
+  }
  },
  {
   "id": "journey:aldarion-and-erendis",
@@ -172,7 +187,7 @@
   "source": "Unfinished Tales, 'Aldarion and Erendis'",
   "dates": "S.A. ninth and tenth centuries",
   "blurb": "The tale of the mariner prince, his proud wife and their daughter, divided between the sea and the sheep-lands.",
-  "book": "Tar-Aldarion, son of King Tar-Meneldur, loved the sea. He founded the Guild of Venturers, sailed from Rómenna to Middle-earth and raised the Calmindon on Tol Uinen. Erendis, a lady of the west of the island, loved trees and the land. She was betrothed to Aldarion, and after long delays they married in Armenelos. Their daughter was Ancalimë. Aldarion built a white house for Erendis in Emerië. When his voyages kept him away too long, she left Armenelos and withdrew there with Ancalimë. Aldarion came home, found her gone and rode to Emerië, but she turned him away. Their quarrel was never healed. Ancalimë later stayed for a time in the household of Hallatan of Hyarastorni. She became the first Ruling Queen of Númenor, as Tar-Ancalimë. The map places several stages by judgment.",
+  "book": "Tar-Aldarion, son of King Tar-Meneldur, loved the sea. He founded the Guild of Venturers, sailed from Rómenna to Middle-earth and raised the Calmindon on Tol Uinen. Erendis, a lady of the west of the island, loved trees and the land. She was betrothed to Aldarion, and after long delays they married in Armenelos. Their daughter was Ancalimë. Aldarion built a white house for Erendis in Emerië. When his voyages kept him away too long, she left Armenelos and withdrew there with Ancalimë, whom she raised. Aldarion came home, found her gone and rode to Emerië, but she turned him away. Their quarrel was never healed. When Aldarion became King, a summons came from the court, and Erendis let Ancalimë go to Armenelos. Later Ancalimë withdrew to a land near Emerië, on the borders of Hallatan's country of Hyarastorni. She became the first Ruling Queen of Númenor, as Tar-Ancalimë. The map places several stages by judgment.",
   "film": "",
   "sources": [
    "Unfinished Tales, 'Aldarion and Erendis'"
@@ -253,10 +268,18 @@
     },
     "title": "Ancalimë at Hyarastorni",
     "date": "",
-    "note": "Grown weary of her mother's house, Ancalimë goes to the household of Hallatan at Hyarastorni. The map places this site by judgment, near Emerië.",
+    "note": "As a young woman, Ancalimë withdraws to a land near Emerië, on the borders of Hallatan's country of Hyarastorni. She lives among the shepherds there. The map places this site by judgment.",
     "film": ""
    }
-  ]
+  ],
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Aldarion_and_Erendis",
+    "https://tolkiengateway.net/wiki/Tar-Ancalimë",
+    "https://tolkiengateway.net/wiki/Ancalime"
+   ]
+  }
  },
  {
   "id": "journey:last-days-of-numenor",
@@ -314,7 +337,7 @@
     },
     "title": "The Faithful at Rómenna",
     "date": "",
-    "note": "Elendil and his sons gather the Faithful at Rómenna with the seedling of Nimloth and the Seeing-stones. Amandil has already sailed west alone.",
+    "note": "Elendil and his sons gather the Faithful at Rómenna with the seedling of Nimloth and the Seeing-stones. Amandil has already sailed west in a small ship with three servants, and he is never seen again.",
     "film": ""
    },
    {
@@ -350,6 +373,14 @@
     "note": "A great wind drives Elendil's nine ships east across the sea toward Middle-earth. The Faithful survive, and they later found the Realms in Exile.",
     "film": ""
    }
-  ]
+  ],
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Amandil",
+    "https://tolkiengateway.net/wiki/Second_Age_3310",
+    "https://tolkiengateway.net/wiki/Second_Age_3319"
+   ]
+  }
  }
 ]

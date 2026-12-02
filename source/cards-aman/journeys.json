@@ -195,21 +195,29 @@
     "note": "Melkor and Ungoliant cross the Helcaraxë into Middle-earth. Later, in the north of Middle-earth, Ungoliant demands the Silmarils, and the Balrogs of Melkor drive her away.",
     "film": ""
    }
-  ]
+  ],
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Ungoliant",
+    "https://tolkiengateway.net/wiki/Darkening_of_Valinor",
+    "https://tolkiengateway.net/wiki/Helcarax%C3%AB"
+   ]
+  }
  },
  {
   "id": "journey:flight-of-the-noldor",
   "title": "The Flight of the Noldor",
   "travellers": "Fëanor and his sons; Fingolfin, Finarfin and their hosts",
   "source": "The Silmarillion",
-  "dates": "Years of the Trees (Valian Year 1495-97 in the Annals of Aman)",
+  "dates": "Years of the Trees (Valian Year 1495-1500 in the Annals of Aman)",
   "blurb": "The Noldor left Valinor to hunt Morgoth, killed Teleri at Alqualondë and crossed the sea or the Ice to Middle-earth.",
   "book": "After Finwë died and the Silmarils were stolen, Fëanor stirred the Noldor to leave Aman. In Tirion he and his sons swore an Oath of vengeance. Fingolfin and Finarfin were reluctant, but they followed in a second host. They came down the Calacirya to the coast. At Alqualondë, Fëanor's followers killed many Teleri and took their ships. This was the first Kinslaying. The host went north along the coast. In Araman a dark figure, perhaps Mandos himself, spoke the Doom of the Noldor, which doomed them to sorrow. Finarfin and many of his people turned back, but the others went on. Fëanor sailed with the ships to Middle-earth and left Fingolfin behind. Fingolfin then led his host over the Helcaraxë, the Grinding Ice, and many perished. The books do not give the exact route along the coast.",
   "film": "",
   "sources": [
    "The Silmarillion, Quenta Silmarillion, chapter 9"
   ],
-  "confidence": "medium",
+  "confidence": "high",
   "stages": [
    {
     "at": {
@@ -288,7 +296,15 @@
     "note": "Fingolfin leads his host over the Grinding Ice to Middle-earth. Many are lost on the way, among them Elenwë, the wife of Turgon.",
     "film": ""
    }
-  ]
+  ],
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Flight_of_the_Noldor",
+    "https://tolkiengateway.net/wiki/Doom_of_Mandos",
+    "https://tolkiengateway.net/wiki/Helcarax%C3%AB"
+   ]
+  }
  },
  {
   "id": "journey:voyage-of-earendil",
@@ -392,6 +408,14 @@
     "note": "Eönwë summons Eärendil to Valmar. He speaks for Elves and Men, and the Valar grant his plea. Later Vingilot is hallowed and set in the sky, and the Silmaril shines on it as a star.",
     "film": ""
    }
-  ]
+  ],
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Falathar",
+    "https://tolkiengateway.net/wiki/E%C3%A4rendil",
+    "https://tolkiengateway.net/wiki/Of_the_Voyage_of_E%C3%A4rendil_and_the_War_of_Wrath"
+   ]
+  }
  }
 ]

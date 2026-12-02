@@ -24,7 +24,13 @@
   "sources": [
    "The Silmarillion, ch. 3 and 4"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Ered_Engrin"
+   ]
+  }
  },
  {
   "id": "MT02",
@@ -82,7 +88,13 @@
   "sources": [
    "The Silmarillion, ch. 13 and 14"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Ered_Lómin"
+   ]
+  }
  },
  {
   "id": "MT04",
@@ -136,7 +148,13 @@
   "sources": [
    "The Silmarillion, ch. 14"
   ],
-  "confidence": "low"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Mountains_of_Mithrim"
+   ]
+  }
  },
  {
   "id": "MT07",
@@ -164,7 +182,13 @@
    "The Silmarillion, ch. 15 and 23",
    "Unfinished Tales"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Mount_Taras"
+   ]
+  }
  },
  {
   "id": "MT08",
@@ -223,7 +247,13 @@
   "sources": [
    "The Silmarillion, ch. 14 and 19"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Ered_Gorgoroth"
+   ]
+  }
  },
  {
   "id": "MT11",
@@ -449,7 +479,13 @@
   "sources": [
    "The Silmarillion, ch. 14"
   ],
-  "confidence": "low"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Ramdal"
+   ]
+  }
  },
  {
   "id": "HI06",
@@ -478,7 +514,13 @@
    "The Silmarillion, ch. 21",
    "The Children of Húrin"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Amon_Ethir"
+   ]
+  }
  },
  {
   "id": "CR01",
@@ -505,7 +547,13 @@
    "The Silmarillion, chs. 18 and 19",
    "Unfinished Tales"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Crissaegrim"
+   ]
+  }
  },
  {
   "id": "LA01",
@@ -533,7 +581,14 @@
   "sources": [
    "The Silmarillion, ch. 13"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Lake_Mithrim",
+    "https://tolkiengateway.net/wiki/Mithrim"
+   ]
+  }
  },
  {
   "id": "LA02",
@@ -541,7 +596,7 @@
   "kind": "Dark lake beneath Mount Rerir",
   "tier": 3,
   "blurb": "A deep dark lake below Mount Rerir, near the home of Caranthir.",
-  "book": "Lake Helevorn is a deep, dark lake that lies below Mount Rerir in the north of the Blue Mountains. Its water is black as glass.\n\nCaranthir, the third son of Fëanor, lived on its shore. His people lived in Thargelion and guarded the passes against enemies from the north.\n\nThe lake was lost when Beleriand sank.",
+  "book": "Lake Helevorn is a deep, dark lake that lies below Mount Rerir in the north of the Blue Mountains. Its water is black as glass.\n\nCaranthir, the fourth son of Fëanor, lived on its shore. His people lived in Thargelion and guarded the passes against enemies from the north.\n\nThe lake was lost when Beleriand sank.",
   "film": "",
   "series": "",
   "names": {
@@ -560,7 +615,13 @@
   "sources": [
    "The Silmarillion, ch. 14"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Helevorn"
+   ]
+  }
  },
  {
   "id": "LA03",
@@ -587,7 +648,13 @@
   "sources": [
    "The Silmarillion, ch. 18 and 19"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Tarn_Aeluin"
+   ]
+  }
  },
  {
   "id": "LA04",
@@ -614,7 +681,13 @@
   "sources": [
    "The Silmarillion, ch. 14 and 20"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Eithel_Ivrin"
+   ]
+  }
  },
  {
   "id": "LA05",
@@ -640,7 +713,14 @@
   "sources": [
    "The Silmarillion, ch. 14"
   ],
-  "confidence": "low"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Linaewen",
+    "https://tolkiengateway.net/wiki/Nevrast"
+   ]
+  }
  },
  {
   "id": "LA06",
@@ -667,7 +747,13 @@
   "sources": [
    "The Silmarillion, ch. 14"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Aelin-uial"
+   ]
+  }
  },
  {
   "id": "FO01",
@@ -725,7 +811,13 @@
   "sources": [
    "The Silmarillion, ch. 14 and 22"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Region"
+   ]
+  }
  },
  {
   "id": "FO03",
@@ -752,7 +844,13 @@
   "sources": [
    "The Silmarillion, ch. 14"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Nivrim"
+   ]
+  }
  },
  {
   "id": "FO04",
@@ -810,7 +908,14 @@
   "sources": [
    "The Silmarillion, chs. 4, 16 and 22"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Nan_Elmoth",
+    "https://tolkiengateway.net/wiki/Celon"
+   ]
+  }
  },
  {
   "id": "FO06",
@@ -836,7 +941,13 @@
   "sources": [
    "The Silmarillion, ch. 14"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Taur-im-Duinath"
+   ]
+  }
  },
  {
   "id": "FO07",
@@ -863,7 +974,13 @@
   "sources": [
    "The Silmarillion, ch. 24"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Nimbrethil"
+   ]
+  }
  },
  {
   "id": "FO08",
@@ -922,7 +1039,13 @@
   "sources": [
    "The Silmarillion, ch. 14 and 23"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Nan-tathren"
+   ]
+  }
  },
  {
   "id": "SW01",
@@ -950,7 +1073,13 @@
   "sources": [
    "The Silmarillion, ch. 20"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Fen_of_Serech"
+   ]
+  }
  },
  {
   "id": "SW04",
@@ -976,6 +1105,12 @@
   "sources": [
    "The Silmarillion, ch. 14"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Lisgardh"
+   ]
+  }
  }
 ]

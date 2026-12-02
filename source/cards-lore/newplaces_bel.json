@@ -29,7 +29,13 @@
    "The Silmarillion, Of Túrin Turambar",
    "Unfinished Tales, Narn i Hîn Húrin"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Amon_Darthir"
+   ]
+  }
  },
  {
   "id": "b:NP002",
@@ -64,7 +70,13 @@
    "The Silmarillion, Of Túrin Turambar",
    "Unfinished Tales, Narn i Hîn Húrin"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Nen_Lalaith"
+   ]
+  }
  },
  {
   "id": "b:NP003",
@@ -98,7 +110,13 @@
    "The Silmarillion, Of Tuor and his Coming to Gondolin",
    "Unfinished Tales, Of Tuor and his Coming to Gondolin"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Annon-in-Gelydh"
+   ]
+  }
  },
  {
   "id": "b:NP004",
@@ -129,7 +147,13 @@
    "The Silmarillion, Of Tuor and his Coming to Gondolin",
    "Unfinished Tales, Of Tuor and his Coming to Gondolin"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Caves_of_Androth"
+   ]
+  }
  },
  {
   "id": "b:NP005",
@@ -161,7 +185,13 @@
    "The Silmarillion, Of Tuor and his Coming to Gondolin",
    "Unfinished Tales, Of Tuor and his Coming to Gondolin"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Dry_River"
+   ]
+  }
  },
  {
   "id": "b:NP006",
@@ -192,7 +222,13 @@
   "sources": [
    "The Silmarillion, Of the Ruin of Beleriand and the Fall of Fingolfin"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Fingolfin"
+   ]
+  }
  },
  {
   "id": "b:NP007",
@@ -204,7 +240,7 @@
   "y": 780.0,
   "kind": "Cairn of the lord of the Golden Flower",
   "blurb": "A cairn stood beside Cirith Thoronath over Glorfindel, who died fighting a Balrog during the escape from Gondolin.",
-  "book": "Glorfindel was a lord of Gondolin. In the fall of the city he helped the refugees of Tuor and Idril to escape over the mountains.\n\nAt Cirith Thoronath, the Cleft of the Eagles, a Balrog attacked the company. Glorfindel fought it on a narrow ledge. Both fell from the height.\n\nThorondor brought up his body from the abyss. The refugees buried him in a mound of stones beside the pass, and green turf later grew on it. They then passed on toward the Sirion.",
+  "book": "Glorfindel was a lord of Gondolin. In the fall of the city he helped the refugees of Tuor and Idril to escape over the mountains.\n\nAt Cirith Thoronath, the Cleft of the Eagles, a Balrog attacked the company. Glorfindel fought it on a high pinnacle of rock. Both fell from the height.\n\nThorondor brought up his body from the abyss. The refugees buried him in a mound of stones beside the pass, and green turf later grew on it. They then passed on toward the Sirion.",
   "film": "",
   "series": "",
   "facts": {
@@ -223,7 +259,13 @@
   "sources": [
    "The Silmarillion, Of the Fall of Gondolin"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Glorfindel_of_Gondolin"
+   ]
+  }
  },
  {
   "id": "b:NP008",
@@ -255,7 +297,13 @@
    "The Silmarillion, Of Túrin Turambar",
    "Unfinished Tales, Narn i Hîn Húrin"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Cabed-en-Aras"
+   ]
+  }
  },
  {
   "id": "b:NP009",
@@ -285,7 +333,13 @@
   "sources": [
    "The Silmarillion, Of Túrin Turambar"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Celebros"
+   ]
+  }
  },
  {
   "id": "b:NP010",
@@ -319,7 +373,13 @@
    "The Silmarillion, Of the Coming of Men into the West",
    "Unfinished Tales"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Haudh-en-Arwen"
+   ]
+  }
  },
  {
   "id": "b:NP011",
@@ -350,7 +410,13 @@
   "sources": [
    "The Silmarillion, Of Beren and Lúthien"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Hírilorn"
+   ]
+  }
  },
  {
   "id": "b:NP012",
@@ -362,7 +428,7 @@
   "y": 696.0,
   "kind": "Magic fence around Doriath",
   "blurb": "The Girdle of Melian was an unseen wall of enchantment that kept enemies out of Doriath.",
-  "book": "Melian was a Maia and the queen of Doriath. She wove a magic round Neldoreth and Region. This was the Girdle of Melian.\n\nNo creature could pass it against the will of Melian or Thingol. It kept Morgoth and his servants away from Doriath for many years.\n\nThe Girdle failed after Thingol was killed and Melian left Middle-earth. The Dwarves then sacked Menegroth.",
+  "book": "Melian was a Maia and the queen of Doriath. She wove a magic round Neldoreth and Region. This was the Girdle of Melian.\n\nNo creature could pass it against the will of Melian or Thingol. Beren passed it by a doom greater than her power, and later the wolf Carcharoth broke in. It kept Morgoth and his servants away from Doriath for many years.\n\nThe Girdle failed after Thingol was killed and Melian left Middle-earth. The Dwarves then sacked Menegroth.",
   "film": "",
   "series": "",
   "facts": {
@@ -382,7 +448,14 @@
    "The Silmarillion, Of Thingol and Melian",
    "The Silmarillion, Of the Ruin of Doriath"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Girdle_of_Melian",
+    "https://tolkiengateway.net/wiki/Thingol"
+   ]
+  }
  },
  {
   "id": "b:NP013",
@@ -410,7 +483,13 @@
   "sources": [
    "The Silmarillion, Of Beleriand and its Realms"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Little_Gelion"
+   ]
+  }
  },
  {
   "id": "b:NP014",
@@ -440,7 +519,13 @@
   "sources": [
    "The Silmarillion, Of Beleriand and its Realms"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Greater_Gelion"
+   ]
+  }
  },
  {
   "id": "b:NP015",
@@ -476,7 +561,13 @@
   "sources": [
    "The Silmarillion, Of Beren and Lúthien"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Dor_Firn-i-Guinar"
+   ]
+  }
  },
  {
   "id": "b:NP016",
@@ -510,6 +601,12 @@
   "sources": [
    "The Silmarillion, Of Túrin Turambar"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Dor-Cúarthol"
+   ]
+  }
  }
 ]

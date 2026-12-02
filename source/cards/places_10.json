@@ -521,8 +521,8 @@
   "title": "Old Forest Road",
   "kind": "Dwarf road to Mirkwood",
   "tier": 2,
-  "blurb": "The old Dwarf road across the Misty Mountains and Anduin toward Mirkwood and Erebor.",
-  "book": "The Old Forest Road is an ancient road that crosses the Misty Mountains, descends to the Anduin, and enters Mirkwood on its way to the Lonely Mountain. Unfinished Tales calls it the Dwarf-road.\n\nGandalf tells Thorin's company that goblins now use it. He says its eastern end is overgrown and runs into marshes. They take the Elf-path instead.",
+  "blurb": "The old Dwarf road from the Misty Mountains across the Anduin and through Mirkwood.",
+  "book": "The Old Forest Road is an ancient Dwarf road. A road from the pass over the Misty Mountains leads down to it at the Anduin. It then runs east through Mirkwood. Unfinished Tales calls it the Dwarf-road. Later writings take it on to the Iron Hills.\n\nBeorn warns Thorin's company that goblins now often use the way to it. He has heard that its eastern end is overgrown and runs into marshes. They take the Elf-path instead.",
   "film": "",
   "series": "",
   "facts": {
@@ -540,7 +540,13 @@
    "The Hobbit",
    "Unfinished Tales"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Old_Forest_Road"
+   ]
+  }
  },
  {
   "id": "RD034",
@@ -548,7 +554,7 @@
   "kind": "Lane in the Shire",
   "tier": 3,
   "blurb": "A small lane near Hobbiton in the Shire.",
-  "book": "This name comes from the map data set. I do not have a confirmed book source for it.",
+  "book": "South Lane is a short lane in the Westfarthing of the Shire. It runs south from the Bywater Road to the Cotton farm. In T.A. 3019 Sam suggests a stand there, but Merry refuses.",
   "film": "",
   "series": "",
   "facts": {
@@ -560,9 +566,15 @@
    "TO016"
   ],
   "sources": [
-   "The Lord of the Rings, The Fellowship of the Ring, Book I"
+   "The Lord of the Rings, The Return of the King, Book VI"
   ],
-  "confidence": "low"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/South_Lane"
+   ]
+  }
  },
  {
   "id": "RD019",
@@ -570,13 +582,13 @@
   "kind": "Lane up Hobbiton Hill",
   "tier": 3,
   "blurb": "The lane climbing Hobbiton Hill toward Bag End.",
-  "book": "This name comes from the map data set. I do not have a confirmed book source for it. It marks the lane that climbs the Hill to Bag End.",
+  "book": "Hill Road is a road in Hobbiton in the Shire. It climbs over Hobbiton Hill, past Bag End, and leads on to Overhill. On the evening of 23 September T.A. 3018, Frodo waits partway down it for Gandalf and overhears a stranger asking for him.",
   "film": "",
   "series": "",
   "facts": {
    "Realm": "The Shire",
    "People": "Hobbits",
-   "Leads to": "Bag End"
+   "Leads to": "Overhill"
   },
   "related": [
    "BU030",
@@ -586,15 +598,21 @@
   "sources": [
    "The Lord of the Rings, The Fellowship of the Ring, Book I"
   ],
-  "confidence": "low"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Hill_Road"
+   ]
+  }
  },
  {
   "id": "RD020",
   "title": "Hobbiton Road",
   "kind": "Road in Hobbiton",
   "tier": 3,
-  "blurb": "The section of the Bywater Road that passes through Hobbiton.",
-  "book": "This name comes from the map data set. I do not have a confirmed book source for it.",
+  "blurb": "The road that runs from Bywater through Hobbiton in the Shire.",
+  "book": "Hobbiton Road is a road of the Shire. It begins near Bywater and passes through Hobbiton. Trees line it until the Scouring of the Shire, when Sharkey's men replace them with houses.",
   "film": "",
   "series": "",
   "facts": {
@@ -607,9 +625,15 @@
    "TO016"
   ],
   "sources": [
-   "The Lord of the Rings, The Fellowship of the Ring, Book I"
+   "The Lord of the Rings, The Return of the King, Book VI"
   ],
-  "confidence": "low"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Hobbiton_Road"
+   ]
+  }
  },
  {
   "id": "RD045",
@@ -633,7 +657,13 @@
   "sources": [
    "The Lord of the Rings, The Two Towers, Book III"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Deeping-road"
+   ]
+  }
  },
  {
   "id": "RD030",
@@ -684,15 +714,21 @@
   "sources": [
    "The Lord of the Rings, The Return of the King, Book V"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Lampwrights%27_Street"
+   ]
+  }
  },
  {
   "id": "RD028",
   "title": "Old South Road",
   "kind": "Road of Eriador",
   "tier": 3,
-  "blurb": "The old name for the North-South Road south of Bree.",
-  "book": "The Old South Road is another name for the North-South Road where it runs south of the Greenway and toward Enedwaith. Few travel it in the Third Age, since the road is in disrepair.",
+  "blurb": "The southern part of the North-South Road, running from Tharbad into Enedwaith.",
+  "book": "The Old South Road is the southern stretch of the great North-South Road. It continues the Greenway beyond Tharbad into Enedwaith and on toward Gondor. Travel grows scarce in the Third Age, and the road is nearly lost by the end of the age.",
   "film": "",
   "series": "",
   "facts": {
@@ -708,7 +744,13 @@
   "sources": [
    "The Lord of the Rings, Appendix A"
   ],
-  "confidence": "low"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Old_South_Road"
+   ]
+  }
  },
  {
   "id": "RD031",
@@ -758,7 +800,13 @@
   "sources": [
    "The Lord of the Rings, The Return of the King, Book V"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Stair_of_the_Hold"
+   ]
+  }
  },
  {
   "id": "RD040",
@@ -783,7 +831,13 @@
   "sources": [
    "The Lord of the Rings, The Two Towers, Book IV"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Straight_Stair"
+   ]
+  }
  },
  {
   "id": "RD043",
@@ -808,7 +862,13 @@
   "sources": [
    "The Lord of the Rings, The Two Towers, Book IV"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Winding_Stair"
+   ]
+  }
  },
  {
   "id": "RD041",
@@ -816,7 +876,7 @@
   "kind": "Passage through the mountain",
   "tier": 3,
   "blurb": "The passage under the Tower of Cirith Ungol, used by the orcs.",
-  "book": "The Under-way is the tunnel from Shelob's lair to the under-gate of the Tower of Cirith Ungol. The Orcs carry Frodo through it into the tower and shut its stone door against Sam. Sam must go round over the pass and enter by the main gate.",
+  "book": "The Under-way is a side passage from Shelob's lair to the Undergate of the Tower of Cirith Ungol. The Orcs carry Frodo through it into the tower. Sam climbs over the stone in the passage, but the Orcs shut the brazen gate. He hurls himself against it and falls senseless. He later takes the main route over the pass.",
   "film": "",
   "series": "",
   "facts": {
@@ -833,7 +893,13 @@
    "The Two Towers, Book IV",
    "The Return of the King, Book VI"
   ],
-  "confidence": "low"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Under-way"
+   ]
+  }
  },
  {
   "id": "RD048",
@@ -841,7 +907,7 @@
   "kind": "Road in Mordor",
   "tier": 3,
   "blurb": "A road running south from the Morannon toward the Cross-roads.",
-  "book": "The Southward Road leaves the Black Gate and runs south through Ithilien, below the Ephel Dúath. It joins the lands of Mordor to the Cross-roads and the way to Harad. I do not have a confirmed book source for the name.",
+  "book": "The Southward Road leaves the Black Gate and runs south through Ithilien, between the Ephel Dúath and the Anduin. It is an old, straight road that crosses streams on stone bridges. It leads to the Cross-roads of the Fallen King. The Two Towers names it.",
   "film": "",
   "series": "",
   "facts": {
@@ -857,6 +923,12 @@
   "sources": [
    "The Lord of the Rings, The Two Towers, Book IV"
   ],
-  "confidence": "low"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Southward_Road"
+   ]
+  }
  }
 ]

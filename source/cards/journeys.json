@@ -645,7 +645,7 @@
     },
     "title": "Parth Galen",
     "date": "26 February 3019",
-    "note": "Aragorn, Legolas and Gimli find the camp empty and the boats gone. They decide to follow the orcs who carried off Merry and Pippin.",
+    "note": "Aragorn finds Boromir dying, and Legolas and Gimli join him soon after. They send Boromir over Rauros in a funeral boat. Seeing that Frodo and Sam have gone east, they choose to follow the orcs who took Merry and Pippin.",
     "film": ""
    },
    {
@@ -832,7 +832,7 @@
     },
     "title": "Minas Tirith",
     "date": "",
-    "note": "Aragorn enters the city and heals the wounded in the Houses of Healing. He declines to be crowned until the war is over.",
+    "note": "Aragorn will not enter the city as king and camps outside the walls. At nightfall he comes to the Houses of Healing and heals Faramir, Éowyn and Merry.",
     "film": ""
    },
    {
@@ -862,7 +862,15 @@
    "The Lord of the Rings, Books III, V and VI",
    "The Lord of the Rings, Appendix B (The Tale of Years)"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/The_Riders_of_Rohan",
+    "https://tolkiengateway.net/wiki/The_White_Rider",
+    "https://tolkiengateway.net/wiki/Battle_of_the_Hornburg"
+   ]
+  }
  },
  {
   "id": "journey:merry-pippin",
@@ -1055,7 +1063,15 @@
    "The Lord of the Rings, Books III and V",
    "The Lord of the Rings, Appendix B (The Tale of Years)"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/The_Muster_of_Rohan",
+    "https://tolkiengateway.net/wiki/The_Ride_of_the_Rohirrim",
+    "https://tolkiengateway.net/wiki/The_Battle_of_the_Pelennor_Fields"
+   ]
+  }
  },
  {
   "id": "journey:gandalf",
@@ -1174,7 +1190,7 @@
     },
     "title": "Doors of Durin",
     "date": "",
-    "note": "Gandalf solves the riddle on the doors and opens the way into Moria, finding the password after much trying.",
+    "note": "Gandalf tries many spells on the doors without success. Merry's remark helps him grasp the riddle, and Gandalf speaks the Elvish word for friend. The doors open and the company enters Moria.",
     "film": ""
    },
    {
@@ -1303,7 +1319,15 @@
    "The Lord of the Rings, Books I-VI",
    "The Lord of the Rings, Appendix B (The Tale of Years)"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/The_Ring_Goes_South",
+    "https://tolkiengateway.net/wiki/A_Journey_in_the_Dark",
+    "https://tolkiengateway.net/wiki/The_Siege_of_Gondor"
+   ]
+  }
  },
  {
   "id": "journey:rohirrim",
@@ -1419,7 +1443,15 @@
    "The Lord of the Rings, Book V (Chapters 3 and 5)",
    "The Lord of the Rings, Appendix B (The Tale of Years)"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/The_Muster_of_Rohan",
+    "https://tolkiengateway.net/wiki/Stonewain_Valley",
+    "https://tolkiengateway.net/wiki/Grey_Wood"
+   ]
+  }
  },
  {
   "id": "journey:nazgul",
@@ -1568,7 +1600,14 @@
    "The Lord of the Rings, Book I (Chapters 3-12) and Book II, Chapter 1",
    "The Lord of the Rings, Appendix B (The Tale of Years)"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Sarn_Ford",
+    "https://tolkiengateway.net/wiki/Weathertop"
+   ]
+  }
  },
  {
   "id": "journey:boromir",
@@ -1662,7 +1701,13 @@
    "The Lord of the Rings, Book II, Chapter 2 (The Council of Elrond)",
    "The Lord of the Rings, Appendix B (The Tale of Years)"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Boromir"
+   ]
+  }
  },
  {
   "id": "journey:return",
@@ -1844,6 +1889,13 @@
    "The Lord of the Rings, Book VI, Chapters 6-9",
    "The Lord of the Rings, Appendix B (The Tale of Years)"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Many_Partings",
+    "https://tolkiengateway.net/wiki/Homeward_Bound"
+   ]
+  }
  }
 ]

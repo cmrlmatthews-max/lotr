@@ -31,7 +31,14 @@
   ],
   "confidence": "medium",
   "film": "",
-  "series": ""
+  "series": "",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Valmar",
+    "https://tolkiengateway.net/wiki/Mahanaxar"
+   ]
+  }
  },
  {
   "id": "TO02",
@@ -95,7 +102,13 @@
   ],
   "confidence": "medium",
   "film": "",
-  "series": ""
+  "series": "",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Mindon_Eldaliéva"
+   ]
+  }
  },
  {
   "id": "HA01",
@@ -157,7 +170,13 @@
   ],
   "confidence": "medium",
   "film": "",
-  "series": ""
+  "series": "",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Avallónë"
+   ]
+  }
  },
  {
   "id": "FT01",
@@ -219,7 +238,13 @@
   ],
   "confidence": "medium",
   "film": "",
-  "series": ""
+  "series": "",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Ilmarin"
+   ]
+  }
  },
  {
   "id": "BU03",
@@ -250,7 +275,13 @@
   ],
   "confidence": "medium",
   "film": "",
-  "series": ""
+  "series": "",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Halls_of_Mandos"
+   ]
+  }
  },
  {
   "id": "BU04",
@@ -275,7 +306,13 @@
   ],
   "confidence": "medium",
   "film": "",
-  "series": ""
+  "series": "",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Halls_of_Nienna"
+   ]
+  }
  },
  {
   "id": "BU05",
@@ -283,7 +320,7 @@
   "kind": "Dwelling of Aulë",
   "tier": 3,
   "blurb": "The Mansions of Aulë are the halls of the Smith of the Valar in Valinor.",
-  "book": "The Mansions of Aulë are the dwelling of Aulë the Smith in Valinor. His spouse is Yavanna. Aulë was a friend of the Noldor and taught them many crafts. The books do not give the place of his halls, so the position on this map is approximate.",
+  "book": "The Mansions of Aulë are the dwelling of Aulë the Smith in Valinor. His spouse is Yavanna. Aulë was a friend of the Noldor and taught them many crafts. Tolkien's writings place the halls in central Valinor but give no exact position, so the place on this map is approximate.",
   "facts": {
    "Region": "Valinor",
    "Lord": "Aulë",
@@ -297,9 +334,15 @@
   "sources": [
    "The Silmarillion, Valaquenta"
   ],
-  "confidence": "low",
+  "confidence": "medium",
   "film": "",
-  "series": ""
+  "series": "",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Mansions_of_Aulë"
+   ]
+  }
  },
  {
   "id": "DO01",
@@ -324,7 +367,13 @@
   ],
   "confidence": "medium",
   "film": "",
-  "series": ""
+  "series": "",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Mahanaxar"
+   ]
+  }
  },
  {
   "id": "BU06",
@@ -353,7 +402,13 @@
   ],
   "confidence": "medium",
   "film": "",
-  "series": ""
+  "series": "",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Mahanaxar"
+   ]
+  }
  },
  {
   "id": "VA01",
@@ -447,6 +502,12 @@
   ],
   "confidence": "medium",
   "film": "",
-  "series": ""
+  "series": "",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Enchanted_Isles"
+   ]
+  }
  }
 ]

@@ -154,7 +154,13 @@
   "sources": [
    "Unfinished Tales, 'Aldarion and Erendis'"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Tol_Uinen"
+   ]
+  }
  },
  {
   "id": "BU03",
@@ -183,7 +189,13 @@
   "sources": [
    "Unfinished Tales, 'Aldarion and Erendis'"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Calmindon"
+   ]
+  }
  },
  {
   "id": "BA01",
@@ -271,7 +283,13 @@
   "sources": [
    "Unfinished Tales, 'The Line of Elros'"
   ],
-  "confidence": "low"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Andúnië"
+   ]
+  }
  },
  {
   "id": "BA02",
@@ -385,7 +403,13 @@
    "Unfinished Tales, 'A Description of the Island of Númenor'",
    "The Silmarillion, Akallabêth"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://www.encyclopedia-of-arda.com/e/eldalonde.html"
+   ]
+  }
  },
  {
   "id": "BA04",
@@ -441,7 +465,13 @@
   "sources": [
    "Unfinished Tales, 'A Description of the Island of Númenor'"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Ondosto"
+   ]
+  }
  },
  {
   "id": "BU06",
@@ -470,7 +500,13 @@
    "Unfinished Tales, 'A Description of the Island of Númenor'",
    "Unfinished Tales, 'Aldarion and Erendis'"
   ],
-  "confidence": "low"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Tar-Meneldur"
+   ]
+  }
  },
  {
   "id": "TO03",
@@ -495,7 +531,13 @@
   "sources": [
    "Unfinished Tales, 'A Description of the Island of Númenor'"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Nindamos"
+   ]
+  }
  },
  {
   "id": "VA01",
@@ -555,7 +597,13 @@
    "The Silmarillion, Akallabêth",
    "Unfinished Tales, 'A Description of the Island of Númenor'"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Noirinan"
+   ]
+  }
  },
  {
   "id": "BU07",

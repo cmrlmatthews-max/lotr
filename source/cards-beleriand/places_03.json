@@ -59,7 +59,13 @@
    "The Silmarillion, ch. 14 'Of Beleriand and its Realms'",
    "The Silmarillion, ch. 21 'Of Túrin Turambar'"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Narog"
+   ]
+  }
  },
  {
   "id": "RI03",
@@ -90,7 +96,13 @@
    "The Silmarillion, ch. 21 'Of Túrin Turambar'",
    "The Silmarillion, ch. 14 'Of Beleriand and its Realms'"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://encyclopedia-of-arda.com/t/teiglin.html"
+   ]
+  }
  },
  {
   "id": "RI04",
@@ -121,7 +133,13 @@
    "The Silmarillion, ch. 14 'Of Beleriand and its Realms'",
    "The Silmarillion, ch. 10 'Of the Sindar'"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Esgalduin"
+   ]
+  }
  },
  {
   "id": "RI05",
@@ -149,7 +167,13 @@
   "sources": [
    "The Silmarillion, ch. 14 'Of Beleriand and its Realms'"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Aros"
+   ]
+  }
  },
  {
   "id": "RI06",
@@ -157,7 +181,7 @@
   "kind": "River from Himring to the Aros",
   "tier": 2,
   "blurb": "A river that flows from the hills of Himring, past Nan Elmoth, to join the Aros.",
-  "book": "The Celon rises in the hills around Himring, the stronghold of Maedhros. It flows south-west across East Beleriand and passes the dark wood of Nan Elmoth on the way. It then joins the Aros on the eastern edge of Doriath.\n\nNan Elmoth stands east of the Celon. Thingol first meets Melian in that wood, and they fall into a long enchantment. Many years later Eöl the Dark Elf makes his home there, and his son Maeglin is born in it.\n\nIt is lost beneath the sea at the end of the First Age.",
+  "book": "The Celon rises in the hills around Himring, the stronghold of Maedhros. It flows south-west across East Beleriand and passes the dark wood of Nan Elmoth on the way. It then joins the Aros at the bend by the south-eastern corner of Doriath.\n\nNan Elmoth stands east of the Celon. Thingol first meets Melian in that wood, and they fall into a long enchantment. Many years later Eöl the Dark Elf makes his home there, and his son Maeglin is born in it.\n\nIt is lost beneath the sea at the end of the First Age.",
   "film": "",
   "series": "",
   "names": {
@@ -178,7 +202,14 @@
    "The Silmarillion, ch. 14 'Of Beleriand and its Realms'",
    "The Silmarillion, ch. 16 'Of Maeglin'"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Celon",
+    "https://tolkiengateway.net/wiki/Aros"
+   ]
+  }
  },
  {
   "id": "RI07",
@@ -204,7 +235,13 @@
   "sources": [
    "The Silmarillion, ch. 14 'Of Beleriand and its Realms'"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Mindeb"
+   ]
+  }
  },
  {
   "id": "RI08",
@@ -236,7 +273,13 @@
    "The Silmarillion, ch. 14 'Of Beleriand and its Realms'",
    "The Silmarillion, ch. 22 'Of the Ruin of Doriath'"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Gelion"
+   ]
+  }
  },
  {
   "id": "RI09",
@@ -244,7 +287,7 @@
   "kind": "First river of Ossiriand",
   "tier": 2,
   "blurb": "The northernmost of the six streams that run from the Blue Mountains into the Gelion.",
-  "book": "The Ascar is the northernmost of the six rivers that flow down from the Blue Mountains into the Gelion. It forms the northern edge of Ossiriand. The name means rushing, which suits its swift fall from the mountains.\n\nThe Dwarves of Nogrod cross it on their way home after they kill Thingol. Beren and the Green-elves fall on them at Sarn Athrad. Beren keeps only the Nauglamír, and the rest of the gold is cast into the Ascar. From then on the river is called Rathlóriel, the Goldenbed.\n\nOther accounts of this tale differ in small details. The river sinks with the rest of Ossiriand at the end of the First Age.",
+  "book": "The Ascar is the northernmost of the six rivers that flow down from the Blue Mountains into the Gelion. It forms the northern edge of Ossiriand. The name means rushing, which suits its swift fall from the mountains.\n\nThe Dwarves of Nogrod take the road beside it on their way home after they kill Thingol. Beren and the Green-elves fall on them at Sarn Athrad, the ford over the Gelion. Beren keeps only the Nauglamír, and the rest of the gold is cast into the Ascar. From then on the river is called Rathlóriel, the Goldenbed.\n\nOther accounts of this tale differ in small details. The river sinks with the rest of Ossiriand at the end of the First Age.",
   "film": "",
   "series": "",
   "names": {
@@ -266,7 +309,14 @@
    "The Silmarillion, ch. 14 'Of Beleriand and its Realms'",
    "The Silmarillion, ch. 22 'Of the Ruin of Doriath'"
   ],
-  "confidence": "low"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Ascar",
+    "https://tolkiengateway.net/wiki/Gelion"
+   ]
+  }
  },
  {
   "id": "RI10",
@@ -292,7 +342,13 @@
   "sources": [
    "The Silmarillion, ch. 14 'Of Beleriand and its Realms'"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Thalos"
+   ]
+  }
  },
  {
   "id": "RI11",
@@ -318,7 +374,13 @@
   "sources": [
    "The Silmarillion, ch. 14 'Of Beleriand and its Realms'"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Legolin"
+   ]
+  }
  },
  {
   "id": "RI12",
@@ -344,7 +406,13 @@
   "sources": [
    "The Silmarillion, ch. 14 'Of Beleriand and its Realms'"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Brilthor"
+   ]
+  }
  },
  {
   "id": "RI13",
@@ -370,7 +438,13 @@
   "sources": [
    "The Silmarillion, ch. 14 'Of Beleriand and its Realms'"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Duilwen"
+   ]
+  }
  },
  {
   "id": "RI14",
@@ -398,14 +472,20 @@
    "The Silmarillion, ch. 14 'Of Beleriand and its Realms'",
    "The Silmarillion, ch. 19 'Of Beren and Lúthien'"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Adurant"
+   ]
+  }
  },
  {
   "id": "RI15",
   "title": "Ginglith",
   "kind": "Tributary of the Narog",
   "tier": 2,
-  "blurb": "A stream that joins the Narog just north of Nargothrond.",
+  "blurb": "A stream that joins the Narog some way north of Nargothrond.",
   "book": "The Ginglith is a short river that runs into the Narog above Nargothrond. The field of Tumhalad lies between the Ginglith and the Narog. There the army of Nargothrond meets the host of Morgoth.\n\nThe army of Orodreth, with Gwindor beside the king, is beaten there by orcs and the dragon Glaurung. Orodreth is killed, and Gwindor dies of his wounds in Túrin's arms. Nargothrond lies open after the battle and is soon sacked.\n\nThe river is drowned with the rest of Beleriand at the end of the First Age.",
   "film": "",
   "series": "",
@@ -425,7 +505,13 @@
   "sources": [
    "The Silmarillion, ch. 21 'Of Túrin Turambar'"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Ginglith"
+   ]
+  }
  },
  {
   "id": "RI16",
@@ -451,7 +537,13 @@
   "sources": [
    "The Silmarillion, ch. 14 'Of Beleriand and its Realms'"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Ringwil"
+   ]
+  }
  },
  {
   "id": "RI17",
@@ -476,7 +568,13 @@
   "sources": [
    "The Silmarillion, ch. 14 'Of Beleriand and its Realms'"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Brithon"
+   ]
+  }
  },
  {
   "id": "RI18",
@@ -501,7 +599,13 @@
   "sources": [
    "The Silmarillion, ch. 14 'Of Beleriand and its Realms'"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Nenning"
+   ]
+  }
  },
  {
   "id": "RI19",
@@ -529,7 +633,13 @@
   "sources": [
    "The Silmarillion, ch. 19 'Of Beren and Lúthien'"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Rivil"
+   ]
+  }
  },
  {
   "id": "RD01",
@@ -557,7 +667,13 @@
    "The Silmarillion, ch. 10 'Of the Sindar'",
    "The Silmarillion, ch. 22 'Of the Ruin of Doriath'"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Dwarf-road"
+   ]
+  }
  },
  {
   "id": "RD02",
@@ -584,6 +700,12 @@
   "sources": [
    "The Silmarillion, ch. 21 'Of Túrin Turambar'"
   ],
-  "confidence": "low"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Old_South_Road_(Beleriand)"
+   ]
+  }
  }
 ]

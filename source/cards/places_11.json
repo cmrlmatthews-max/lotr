@@ -103,7 +103,13 @@
    "The Lord of the Rings, Appendix A",
    "The Lord of the Rings map"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Carnen"
+   ]
+  }
  },
  {
   "id": "RI061",
@@ -174,7 +180,13 @@
   "sources": [
    "The Lord of the Rings, Book V"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Ciril"
+   ]
+  }
  },
  {
   "id": "RI022",
@@ -197,7 +209,13 @@
   "sources": [
    "The Hobbit"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Enchanted_River"
+   ]
+  }
  },
  {
   "id": "RI023",
@@ -220,15 +238,21 @@
   "sources": [
    "The Lord of the Rings, Book V"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Erui"
+   ]
+  }
  },
  {
   "id": "RI029",
   "title": "Gilrain",
   "kind": "River of Gondor",
   "tier": 3,
-  "blurb": "A river of western Lebennin in Gondor with its mouth at Linhir.",
-  "book": "The Gilrain flows from the White Mountains toward the sea. Linhir stands near its mouth. There Aragorn and the Dead drive off the men of Umbar and Harad who are fighting the folk of Lamedon. The Gilrain and the Serni meet just before the sea.",
+  "blurb": "A river of Gondor from the White Mountains to the sea, with the town of Linhir on its banks.",
+  "book": "The Gilrain flows from the White Mountains toward the sea. Linhir stands on it, below the point where it meets the Serni. There Aragorn and the Dead drive off the men of Umbar and Harad who are fighting the folk of Lamedon. The Gilrain then runs about twenty miles to the sea.",
   "film": "",
   "series": "",
   "facts": {
@@ -242,7 +266,13 @@
   "sources": [
    "The Lord of the Rings, Book V"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Gilrain"
+   ]
+  }
  },
  {
   "id": "RI032",
@@ -267,7 +297,13 @@
    "Unfinished Tales",
    "The Lord of the Rings, Appendix A"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Glanduin"
+   ]
+  }
  },
  {
   "id": "RI035",
@@ -289,7 +325,13 @@
   "sources": [
    "Unfinished Tales"
   ],
-  "confidence": "low"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Greylin"
+   ]
+  }
  },
  {
   "id": "RI038",
@@ -325,11 +367,11 @@
   "kind": "River of southern Gondor",
   "tier": 3,
   "blurb": "The South Water, a river on the far southern edge of Gondor.",
-  "book": "The Harnen lies in Harondor, the southern region between Gondor and Harad. It is the southern border of Gondor's lands. The name means South Water in Elvish.",
+  "book": "The Harnen is a river on the far south of Gondor's old lands. It forms the southern border of Harondor, the region between the Poros and the Harnen. The name means South Water in Sindarin.",
   "film": "",
   "series": "",
   "facts": {
-   "Realm": "Harondor",
+   "Realm": "Southern border of Harondor",
    "Meaning": "South Water",
    "Mouth": "The sea"
   },
@@ -339,7 +381,14 @@
   "sources": [
    "The Lord of the Rings, Appendix A"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Harnen",
+    "https://tolkiengateway.net/wiki/Harondor"
+   ]
+  }
  },
  {
   "id": "RI040",
@@ -365,15 +414,21 @@
    "The Hobbit",
    "The Lord of the Rings, Appendix A"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Hoarwell"
+   ]
+  }
  },
  {
   "id": "RI042",
   "title": "Langwell",
   "kind": "River of Wilderland",
   "tier": 3,
-  "blurb": "A northern stream from the Grey Mountains that joins the Greylin to form the Anduin.",
-  "book": "The Langwell is a stream in the north of Wilderland. It meets the Greylin, and together they form the Anduin. It is named in Unfinished Tales.",
+  "blurb": "A northern river from the Misty Mountains that joins the Greylin to form the Anduin.",
+  "book": "The Langwell is a river in the north of Wilderland. It flows east from the Misty Mountains, south-east of Mount Gundabad. It meets the Greylin, and together they form the Anduin. It is named in Unfinished Tales.",
   "film": "",
   "series": "",
   "facts": {
@@ -387,7 +442,13 @@
   "sources": [
    "Unfinished Tales"
   ],
-  "confidence": "low"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Langwell"
+   ]
+  }
  },
  {
   "id": "RI043",
@@ -410,7 +471,13 @@
    "Unfinished Tales",
    "The Lord of the Rings, Appendix A"
   ],
-  "confidence": "low"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Lefnui"
+   ]
+  }
  },
  {
   "id": "RI045",
@@ -443,7 +510,7 @@
   "kind": "River near Fangorn",
   "tier": 3,
   "blurb": "A river that flows from the Misty Mountains past Fangorn into the Anduin.",
-  "book": "The Limlight flows east from Fangorn Forest to the Anduin. It marks the northern border of Rohan. Celeborn names it when he describes the river journey to the Fellowship.",
+  "book": "The Limlight is a river that runs east through the north of Fangorn Forest into the Anduin. It was the old northern border of Gondor and later of Rohan. The Fellowship floats past its mouth on the Great River in February T.A. 3019.",
   "film": "",
   "series": "",
   "facts": {
@@ -457,9 +524,15 @@
   ],
   "sources": [
    "The Fellowship of the Ring, Book II",
-   "The Lord of the Rings, Appendix A"
+   "Unfinished Tales"
   ],
-  "confidence": "low"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://www.tolkiengateway.net/wiki/Limlight"
+   ]
+  }
  },
  {
   "id": "RI052",
@@ -467,7 +540,7 @@
   "kind": "River of the Blue Mountains",
   "tier": 3,
   "blurb": "A small tributary of the Lune in the Blue Mountains.",
-  "book": "The Little Lune is a minor river in the northern Ered Luin. It joins the Lune. It is marked on maps of the west, and it is named in no story scene.",
+  "book": "The Little Lune is a minor river that rises on the eastern side of the northern Ered Luin. It flows east and joins the Lune. Late writings make it the northern border of Lindon, with Dwarf lands to its north. No story scene names it.",
   "film": "",
   "series": "",
   "facts": {
@@ -478,9 +551,16 @@
    "RI045"
   ],
   "sources": [
-   "The Lord of the Rings map"
+   "The Lord of the Rings map",
+   "The History of Middle-earth, The Peoples of Middle-earth"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Little_Lune"
+   ]
+  }
  },
  {
   "id": "RI056",
@@ -503,7 +583,13 @@
   "sources": [
    "The Lord of the Rings, Book IV"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Morgulduin"
+   ]
+  }
  },
  {
   "id": "RI057",
@@ -511,7 +597,7 @@
   "kind": "River of Gondor",
   "tier": 2,
   "blurb": "The Blackroot, a river from the Paths of the Dead that flows through Gondor to the sea.",
-  "book": "The Morthond, or Blackroot, rises in the White Mountains near the Paths of the Dead. It flows south through the Blackroot Vale to the sea near Dol Amroth. The hill of Erech lies near its headwaters.\n\nAragorn's company passes by it with the Dead after leaving the Stone of Erech. The folk of the Blackroot Vale follow Lord Duinhir of Morthond. They fight at the Pelennor.",
+  "book": "The Morthond, or Blackroot, rises in the White Mountains near the Paths of the Dead. It flows south through the Blackroot Vale, joins the Ringló near Cobas Haven, and reaches the sea near Dol Amroth. The hill of Erech lies near its headwaters.\n\nAragorn's company follows it before reaching the Stone of Erech with the Dead. The folk of the Blackroot Vale follow Lord Duinhir of Morthond. They fight at the Pelennor.",
   "film": "",
   "series": "",
   "facts": {
@@ -528,7 +614,13 @@
   "sources": [
    "The Lord of the Rings, Book V"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Morthond"
+   ]
+  }
  },
  {
   "id": "RI062",
@@ -536,11 +628,11 @@
   "kind": "Stream in the Shire",
   "tier": 3,
   "blurb": "A small stream of the Shire named in the map data set.",
-  "book": "This name comes from the map data set. I do not have a confirmed book source for it.",
+  "book": "Norbourn is a river in the Northfarthing of the Shire. Tolkien names it only in his unfinished index to The Lord of the Rings. Greenfields lies between it and the Brandywine.",
   "film": "",
   "series": "",
   "facts": {
-   "Realm": "The Shire"
+   "Realm": "The Shire (Northfarthing)"
   },
   "related": [
    "RI080",
@@ -549,7 +641,13 @@
   "sources": [
    "The Lord of the Rings map"
   ],
-  "confidence": "low"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Norbourn"
+   ]
+  }
  },
  {
   "id": "RI064",
@@ -572,7 +670,13 @@
   "sources": [
    "The Lord of the Rings, Appendix A"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Poros"
+   ]
+  }
  },
  {
   "id": "RI066",
@@ -580,7 +684,7 @@
   "kind": "River of Wilderland",
   "tier": 3,
   "blurb": "A river from the Misty Mountains that runs into the Anduin north of the Gladden Fields.",
-  "book": "The Rhimdath, called the Rushdown, flows from the Misty Mountains into the Anduin. Tolkien names it in his later writings, but it plays no part in the main stories.",
+  "book": "The Rhimdath, also called the Rushdown, flows from the eastern side of the Misty Mountains into the Anduin. Tolkien wrote its names in pencil on some of his own maps. The printed maps leave it unnamed, and it plays no part in the main stories.",
   "film": "",
   "series": "",
   "facts": {
@@ -596,7 +700,13 @@
   "sources": [
    "Unfinished Tales"
   ],
-  "confidence": "low"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Rhimdath"
+   ]
+  }
  },
  {
   "id": "RI067",
@@ -619,7 +729,13 @@
   "sources": [
    "The Lord of the Rings, Book V"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Ringló"
+   ]
+  }
  },
  {
   "id": "RI069",
@@ -668,15 +784,21 @@
   "sources": [
    "The Lord of the Rings, Book V"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Serni"
+   ]
+  }
  },
  {
   "id": "RI073",
   "title": "Shirebourn",
   "kind": "Stream in the Shire",
   "tier": 3,
-  "blurb": "A stream in the south of the Shire that runs into the Brandywine.",
-  "book": "The Shirebourn is a small stream in the Southfarthing of the Shire. It flows into the Brandywine. It is named only on maps of the Shire. ",
+  "blurb": "A stream in the east of the Shire that runs into the Brandywine.",
+  "book": "The Shirebourn is a small stream in the Eastfarthing of the Shire. It follows the border with the Southfarthing and flows into the Brandywine. It is named only on maps of the Shire.",
   "film": "",
   "series": "",
   "facts": {
@@ -690,7 +812,13 @@
   "sources": [
    "The Lord of the Rings map"
   ],
-  "confidence": "low"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Shirebourn"
+   ]
+  }
  },
  {
   "id": "RI077",
@@ -714,7 +842,13 @@
   "sources": [
    "The Lord of the Rings, Book V"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Sirith"
+   ]
+  }
  },
  {
   "id": "RI017",
@@ -735,7 +869,13 @@
   "sources": [
    "The Lord of the Rings, Book V"
   ],
-  "confidence": "low"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Celos"
+   ]
+  }
  },
  {
   "id": "RI080",
@@ -744,7 +884,7 @@
   "tier": 2,
   "blurb": "The main river of the central Shire, passing Hobbiton and Bywater.",
   "book": "The Water is the stream that flows through the Westfarthing. It passes Hobbiton and enters the Bywater Pool. It then runs on to the Brandywine.\n\nIt is the heart of the Hobbiton countryside. Bilbo's home Bag End stands near it.\n\nBywater stands on the pool beside it. In the last chapters the hobbits fight the Battle of Bywater there. Its name is simple. Hobbits call it the Water.",
-  "film": "The Water appears briefly in the film landscape of the Shire.",
+  "film": "",
   "series": "",
   "facts": {
    "Realm": "The Shire",
@@ -760,7 +900,13 @@
    "The Lord of the Rings, Book I and Book VI",
    "The Hobbit"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/The_Water"
+   ]
+  }
  },
  {
   "id": "RI083",
@@ -805,7 +951,13 @@
    "The Lord of the Rings, Appendix A",
    "Unfinished Tales"
   ],
-  "confidence": "low"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Adorn"
+   ]
+  }
  },
  {
   "id": "RI085",
@@ -879,7 +1031,13 @@
   "sources": [
    "The Lord of the Rings, Book V"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Mering_Stream"
+   ]
+  }
  },
  {
   "id": "RI088",
@@ -902,15 +1060,21 @@
   "sources": [
    "The Lord of the Rings, Book III"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Snowbourn"
+   ]
+  }
  },
  {
   "id": "RI089",
   "title": "Deeping-stream",
   "kind": "Stream of Helm's Deep",
   "tier": 3,
-  "blurb": "The stream that runs from the Deeping Coomb past Helm's Deep.",
-  "book": "The Deeping-stream flows from the Deeping Coomb below Helm's Deep. It runs through the gorge past the Hornburg and out into the vale. The Battle of the Hornburg takes place beside it.",
+  "blurb": "The stream that runs from Helm's Deep past the Hornburg and down the Deeping Coomb.",
+  "book": "The Deeping-stream rises in the gorge of Helm's Deep, in the White Mountains. It flows past the rock of the Hornburg, then down the Deeping Coomb and out into the Westfold vale. The Battle of the Hornburg takes place beside it.",
   "film": "",
   "series": "",
   "facts": {
@@ -924,7 +1088,13 @@
   "sources": [
    "The Lord of the Rings, Book III"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Deeping-stream"
+   ]
+  }
  },
  {
   "id": "RI092",
@@ -969,7 +1139,13 @@
   "sources": [
    "The Lord of the Rings map"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Stock-brook"
+   ]
+  }
  },
  {
   "id": "RI094",
@@ -977,7 +1153,7 @@
   "kind": "Stream in the Shire",
   "tier": 3,
   "blurb": "A small stream of the Shire that flows into the Shirebourn.",
-  "book": "The Thistle Brook is a small stream in the south of the Shire. It flows into the Shirebourn. It appears only on maps of the Shire and has no part in the story.",
+  "book": "The Thistle Brook is a small stream in the Eastfarthing of the Shire, south of the Woody End. It flows into the Shirebourn. It appears only on maps of the Shire and has no part in the story.",
   "film": "",
   "series": "",
   "facts": {
@@ -990,7 +1166,13 @@
   "sources": [
    "The Lord of the Rings map"
   ],
-  "confidence": "low"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Thistle_Brook"
+   ]
+  }
  },
  {
   "id": "RI027",
@@ -1038,6 +1220,12 @@
    "The Lord of the Rings, Book II",
    "Unfinished Tales"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Gladden_River"
+   ]
+  }
  }
 ]

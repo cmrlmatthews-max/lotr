@@ -26,7 +26,13 @@
   "sources": [
    "The Lord of the Rings, Book I"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Bamfurlong"
+   ]
+  }
  },
  {
   "id": "NP002",
@@ -83,7 +89,13 @@
    "The Lord of the Rings, map of the Shire",
    "The Lord of the Rings, Prologue"
   ],
-  "confidence": "low"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Three-farthing_Stone"
+   ]
+  }
  },
  {
   "id": "NP004",
@@ -110,7 +122,13 @@
   "sources": [
    "The Lord of the Rings, Book I"
   ],
-  "confidence": "low"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://encyclopedia-of-arda.com/s/southgate.html"
+   ]
+  }
  },
  {
   "id": "NP005",
@@ -141,7 +159,13 @@
    "The Hobbit, Chapter 2",
    "The Lord of the Rings, Book I"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Lone-lands"
+   ]
+  }
  },
  {
   "id": "NP006",
@@ -153,7 +177,7 @@
   "y": 1451.0,
   "kind": "Stone-trolls near the Road",
   "blurb": "Three trolls stand turned to stone in a clearing in the Trollshaws, near their cave beside the East Road.",
-  "book": "Bert, Tom and William were trolls who captured Bilbo and the dwarves in T.A. 2941. Gandalf kept them quarrelling until dawn. The sun then turned all three to stone.\n\nTheir cave held a hoard. Thorin took the sword later known as Orcrist, and Gandalf took Glamdring. Bilbo took the small blade later named Sting.\n\nIn T.A. 3018 Strider leads Frodo's party to the stone trolls in a clearing near the Road. Strider shows that they are only stone, and Sam recites his own rhyme about a troll.",
+  "book": "Bert, Tom and William were trolls who captured Bilbo and the dwarves in T.A. 2941. Gandalf kept them quarrelling until dawn. The sun then turned all three to stone.\n\nTheir cave held a hoard. Thorin took the sword later known as Orcrist, and Gandalf took Glamdring. Bilbo took the small blade later named Sting.\n\nIn T.A. 3018 Frodo's party comes upon the stone trolls in a clearing near the Road. Strider shows that they are only stone, and Sam recites his own rhyme about a troll.",
   "film": "In The Hobbit: An Unexpected Journey, Bilbo stalls the trolls with talk of cooking. Gandalf then splits a rock, and the dawn light turns them to stone.",
   "series": "",
   "facts": {
@@ -173,7 +197,14 @@
    "The Hobbit, Chapter 2",
    "The Lord of the Rings, Book I"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Trollshaws",
+    "https://tolkiengateway.net/wiki/Flight_to_the_Ford"
+   ]
+  }
  },
  {
   "id": "NP007",
@@ -205,7 +236,14 @@
   "sources": [
    "The Lord of the Rings, Book I"
   ],
-  "confidence": "low"
+  "confidence": "low",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Ettenmoors",
+    "https://tolkiengateway.net/wiki/Flight_to_the_Ford"
+   ]
+  }
  },
  {
   "id": "NP008",
@@ -233,7 +271,13 @@
   "sources": [
    "The Lord of the Rings, Appendix A"
   ],
-  "confidence": "low"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Coldfells"
+   ]
+  }
  },
  {
   "id": "NP009",
@@ -263,7 +307,13 @@
   "sources": [
    "The Lord of the Rings, Book II"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Redhorn_Gate"
+   ]
+  }
  },
  {
   "id": "NP010",
@@ -297,7 +347,13 @@
   "sources": [
    "The Lord of the Rings, Book II"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Naith"
+   ]
+  }
  },
  {
   "id": "NP011",
@@ -327,7 +383,13 @@
   "sources": [
    "The Lord of the Rings, Book II"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Durin%27s_Stone"
+   ]
+  }
  },
  {
   "id": "NP012",
@@ -356,7 +418,13 @@
   "sources": [
    "The Lord of the Rings, Book II"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Sarn_Gebir"
+   ]
+  }
  },
  {
   "id": "NP013",
@@ -386,7 +454,13 @@
   "sources": [
    "The Lord of the Rings, Book III"
   ],
-  "confidence": "low"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/East_Wall_of_Rohan"
+   ]
+  }
  },
  {
   "id": "NP014",
@@ -415,7 +489,13 @@
   "sources": [
    "The Lord of the Rings, Book III"
   ],
-  "confidence": "low"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Eastemnet"
+   ]
+  }
  },
  {
   "id": "NP015",
@@ -444,7 +524,13 @@
   "sources": [
    "The Lord of the Rings, Book III"
   ],
-  "confidence": "low"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Westemnet"
+   ]
+  }
  },
  {
   "id": "NP016",
@@ -475,7 +561,13 @@
    "The Lord of the Rings, Book V",
    "The Lord of the Rings, Appendix A"
   ],
-  "confidence": "low"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Eastfold"
+   ]
+  }
  },
  {
   "id": "NP017",
@@ -505,7 +597,13 @@
   "sources": [
    "The Lord of the Rings, Book III"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Westfold"
+   ]
+  }
  },
  {
   "id": "NP018",
@@ -536,7 +634,13 @@
   "sources": [
    "The Lord of the Rings, Book III"
   ],
-  "confidence": "low"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Thrihyrne"
+   ]
+  }
  },
  {
   "id": "NP019",
@@ -564,7 +668,13 @@
   "sources": [
    "The Lord of the Rings, Book V"
   ],
-  "confidence": "low"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Starkhorn"
+   ]
+  }
  },
  {
   "id": "NP020",
@@ -594,7 +704,13 @@
   "sources": [
    "The Lord of the Rings, Book V"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Dwimorberg"
+   ]
+  }
  },
  {
   "id": "NP021",
@@ -623,7 +739,13 @@
   "sources": [
    "The Lord of the Rings, Book III"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Methedras"
+   ]
+  }
  },
  {
   "id": "NP022",
@@ -654,7 +776,13 @@
    "The Lord of the Rings, Book II",
    "The Lord of the Rings, Book III"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Gap_of_Rohan"
+   ]
+  }
  },
  {
   "id": "NP023",
@@ -685,7 +813,14 @@
   "sources": [
    "The Lord of the Rings, Book III"
   ],
-  "confidence": "low"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://www.encyclopedia-of-arda.com/t/treebeardshill.html",
+    "https://tolkiengateway.net/wiki/Treebeard%27s_Hill"
+   ]
+  }
  },
  {
   "id": "NP024",
@@ -713,7 +848,13 @@
   "sources": [
    "The Lord of the Rings, Book III"
   ],
-  "confidence": "low"
+  "confidence": "low",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Mouths_of_Entwash"
+   ]
+  }
  },
  {
   "id": "NP025",
@@ -770,6 +911,12 @@
   "sources": [
    "The Lord of the Rings, Book V, Book VI"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Snowmane%27s_Howe"
+   ]
+  }
  }
 ]

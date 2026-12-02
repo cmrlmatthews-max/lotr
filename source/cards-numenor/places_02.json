@@ -29,7 +29,14 @@
   "sources": [
    "Unfinished Tales, 'Aldarion and Erendis'"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Erendis",
+    "https://tolkiengateway.net/wiki/Emerië"
+   ]
+  }
  },
  {
   "id": "FI01",
@@ -55,7 +62,13 @@
   "sources": [
    "Unfinished Tales, 'A Description of the Island of Númenor'"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Hyarnustar"
+   ]
+  }
  },
  {
   "id": "FI03",
@@ -83,7 +96,13 @@
    "Unfinished Tales, 'A Description of the Island of Númenor'",
    "Unfinished Tales, 'Aldarion and Erendis'"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Mittalmar"
+   ]
+  }
  },
  {
   "id": "FI02",
@@ -109,7 +128,13 @@
   "sources": [
    "Unfinished Tales, 'A Description of the Island of Númenor'"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Orrostar"
+   ]
+  }
  },
  {
   "id": "MT01",
@@ -171,7 +196,14 @@
   "sources": [
    "Unfinished Tales, 'A Description of the Island of Númenor'"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Tarmasundar",
+    "https://tolkiengateway.net/wiki/Noirinan"
+   ]
+  }
  },
  {
   "id": "MT02",
@@ -198,7 +230,13 @@
   "sources": [
    "Unfinished Tales, 'A Description of the Island of Númenor'"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Sorontil"
+   ]
+  }
  },
  {
   "id": "MT03",
@@ -225,7 +263,13 @@
   "sources": [
    "Unfinished Tales, 'A Description of the Island of Númenor'"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Forostar"
+   ]
+  }
  },
  {
   "id": "HI06",
@@ -256,7 +300,13 @@
    "Unfinished Tales, 'The Line of Elros'",
    "Unfinished Tales, 'A Description of the Island of Númenor'"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Oromet"
+   ]
+  }
  },
  {
   "id": "HI07",
@@ -283,7 +333,13 @@
   "sources": [
    "Unfinished Tales, 'A Description of the Island of Númenor'"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Andustar"
+   ]
+  }
  },
  {
   "id": "HI08",
@@ -309,7 +365,13 @@
   "sources": [
    "Unfinished Tales, 'A Description of the Island of Númenor'"
   ],
-  "confidence": "low"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Orrostar"
+   ]
+  }
  },
  {
   "id": "MT04",
@@ -336,7 +398,13 @@
   "sources": [
    "Unfinished Tales, 'A Description of the Island of Númenor'"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Hyarnustar"
+   ]
+  }
  },
  {
   "id": "LA01",
@@ -344,11 +412,11 @@
   "kind": "Lake",
   "tier": 2,
   "blurb": "A small lake on the Nunduinë, in the land of Nísimaldar, known for its sweet-scented flowers.",
-  "book": "Nísinen is a small lake on the river Nunduinë, in the west of Númenor. The river Nunduinë flows into it and leaves it again on its way to the sea. The river reaches the Bay of Eldanna at Eldalondë.\n\nThe lake takes its name from the many sweet-scented flowers that grew on its shores. Near the coast lies Nísimaldar, the land of fragrant trees.\n\nEldalondë the Green lies just below the lake. The ships of the Eldar of Eressëa came there. The lake is small and quiet, and no great event of the tales is set on its shore. It sank with the isle in S.A. 3319.",
+  "book": "Nísinen is a small lake on the river Nunduinë, in the west of Númenor. The river Nunduinë flows into it and leaves it again on its way to the sea. The river reaches the Bay of Eldanna at Eldalondë.\n\nThe name means fragrant water. Sweet-scented plants and flowers grew along its banks. Near the coast lies Nísimaldar, the land of fragrant trees.\n\nEldalondë the Green lies just below the lake. The ships of the Eldar of Eressëa came there. The lake is small and quiet, and no great event of the tales is set on its shore. It sank with the isle in S.A. 3319.",
   "film": "",
   "series": "",
   "names": {
-   "Meaning": "Named for its sweet-scented flowers"
+   "Meaning": "Fragrant water"
   },
   "facts": {
    "Region": "West of the isle",
@@ -364,7 +432,13 @@
   "sources": [
    "Unfinished Tales, 'A Description of the Island of Númenor'"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Nísinen"
+   ]
+  }
  },
  {
   "id": "FO01",
@@ -393,7 +467,13 @@
    "Unfinished Tales, 'Aldarion and Erendis'",
    "Unfinished Tales, 'A Description of the Island of Númenor'"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Hyarrostar"
+   ]
+  }
  },
  {
   "id": "FO02",
@@ -420,7 +500,13 @@
   "sources": [
    "Unfinished Tales, 'A Description of the Island of Númenor'"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Gardens_of_Lórien"
+   ]
+  }
  },
  {
   "id": "SW01",
@@ -447,7 +533,14 @@
   "sources": [
    "Unfinished Tales, 'A Description of the Island of Númenor'"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Siril",
+    "https://tolkiengateway.net/wiki/Nindamos"
+   ]
+  }
  },
  {
   "id": "RI01",
@@ -477,7 +570,14 @@
   "sources": [
    "Unfinished Tales, 'A Description of the Island of Númenor'"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Siril",
+    "https://tolkiengateway.net/wiki/Nindamos"
+   ]
+  }
  },
  {
   "id": "RI02",
@@ -505,7 +605,13 @@
   "sources": [
    "Unfinished Tales, 'A Description of the Island of Númenor'"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Nunduinë"
+   ]
+  }
  },
  {
   "id": "RD01",
@@ -536,7 +642,14 @@
   "sources": [
    "Unfinished Tales, 'A Description of the Island of Númenor'"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Rómenna",
+    "https://tolkiengateway.net/wiki/Ondosto"
+   ]
+  }
  },
  {
   "id": "RD02",
@@ -566,6 +679,13 @@
    "Unfinished Tales, 'A Description of the Island of Númenor'",
    "The Silmarillion, Akallabêth"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Meneltarma",
+    "https://tolkiengateway.net/wiki/Hallow_of_Eru"
+   ]
+  }
  }
 ]

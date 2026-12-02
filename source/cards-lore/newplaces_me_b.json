@@ -9,7 +9,7 @@
   "y": 688.0,
   "kind": "Road junction in Ithilien",
   "blurb": "A meeting of roads in Ithilien, marked by an ancient statue of a king whose head had been struck off.",
-  "book": "Several great roads of Gondor meet here, including the road from Osgiliath and the road to Minas Morgul. A road also leads south toward the lands of Harad.\n\nAn old stone statue of a seated king stands at the crossing. Orcs knocked off its head and painted a crude face on the stone.\n\nFrodo, Sam and Gollum pass the place on their way to Cirith Ungol. Frodo finds the fallen head in the undergrowth. Wild flowers circle its brow, and the evening sun lights it.\n\nThis sight gives Frodo new hope. The road to the east leads on to the Morgul Vale.",
+  "book": "Several great roads of Gondor meet here, including the road from Osgiliath and the road to Minas Morgul. A road also leads south toward the lands of Harad.\n\nAn old stone statue of a seated king stands at the crossing. Orcs knocked off its head, set a rough round stone in its place, and painted a crude face on that stone.\n\nFrodo, Sam and Gollum pass the place on their way to Cirith Ungol. Frodo finds the fallen head in the undergrowth. Wild flowers circle its brow, and the evening sun lights it.\n\nThis sight gives Frodo new hope. The road to the east leads on to the Morgul Vale.",
   "film": "",
   "series": "",
   "facts": {
@@ -27,7 +27,13 @@
   "sources": [
    "The Lord of the Rings, Book IV"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://www.encyclopedia-of-arda.com/f/fallenking.html"
+   ]
+  }
  },
  {
   "id": "NP028",
@@ -57,7 +63,13 @@
   "sources": [
    "The Lord of the Rings, Book IV"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Forbidden_Pool"
+   ]
+  }
  },
  {
   "id": "NP029",
@@ -89,7 +101,13 @@
   "sources": [
    "The Lord of the Rings, Book V"
   ],
-  "confidence": "low"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Pinnath_Gelin"
+   ]
+  }
  },
  {
   "id": "NP030",
@@ -122,7 +140,13 @@
   "sources": [
    "The Lord of the Rings, Book V; The Lord of the Rings, Appendix A"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Ethir_Anduin"
+   ]
+  }
  },
  {
   "id": "NP031",

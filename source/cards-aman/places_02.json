@@ -61,7 +61,13 @@
   ],
   "confidence": "medium",
   "film": "",
-  "series": ""
+  "series": "",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Ekkaia"
+   ]
+  }
  },
  {
   "id": "BA03",
@@ -124,7 +130,13 @@
   ],
   "confidence": "medium",
   "film": "",
-  "series": ""
+  "series": "",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Caves_of_the_Forgotten"
+   ]
+  }
  },
  {
   "id": "MT01",
@@ -308,7 +320,13 @@
   ],
   "confidence": "medium",
   "film": "",
-  "series": ""
+  "series": "",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Lórellin"
+   ]
+  }
  },
  {
   "id": "LA02",
@@ -338,7 +356,13 @@
   ],
   "confidence": "medium",
   "film": "",
-  "series": ""
+  "series": "",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Wells_of_Varda"
+   ]
+  }
  },
  {
   "id": "FO01",
@@ -368,7 +392,13 @@
   ],
   "confidence": "medium",
   "film": "",
-  "series": ""
+  "series": "",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Woods_of_Oromë"
+   ]
+  }
  },
  {
   "id": "FO02",
@@ -399,7 +429,13 @@
   ],
   "confidence": "medium",
   "film": "",
-  "series": ""
+  "series": "",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Gardens_of_Lórien"
+   ]
+  }
  },
  {
   "id": "DO02",
@@ -425,6 +461,12 @@
    "The Silmarillion, ch. 24",
    "The History of Middle-earth IV, the Ambarkanta"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Door_of_Night"
+   ]
+  }
  }
 ]

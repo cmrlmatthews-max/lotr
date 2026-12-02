@@ -195,7 +195,15 @@
   "sources": [
    "The Lord of the Rings, Appendices (for comparison)"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/The_Lord_of_the_Rings:_The_Return_of_the_King_(extended_edition)",
+    "https://tolkiengateway.net/wiki/Peter_Jackson%27s_The_Two_Towers",
+    "https://tolkiengateway.net/wiki/The_Hobbit_(film_series)"
+   ]
+  }
  },
  {
   "id": "lore:screen-lotr-film-cast",
@@ -456,7 +464,13 @@
   "sources": [
    "The Fellowship of the Ring, Book I, chapters 6 to 8"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Peter_Jackson%27s_The_Fellowship_of_the_Ring"
+   ]
+  }
  },
  {
   "id": "lore:screen-arwen-glorfindel",
@@ -494,7 +508,13 @@
    "The Fellowship of the Ring, Book II, chapter 1",
    "The Lord of the Rings, Appendix A (The Tale of Aragorn and Arwen)"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Peter_Jackson%27s_The_Fellowship_of_the_Ring"
+   ]
+  }
  },
  {
   "id": "lore:screen-aragorn-doubt",
@@ -504,7 +524,7 @@
   "aka": [],
   "blurb": "In the films Aragorn doubts that he can be a king, and the sword Andúril is reforged late. In the book he is sure and the sword is reforged early.",
   "book": "In the book, Aragorn knows who he is. He has lived as a Ranger and has long worked to prepare for his task. At Rivendell, the shards of Narsil are reforged as Andúril before the Fellowship leaves.\n\nHe does not doubt his right as heir of Isildur, though he has moments of grief and doubt about his choices. At the Hornburg he shows himself to Sauron in the palantír. He then chooses the Paths of the Dead as part of his claim.",
-  "film": "In the films, Aragorn is reluctant to claim his heritage. He fears that he will fail as Isildur did. The shards of Narsil stay unreforged until the third film.\n\nIn The Return of the King, Elrond brings the reforged sword, now called Andúril, to Dunharrow. He tells Aragorn to put aside his fear. Aragorn then takes the Paths of the Dead. Only after the Battle of the Pelennor Fields does he show himself to Sauron through the palantír.\n\nThe filmmakers made this change to give Aragorn a clearer arc of growth. In the book, the sword is not a late gift to a doubting man. It is part of a plan that Aragorn has known for years.\n\nViggo Mortensen plays Aragorn.",
+  "film": "In the films, Aragorn is reluctant to claim his heritage. He fears that he will fail as Isildur did. The shards of Narsil stay unreforged until the third film.\n\nIn The Return of the King, Elrond brings the reforged sword, now called Andúril, to Dunharrow. He tells Aragorn to put aside his fear. Aragorn then takes the Paths of the Dead. Only after the Battle of the Pelennor Fields, in a scene of the extended edition, does he show himself to Sauron through the palantír.\n\nThe filmmakers made this change to give Aragorn a clearer arc of growth. In the book, the sword is not a late gift to a doubting man. It is part of a plan that Aragorn has known for years.\n\nViggo Mortensen plays Aragorn.",
   "series": "",
   "facts": {
    "Sword": "Narsil, reforged as Andúril"
@@ -530,7 +550,14 @@
   "sources": [
    "The Fellowship of the Ring, Book II, chapter 3"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Peter_Jackson%27s_The_Return_of_the_King",
+    "https://tolkiengateway.net/wiki/Peter_Jackson%27s_The_Fellowship_of_the_Ring"
+   ]
+  }
  },
  {
   "id": "lore:screen-elves-helms-deep",
@@ -540,7 +567,7 @@
   "aka": [],
   "blurb": "In The Two Towers film, a company of Elves from Lothlórien comes to Helm's Deep. In the book, no Elves fight there.",
   "book": "In the book, the defenders at Helm's Deep are the Rohirrim and refugees. Théoden, Aragorn, Legolas and Gimli are among them. Erkenbrand's men arrive with Gandalf at dawn.\n\nThe Huorns of Fangorn appear at the end and destroy the Orcs. The Elves of Lothlórien take no part in the fight.",
-  "film": "In the film, Haldir leads a force of Elves from Lothlórien to help Théoden. They arrive at the Deeping Wall and fight beside the Men. Haldir dies in the battle.\n\nThe filmmakers added the Elves to show an old alliance between Elves and Men and to recall the Last Alliance. The scene also gives Legolas a link to a group of his own people and raises the cost of the battle.\n\nSome readers see a conflict with the film's earlier claim that the Elves are leaving Middle-earth. Others praise the visual power of the arrival.\n\nIn the film, Gandalf returns with Éomer's riders at dawn, not with Erkenbrand. The Huorns get only a brief moment, and the film gives more weight to the Ents' attack on Isengard. In the book, Haldir is a guard of Lothlórien who meets the Fellowship, and the book does not describe his fate.",
+  "film": "In the film, Haldir leads a force of Elves from Lothlórien to help Théoden. They arrive at the Deeping Wall and fight beside the Men. Haldir dies in the battle.\n\nThe filmmakers added the Elves to show an old alliance between Elves and Men and to recall the Last Alliance. The scene also gives Legolas a link to a group of his own people and raises the cost of the battle.\n\nSome readers see a conflict with the film's earlier claim that the Elves are leaving Middle-earth. Others praise the visual power of the arrival.\n\nIn the film, Gandalf returns with Éomer's riders at dawn, not with Erkenbrand. In the cinema cut the Huorns do not appear. The extended edition gives them a brief moment, and the film gives more weight to the Ents' attack on Isengard. In the book, Haldir is a guard of Lothlórien who meets the Fellowship, and the book does not describe his fate.",
   "series": "",
   "facts": {
    "Film actor of Haldir": "Craig Parker"
@@ -567,7 +594,13 @@
   "sources": [
    "The Two Towers, Book III, chapter 7 (Helm's Deep)"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Peter_Jackson%27s_The_Two_Towers"
+   ]
+  }
  },
  {
   "id": "lore:screen-faramir-ring",
@@ -605,7 +638,13 @@
   "sources": [
    "The Two Towers, Book IV, chapters 4 to 6"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Peter_Jackson%27s_The_Two_Towers"
+   ]
+  }
  },
  {
   "id": "lore:screen-army-of-the-dead-film",
@@ -653,7 +692,14 @@
   "sources": [
    "The Return of the King, Book V, chapters 2, 6 and 9"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/King_of_the_Dead",
+    "https://tolkiengateway.net/wiki/Peter_Jackson%27s_The_Return_of_the_King"
+   ]
+  }
  },
  {
   "id": "lore:screen-scouring-saruman-film",
@@ -691,7 +737,13 @@
   "sources": [
    "The Return of the King, Book VI, chapters 7 and 8"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Peter_Jackson%27s_The_Return_of_the_King"
+   ]
+  }
  },
  {
   "id": "lore:screen-denethor-film",
@@ -725,7 +777,13 @@
   "sources": [
    "The Return of the King, Book V, chapters 1, 3, 4 and 7"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Peter_Jackson%27s_The_Return_of_the_King"
+   ]
+  }
  },
  {
   "id": "lore:screen-hobbit-additions",
@@ -764,7 +822,14 @@
    "The Hobbit, chapters 7, 17 and 19",
    "The Lord of the Rings, Appendix A and Appendix B"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://en.wikipedia.org/wiki/List_of_original_characters_in_The_Hobbit_film_series",
+    "https://tolkiengateway.net/wiki/The_Hobbit_(film_series)"
+   ]
+  }
  },
  {
   "id": "lore:screen-rop-overview",
@@ -794,7 +859,14 @@
   "sources": [
    "The Lord of the Rings, Appendix B (The Second Age)"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://en.wikipedia.org/wiki/Lord_of_the_Rings_(TV_series)",
+    "https://au.variety.com/2026/tv/news/the-rings-of-power-season-3-fall-release-date-36464/"
+   ]
+  }
  },
  {
   "id": "lore:screen-rop-cast",
@@ -824,7 +896,13 @@
   "sources": [
    "The Lord of the Rings, Appendix B (for comparison)"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://en.wikipedia.org/wiki/List_of_The_Lord_of_the_Rings:_The_Rings_of_Power_characters"
+   ]
+  }
  },
  {
   "id": "lore:screen-rop-invented",
@@ -850,7 +928,13 @@
    "The Lord of the Rings, Prologue (on Harfoots)",
    "The Lord of the Rings, Appendix B"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://en.wikipedia.org/wiki/List_of_The_Lord_of_the_Rings:_The_Rings_of_Power_characters"
+   ]
+  }
  },
  {
   "id": "lore:screen-rop-changes",
@@ -893,7 +977,14 @@
    "The Lord of the Rings, Appendix B",
    "The Silmarillion, Of the Rings of Power and the Third Age"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Rings_of_Power_season_2",
+    "https://en.wikipedia.org/wiki/Lord_of_the_Rings_(TV_series)"
+   ]
+  }
  },
  {
   "id": "lore:screen-bakshi-film",

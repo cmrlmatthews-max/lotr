@@ -449,7 +449,15 @@
    "The Silmarillion, chapter 21 'Of Túrin Turambar'",
    "The Children of Húrin"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Of_T%C3%BArin_Turambar",
+    "https://tolkiengateway.net/wiki/First_Age_499",
+    "https://tolkiengateway.net/wiki/Cabed-en-Aras"
+   ]
+  }
  },
  {
   "id": "journey:tuor",
@@ -568,7 +576,7 @@
     },
     "title": "The Dry River and Orfalch Echor",
     "date": "",
-    "note": "Voronwë leads Tuor down the bed of the Dry River and through a long cleft into the guarded mountains.",
+    "note": "Voronwë leads Tuor up the bed of the Dry River and through a long cleft into the guarded mountains.",
     "film": ""
    },
    {
@@ -642,7 +650,14 @@
    "The Silmarillion, chapter 23 'Of Tuor and the Fall of Gondolin'",
    "Unfinished Tales, 'Of Tuor and his Coming to Gondolin'"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Tuor",
+    "https://tolkiengateway.net/wiki/Dry_River"
+   ]
+  }
  },
  {
   "id": "journey:noldor",
@@ -812,7 +827,14 @@
   "sources": [
    "The Silmarillion, chapters 9-13, 'Of the Flight of the Noldor' to 'Of the Return of the Noldor'"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Fingolfin",
+    "https://tolkiengateway.net/wiki/Tol_Sirion"
+   ]
+  }
  },
  {
   "id": "journey:hurin",
@@ -865,7 +887,7 @@
     },
     "title": "Past Eithel Ivrin",
     "date": "",
-    "note": "He goes south through the mountain passes, by the springs where his son once rested.",
+    "note": "Leaving Hithlum, Húrin goes south over the Shadowy Mountains into the lands below. The books do not name his road, and the map places this stage near the springs of Ivrin by judgment.",
     "film": ""
    },
    {
@@ -876,7 +898,7 @@
     },
     "title": "Foot of the Echoriath",
     "date": "",
-    "note": "Húrin comes to the mountain walls above the Brithiach and cries out for Turgon. No answer comes, though Eagles see him.",
+    "note": "Húrin comes to the mountain walls that hide Gondolin and cries out for Turgon. No answer comes, though the Eagles see him and bring word to the king.",
     "film": ""
    },
    {
@@ -928,7 +950,15 @@
    "The Silmarillion, chapter 21 'Of Túrin Turambar' and chapter 22",
    "The Children of Húrin"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Of_the_Ruin_of_Doriath",
+    "https://tolkiengateway.net/wiki/The_Wanderings_of_Húrin",
+    "https://tolkiengateway.net/wiki/Eithel_Ivrin"
+   ]
+  }
  },
  {
   "id": "journey:aredhel",
@@ -937,7 +967,7 @@
   "source": "The Silmarillion",
   "dates": "",
   "blurb": "A restless princess leaves Gondolin, marries a Dark Elf, and her son later betrays the hidden city.",
-  "book": "Aredhel, sister of Turgon, grows tired of the hidden city of Gondolin and rides out alone. She goes east by the Brithiach and along the northern borders of Doriath, through the dreadful Nan Dungortheb. She comes to Himlad, where she hopes to meet her kinsmen the sons of Fëanor. She goes astray in Nan Elmoth, the gloomy forest of the Dark Elf Eöl, who traps her there and takes her as his wife. Their son Maeglin grows up in the forest. After years of captivity, Aredhel and Maeglin flee back to Gondolin. Eöl follows them and is seized by the guards of the hidden gate. He tries to kill Maeglin with a poisoned dart. Aredhel dies of the wound and Eöl is thrown from the walls. Maeglin later betrays Gondolin to Morgoth. Other accounts of this tale give different details of the journey, and the published version is brief.",
+  "book": "Aredhel, sister of Turgon, grows tired of the hidden city of Gondolin and rides out with a small escort of lords. She goes east by the Brithiach and along the northern borders of Doriath, through the dreadful Nan Dungortheb, where her escort loses her and she rides on alone. She comes to Himlad, where she hopes to meet her kinsmen the sons of Fëanor. She goes astray in Nan Elmoth, the gloomy forest of the Dark Elf Eöl, who traps her there and takes her as his wife. Their son Maeglin grows up in the forest. After years of captivity, Aredhel and Maeglin flee back to Gondolin. Eöl follows them and is seized by the guards of the hidden gate. He tries to kill Maeglin with a poisoned dart. Aredhel dies of the wound and Eöl is thrown from the walls. Maeglin later betrays Gondolin to Morgoth. Other accounts of this tale give different details of the journey, and the published version is brief.",
   "film": "",
   "stages": [
    {
@@ -1077,7 +1107,14 @@
    "The Silmarillion, chapter 16 'Of Maeglin'",
    "Unfinished Tales, 'The Tale of Aredhel'"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Aredhel",
+    "https://tolkiengateway.net/wiki/Of_Maeglin"
+   ]
+  }
  },
  {
   "id": "journey:nauglamir",
@@ -1192,7 +1229,15 @@
   "sources": [
    "The Silmarillion, chapter 22 'Of the Ruin of Doriath'"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Nauglamir",
+    "https://tolkiengateway.net/wiki/Battle_of_Sarn_Athrad",
+    "https://tolkiengateway.net/wiki/Of_the_Ruin_of_Doriath"
+   ]
+  }
  },
  {
   "id": "journey:fingolfin",

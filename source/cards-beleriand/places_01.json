@@ -121,7 +121,13 @@
    "The Silmarillion, ch. 13 'Of the Return of the Noldor'",
    "The Silmarillion, ch. 23 'Of Tuor and the Fall of Gondolin'"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Vinyamar"
+   ]
+  }
  },
  {
   "id": "TO05",
@@ -152,7 +158,13 @@
    "The Silmarillion, ch. 14 'Of Beleriand and its Realms'",
    "The Silmarillion, ch. 20 'Of the Fifth Battle'"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Brithombar"
+   ]
+  }
  },
  {
   "id": "TO06",
@@ -182,7 +194,13 @@
    "The Silmarillion, ch. 14 'Of Beleriand and its Realms'",
    "The Silmarillion, ch. 20 'Of the Fifth Battle'"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Eglarest"
+   ]
+  }
  },
  {
   "id": "TO07",
@@ -244,7 +262,13 @@
    "The Silmarillion, ch. 21 'Of Túrin Turambar'",
    "The Children of Húrin"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Ephel_Brandir"
+   ]
+  }
  },
  {
   "id": "TO09",
@@ -275,7 +299,13 @@
    "The Silmarillion, ch. 10 'Of the Sindar'",
    "The Silmarillion, ch. 20 'Of the Fifth Battle'"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Belegost"
+   ]
+  }
  },
  {
   "id": "TO10",
@@ -306,7 +336,13 @@
    "The Silmarillion, ch. 10 'Of the Sindar'",
    "The Silmarillion, ch. 22 'Of the Ruin of Doriath'"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Nogrod"
+   ]
+  }
  },
  {
   "id": "FT01",
@@ -337,7 +373,13 @@
    "The Silmarillion, ch. 3 'Of the Coming of the Elves'",
    "The Silmarillion, ch. 24 'Of the Voyage of Eärendil'"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Angband"
+   ]
+  }
  },
  {
   "id": "FT02",
@@ -369,7 +411,14 @@
    "The Silmarillion, ch. 14 'Of Beleriand and its Realms'",
    "The Silmarillion, ch. 18 'Of the Ruin of Beleriand and the Fall of Fingolfin'"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Barad_Eithel",
+    "https://tolkiengateway.net/wiki/Gelmir_of_Nargothrond"
+   ]
+  }
  },
  {
   "id": "FT03",
@@ -431,7 +480,13 @@
    "The Silmarillion, ch. 14 'Of Beleriand and its Realms'",
    "The Silmarillion, ch. 18 'Of the Ruin of Beleriand and the Fall of Fingolfin'"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Himring"
+   ]
+  }
  },
  {
   "id": "FT05",
@@ -457,7 +512,13 @@
   "sources": [
    "The Silmarillion, ch. 14 'Of Beleriand and its Realms'"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Barad_Nimras"
+   ]
+  }
  },
  {
   "id": "GR01",
@@ -485,7 +546,13 @@
   "sources": [
    "The Silmarillion, ch. 20 'Of the Fifth Battle'"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Haudh-en-Ndengin"
+   ]
+  }
  },
  {
   "id": "GR02",
@@ -514,7 +581,13 @@
    "The Silmarillion, ch. 21 'Of Túrin Turambar'",
    "The Children of Húrin"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Haudh-en-Elleth"
+   ]
+  }
  },
  {
   "id": "VA01",
@@ -552,7 +625,7 @@
   "kind": "Waterfall in Brethil",
   "tier": 3,
   "blurb": "The Shuddering Water, a waterfall on the stream Celebros in the forest of Brethil.",
-  "book": "Nen Girith is a waterfall in Brethil, on the stream Celebros. The name means the Shuddering Water. It is also called Dimrost, the Rainy Stair, because of its spray.\n\nThe Celebros falls there on its way to the Teiglin. The place is part of the land of the Haladin and lies near the heart of the forest.",
+  "book": "Nen Girith is a waterfall in Brethil, on the stream Celebros. The name means the Shuddering Water. It is also called Dimrost, the Rainy Stair, because of its spray.\n\nThe Celebros falls there on its way to the Teiglin. The place is part of the land of the Haladin and lies on the border of the forest.",
   "film": "",
   "series": "",
   "names": {
@@ -572,7 +645,13 @@
    "The Silmarillion, ch. 21 'Of Túrin Turambar'",
    "The Children of Húrin"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Nen_Girith"
+   ]
+  }
  },
  {
   "id": "FA02",
@@ -599,7 +678,13 @@
   "sources": [
    "The Silmarillion, ch. 14 'Of Beleriand and its Realms'"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Falls_of_Sirion"
+   ]
+  }
  },
  {
   "id": "CA01",
@@ -613,7 +698,7 @@
   "names": {},
   "facts": {
    "River": "Sirion",
-   "Setting": "South of Andram",
+   "Setting": "Southern hills of Andram",
    "Passage": "Three leagues underground"
   },
   "related": [
@@ -624,7 +709,13 @@
   "sources": [
    "The Silmarillion, ch. 14 'Of Beleriand and its Realms'"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Gates_of_Sirion"
+   ]
+  }
  },
  {
   "id": "FA03",
@@ -652,7 +743,13 @@
   "sources": [
    "The Silmarillion, ch. 19 'Of Beren and Lúthien'"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Rivil's_Well"
+   ]
+  }
  },
  {
   "id": "HA01",
@@ -660,7 +757,7 @@
   "kind": "Landing place of the Noldor",
   "tier": 2,
   "blurb": "The landing place at the mouth of the Firth of Drengist where Fëanor burned the ships.",
-  "book": "Losgar is a place on the coast of Beleriand, at the mouth of the Firth of Drengist. Fëanor and his host land there after they cross the sea from Aman. The Noldor sailed in ships taken from the Teleri.\n\nFëanor orders the ships burned. The fire lights the sky. Fingolfin and his host see the flames from across the sea and know that Fëanor has abandoned them. They then have to cross the Helcaraxë, the grinding ice.\n\nThe burning of the ships also marks the final break between the house of Fëanor and the other Noldor. Fëanor and his sons go on to the battle of Dagor-nuin-Giliath.\n\nLosgar is lost with the land at the end of the age.",
+  "book": "Losgar is a place in Lammoth, on the north-western shore beyond Beleriand, at the mouth of the Firth of Drengist. Fëanor and his host land there after they cross the sea from Aman. The Noldor sailed in ships taken from the Teleri.\n\nFëanor orders the ships burned. The fire lights the sky. Fingolfin and his host see the flames from across the sea and know that Fëanor has abandoned them. They then have to cross the Helcaraxë, the grinding ice.\n\nThe burning of the ships also marks the final break between the house of Fëanor and the other Noldor. Fëanor and his sons go on to the battle of Dagor-nuin-Giliath.\n\nLosgar is lost with the land at the end of the age.",
   "film": "",
   "series": "",
   "names": {},
@@ -679,7 +776,13 @@
    "The Silmarillion, ch. 9 'Of the Flight of the Noldor'",
    "The Silmarillion, ch. 13 'Of the Return of the Noldor'"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Losgar"
+   ]
+  }
  },
  {
   "id": "VA02",
@@ -687,7 +790,7 @@
   "kind": "Rainbow Cleft",
   "tier": 2,
   "blurb": "The Rainbow Cleft, where Tuor first saw the Great Sea on his way to Nevrast.",
-  "book": "Cirith Ninniach is a cleft in the cliffs on the western coast of Beleriand. The name means the Rainbow Cleft. A river runs through it, and the spray of the sea forms rainbows over it.\n\nTuor comes to the Cleft after he leaves Hithlum and passes through the hidden way of the Noldor. He sees the Great Sea for the first time. He hears the sound of the waves and feels the call of the sea, which stays with him.\n\nFrom there Tuor goes on to Nevrast. He finds the deserted halls of Vinyamar. Ulmo's counsel guides him, and he later goes on to Gondolin.\n\nThe Cleft is lost with the land at the end of the First Age.",
+  "book": "Cirith Ninniach is a cleft in the cliffs of the Echoing Mountains, on the western coast. The name means the Rainbow Cleft. A stream runs through it and falls over steps of rock, and the spray of the falls forms rainbows.\n\nTuor comes to the Cleft after he leaves Hithlum and passes through the hidden way of the Noldor. He sees the Great Sea for the first time. He hears the sound of the waves and feels the call of the sea, which stays with him.\n\nFrom there Tuor goes on to Nevrast. He finds the deserted halls of Vinyamar. Ulmo's counsel guides him, and he later goes on to Gondolin.\n\nThe Cleft is lost with the land at the end of the First Age.",
   "film": "",
   "series": "",
   "names": {
@@ -707,7 +810,13 @@
   "sources": [
    "The Silmarillion, ch. 23 'Of Tuor and the Fall of Gondolin'"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Cirith_Ninniach"
+   ]
+  }
  },
  {
   "id": "FJ01",
@@ -735,7 +844,13 @@
   "sources": [
    "The Silmarillion, ch. 14 'Of Beleriand and its Realms'"
   ],
-  "confidence": "low"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Brithiach"
+   ]
+  }
  },
  {
   "id": "FJ02",
@@ -765,7 +880,13 @@
    "The Silmarillion, ch. 21 'Of Túrin Turambar'",
    "The Children of Húrin"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Crossings_of_Teiglin"
+   ]
+  }
  },
  {
   "id": "FJ03",
@@ -794,7 +915,13 @@
   "sources": [
    "The Silmarillion, ch. 22 'Of the Ruin of Doriath'"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://www.encyclopedia-of-arda.com/f/fordofstones.html"
+   ]
+  }
  },
  {
   "id": "FJ04",
@@ -819,7 +946,13 @@
   "sources": [
    "The Silmarillion, ch. 14 'Of Beleriand and its Realms'"
   ],
-  "confidence": "low"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Arossiach"
+   ]
+  }
  },
  {
   "id": "BR01",
@@ -845,7 +978,13 @@
   "sources": [
    "The Silmarillion, ch. 14 'Of Beleriand and its Realms'"
   ],
-  "confidence": "low"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Iant_Iaur"
+   ]
+  }
  },
  {
   "id": "VA03",
@@ -874,7 +1013,13 @@
    "The Silmarillion, ch. 14 'Of Beleriand and its Realms'",
    "The Silmarillion, ch. 18 'Of the Ruin of Beleriand and the Fall of Fingolfin'"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Pass_of_Aglon"
+   ]
+  }
  },
  {
   "id": "VA04",
@@ -901,7 +1046,13 @@
    "The Silmarillion, ch. 14 'Of Beleriand and its Realms'",
    "The Silmarillion, ch. 18 'Of the Ruin of Beleriand and the Fall of Fingolfin'"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Pass_of_Sirion"
+   ]
+  }
  },
  {
   "id": "VA05",
@@ -924,7 +1075,13 @@
   "sources": [
    "The Silmarillion, ch. 14 'Of Beleriand and its Realms'"
   ],
-  "confidence": "low"
+  "confidence": "low",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Anach"
+   ]
+  }
  },
  {
   "id": "VA06",
@@ -953,7 +1110,13 @@
    "The Silmarillion, ch. 14 'Of Beleriand and its Realms'",
    "The Silmarillion, ch. 18 'Of the Ruin of Beleriand and the Fall of Fingolfin'"
   ],
-  "confidence": "low"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Maglor's_Gap"
+   ]
+  }
  },
  {
   "id": "DO01",
@@ -981,7 +1144,13 @@
   "sources": [
    "The Silmarillion, ch. 23 'Of Tuor and the Fall of Gondolin'"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Orfalch_Echor"
+   ]
+  }
  },
  {
   "id": "VA07",
@@ -1036,7 +1205,13 @@
    "The Silmarillion, ch. 21 'Of Túrin Turambar'",
    "The Children of Húrin"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Tumhalad"
+   ]
+  }
  },
  {
   "id": "IS02",
@@ -1094,7 +1269,13 @@
   "sources": [
    "The Silmarillion, ch. 14 'Of Beleriand and its Realms'"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Firth_of_Drengist"
+   ]
+  }
  },
  {
   "id": "BA02",
@@ -1106,7 +1287,7 @@
   "film": "",
   "series": "",
   "names": {
-   "Meaning": "Named for the isle of Balar"
+   "Meaning": "Late writings link the name to the Valar, especially Ossë"
   },
   "facts": {
    "River": "Sirion",
@@ -1123,7 +1304,13 @@
    "The Silmarillion, ch. 14 'Of Beleriand and its Realms'",
    "The Silmarillion, ch. 24 'Of the Voyage of Eärendil'"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Bay_of_Balar"
+   ]
+  }
  },
  {
   "id": "IS03",
@@ -1135,7 +1322,7 @@
   "film": "",
   "series": "",
   "names": {
-   "Meaning": "Named for the isle of Balar"
+   "Meaning": "Shares the name Balar with the bay and the isle"
   },
   "facts": {
    "Setting": "South-west of Beleriand",
@@ -1148,7 +1335,13 @@
   "sources": [
    "The Silmarillion, ch. 14 'Of Beleriand and its Realms'"
   ],
-  "confidence": "low"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Cape_Balar"
+   ]
+  }
  },
  {
   "id": "IS01",
@@ -1156,7 +1349,7 @@
   "kind": "Island refuge",
   "tier": 2,
   "blurb": "An island in the Bay of Balar, last refuge of Círdan and, later, Gil-galad.",
-  "book": "The Isle of Balar is a large island in the Bay of Balar. It is the last refuge of the Elves of the Falas. Círdan holds its shores after Morgoth destroys the Havens of the Falas.\n\nCírdan and many of his people take refuge on Balar and at the Mouths of Sirion. Gil-galad, son of Fingon, comes there with Círdan after the Havens of the Falas fall. He becomes High King of the Noldor.\n\nThe Elves build ships and keep watch there. The isle gives hope to the people of Beleriand in the darkest years.\n\nAfter the War of Wrath, many Elves leave. The isle is lost with Beleriand at the end of the First Age.",
+  "book": "The Isle of Balar is a large island in the Bay of Balar. It is the last refuge of the Elves of the Falas. Círdan holds its shores after Morgoth destroys the Havens of the Falas.\n\nCírdan and many of his people take refuge on Balar and at the Mouths of Sirion. Gil-galad, son of Fingon, comes there with Círdan after the Havens of the Falas fall. He becomes High King of the Noldor.\n\nThe Elves build ships and keep watch there. The isle gives hope to the people of Beleriand in the darkest years.\n\nAfter the War of Wrath, many Elves leave. The books do not say clearly whether the isle survived the end of the First Age.",
   "film": "",
   "series": "",
   "names": {},
@@ -1164,7 +1357,7 @@
    "Realm": "Refuge of the Falathrim",
    "Rulers": "Círdan; Gil-galad",
    "Setting": "Bay of Balar",
-   "Fate": "Lost with Beleriand"
+   "Fate": "Unknown after the First Age"
   },
   "related": [
    "BA02",
@@ -1176,6 +1369,12 @@
    "The Silmarillion, ch. 14 'Of Beleriand and its Realms'",
    "The Silmarillion, ch. 20 'Of the Fifth Battle'"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Isle_of_Balar"
+   ]
+  }
  }
 ]
