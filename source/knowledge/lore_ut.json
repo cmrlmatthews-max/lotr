@@ -62,7 +62,13 @@
   "sources": [
    "Unfinished Tales, Part One, \"Of Tuor and his Coming to Gondolin\""
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Tuor"
+   ]
+  }
  },
  {
   "id": "lore:ut-narn-i-hin-hurin",
@@ -128,7 +134,13 @@
    "Unfinished Tales, Part One, \"Narn i Hîn Húrin\"",
    "The Silmarillion, chapter 21"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Narn_i_Hîn_Húrin"
+   ]
+  }
  },
  {
   "id": "lore:ut-numenor-description",
@@ -155,7 +167,13 @@
   "sources": [
    "Unfinished Tales, Part Two, \"A Description of the Island of Númenor\""
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/A_Description_of_the_Island_of_Númenor"
+   ]
+  }
  },
  {
   "id": "lore:ut-aldarion-erendis",
@@ -190,7 +208,13 @@
   "sources": [
    "Unfinished Tales, Part Two, \"Aldarion and Erendis: The Mariner's Wife\""
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Aldarion_and_Erendis"
+   ]
+  }
  },
  {
   "id": "lore:ut-line-of-elros",
@@ -223,7 +247,13 @@
    "Unfinished Tales, Part Two, \"The Line of Elros: Kings of Númenor\"",
    "The Silmarillion, Akallabêth"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/The_Line_of_Elros:_Kings_of_N%C3%BAmenor"
+   ]
+  }
  },
  {
   "id": "lore:ut-galadriel-celeborn",
@@ -280,7 +310,13 @@
   "sources": [
    "Unfinished Tales, Part Two, \"The History of Galadriel and Celeborn\""
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Amroth_and_Nimrodel"
+   ]
+  }
  },
  {
   "id": "lore:ut-gladden-fields",
@@ -326,7 +362,13 @@
    "Unfinished Tales, Part Three, \"The Disaster of the Gladden Fields\"",
    "The Fellowship of the Ring, Book II, chapter 2"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/The_Disaster_of_the_Gladden_Fields"
+   ]
+  }
  },
  {
   "id": "lore:ut-cirion-eorl",
@@ -379,7 +421,13 @@
    "Unfinished Tales, Part Three, \"Cirion and Eorl and the Great Events of Their Time\"",
    "The Lord of the Rings, Appendix A"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Cirion_and_Eorl"
+   ]
+  }
  },
  {
   "id": "lore:ut-quest-of-erebor",
@@ -430,7 +478,13 @@
    "The Hobbit",
    "The Lord of the Rings, Appendix A"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/The_Quest_of_Erebor"
+   ]
+  }
  },
  {
   "id": "lore:ut-hunt-for-the-ring",
@@ -482,7 +536,14 @@
    "Unfinished Tales, Part Three, \"The Hunt for the Ring\"",
    "The Fellowship of the Ring, Book I"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/The_Hunt_for_the_Ring",
+    "https://tolkiengateway.net/wiki/Khamul"
+   ]
+  }
  },
  {
   "id": "lore:ut-fords-of-isen",
@@ -534,7 +595,13 @@
    "Unfinished Tales, Part Three, \"The Battles of the Fords of Isen\"",
    "The Two Towers, Book III"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/The_Battles_of_the_Fords_of_Isen"
+   ]
+  }
  },
  {
   "id": "lore:ut-druedain",
@@ -588,7 +655,13 @@
    "Unfinished Tales, Part Four, \"The Drúedain\"",
    "The Return of the King, Book V, chapter 5"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Woses"
+   ]
+  }
  },
  {
   "id": "lore:ut-istari",
@@ -637,7 +710,14 @@
    "Unfinished Tales, Part Four, \"The Istari\"",
    "The Lord of the Rings, Appendix B"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://www.encyclopedia-of-arda.com/i/istar.html",
+    "https://irc.tolkiengateway.net/wiki/The_Istari"
+   ]
+  }
  },
  {
   "id": "lore:ut-palantiri",
@@ -648,7 +728,7 @@
    "Seeing-stones"
   ],
   "blurb": "An essay on the seven seeing-stones: who made them, where they stood and what became of them.",
-  "book": "This essay deals with the palantíri, the seeing-stones of the Dúnedain. They let a user see far-off places and speak with another stone-holder. The word is Quenya and means far-seeing.\n\nThe Noldor made the stones in Eldamar long before Númenor, and Fëanor himself may have made them. The Eldar gave seven of them to Amandil, and Elendil brought them to Middle-earth.\n\nThere were seven stones. The places of the stones were Amon Sûl, Annúminas, Elostirion, Orthanc, Minas Anor, Minas Ithil and Osgiliath. The master-stone was in Osgiliath. It was lost when the city burned in the Kin-strife.\n\nThe stones of the north were lost when King Arvedui drowned in the Bay of Forochel in T.A. 1975. The stone of Elostirion looked west toward the sea.\n\nSauron took the Ithil-stone. Saruman held the stone of Orthanc, and he fell into Sauron's power when he used it. Denethor also used the stone of Minas Tirith.",
+  "book": "This essay deals with the palantíri, the seeing-stones of the Dúnedain. They let a user see far-off places and speak with another stone-holder. The word is Quenya and means far-seeing.\n\nThe Noldor made the stones in Eldamar long before Númenor, and Fëanor himself may have made them. The Eldar gave seven of them to Amandil, and Elendil brought them to Middle-earth.\n\nThere were seven stones. The places of the stones were Amon Sûl, Annúminas, Elostirion, Orthanc, Minas Anor, Minas Ithil and Osgiliath. The chief stone of Gondor was in Osgiliath. It was lost in the Anduin when the city burned in the Kin-strife. The true Master-stone stayed in the Tower of Avallónë.\n\nThe stones of the north were lost when King Arvedui drowned in the Bay of Forochel in T.A. 1975. The stone of Elostirion looked west toward the sea.\n\nSauron took the Ithil-stone. Saruman held the stone of Orthanc, and he fell into Sauron's power when he used it. Denethor also used the stone of Minas Tirith.",
   "film": "",
   "series": "",
   "facts": {
@@ -670,7 +750,7 @@
    {
     "id": "TO078",
     "role": "kept",
-    "note": "The master-stone stood at Osgiliath until the city burned."
+    "note": "The chief stone of Gondor stood at Osgiliath until the city burned."
    },
    {
     "id": "TO006",
@@ -703,7 +783,14 @@
    "Unfinished Tales, Part Four, \"The Palantíri\"",
    "The Two Towers, Book III, chapter 11"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://www.tolkiengateway.net/wiki/Master-stone",
+    "https://en.wikipedia.org/wiki/Palant%C3%ADr"
+   ]
+  }
  },
  {
   "id": "lore:ut-book-unfinished-tales",
@@ -996,7 +1083,13 @@
    "The Adventures of Tom Bombadil (1962)",
    "The Fellowship of the Ring, Book I, chapters 6 to 8"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/The_Adventures_of_Tom_Bombadil"
+   ]
+  }
  },
  {
   "id": "lore:ut-author-tolkien",

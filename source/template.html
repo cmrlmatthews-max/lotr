@@ -335,6 +335,7 @@ body.phone:not(.land) .grab::before{content:"";position:absolute;left:0;right:0;
 #tl-events p{margin:0 0 6px;font-size:var(--fs-m);line-height:1.38}
 #tl-events .chip{font-size:var(--fs-xs);margin:2px 2px 0 0}
 #tl-who{display:flex;flex-wrap:wrap;gap:5px;margin-top:6px;max-height:92px;overflow-y:auto;overscroll-behavior:contain}
+#tl-who>div{display:flex;min-width:0;max-width:100%}#tl-who>div[hidden],#tl-who>p[hidden]{display:none}#tl-who>p{margin:0}
 #jbar #tl-who button{display:flex;align-items:center;gap:6px;text-align:left;padding:3px 9px 3px 4px;border-radius:14px;border-color:var(--c,#7b6038);font-size:var(--fs-xs);max-width:100%}
 #tl-who button i{flex:none;width:20px;height:20px;border-radius:50%;background:var(--c,#7b6038);color:#fff8e6;font:700 var(--fs-xs)/20px var(--serif);text-align:center;font-style:normal}
 #tl-who button b{white-space:nowrap}#tl-who button span{color:var(--ink2);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
@@ -342,8 +343,8 @@ body.phone:not(.land) .grab::before{content:"";position:absolute;left:0;right:0;
 #journeys #tl-open{border-color:var(--red);border-left-width:4px}
 body.phone #tl-events p{font-size:var(--fs-l)}
 body.phone #tl-who{flex-wrap:nowrap;overflow-x:auto;overflow-y:hidden;max-height:none;padding-bottom:2px}
-body.phone #jbar #tl-who button{flex:none;font-size:var(--fs-s)}
-body.phone #tl-range{height:34px}
+body.phone #tl-who>div{flex:none}body.phone #jbar #tl-who button{flex:none;font-size:var(--fs-s)}
+:is(body.phone,body.coarse) #tl-range{height:44px}
 body.phone .tl-title{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}body.phone :is(.tl-title,.tour-title) .pre{display:none}
 body.phone #tl-events{max-height:17vh;max-height:17dvh}body.phone :is(#tl-events,#tour-more) .chip{padding:4px 10px;font-size:var(--fs-s);border-radius:14px}
 body.phone .tl-date{margin-top:4px}body.phone .tl-date b{font-size:var(--fs-2xl)}

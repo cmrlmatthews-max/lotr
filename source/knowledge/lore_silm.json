@@ -228,7 +228,13 @@
   "sources": [
    "The Silmarillion, Quenta Silmarillion, chapter 4"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Of_Thingol_and_Melian"
+   ]
+  }
  },
  {
   "id": "lore:silm-qs-05",
@@ -258,7 +264,14 @@
   "sources": [
    "The Silmarillion, Quenta Silmarillion, chapter 5"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Of_Eldamar",
+    "https://tolkiengateway.net/wiki/Of_Eldamar_and_the_Princes_of_the_Eldalië"
+   ]
+  }
  },
  {
   "id": "lore:silm-qs-06",
@@ -290,7 +303,13 @@
   "sources": [
    "The Silmarillion, Quenta Silmarillion, chapter 6"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Of_Fëanor_and_the_Unchaining_of_Melkor"
+   ]
+  }
  },
  {
   "id": "lore:silm-qs-07",
@@ -320,7 +339,13 @@
   "sources": [
    "The Silmarillion, Quenta Silmarillion, chapter 7"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Of_the_Silmarils_and_the_Unrest_of_the_Noldor"
+   ]
+  }
  },
  {
   "id": "lore:silm-qs-08",
@@ -349,7 +374,13 @@
   "sources": [
    "The Silmarillion, Quenta Silmarillion, chapter 8"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Of_the_Darkening_of_Valinor"
+   ]
+  }
  },
  {
   "id": "lore:silm-qs-09",
@@ -395,7 +426,13 @@
   "sources": [
    "The Silmarillion, Quenta Silmarillion, chapter 9"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Of_the_Flight_of_the_Noldor"
+   ]
+  }
  },
  {
   "id": "lore:silm-qs-10",
@@ -458,7 +495,13 @@
   "sources": [
    "The Silmarillion, Quenta Silmarillion, chapter 10"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Of_the_Sindar"
+   ]
+  }
  },
  {
   "id": "lore:silm-qs-11",
@@ -487,7 +530,13 @@
   "sources": [
    "The Silmarillion, Quenta Silmarillion, chapter 11"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Of_the_Sun_and_Moon_and_the_Hiding_of_Valinor"
+   ]
+  }
  },
  {
   "id": "lore:silm-qs-12",
@@ -512,7 +561,13 @@
   "sources": [
    "The Silmarillion, Quenta Silmarillion, chapter 12"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Of_Men"
+   ]
+  }
  },
  {
   "id": "lore:silm-qs-13",
@@ -582,7 +637,14 @@
   "sources": [
    "The Silmarillion, Quenta Silmarillion, chapter 13"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Dagor_Aglareb",
+    "https://tolkiengateway.net/wiki/Mereth_Aderthad"
+   ]
+  }
  },
  {
   "id": "lore:silm-qs-14",
@@ -653,7 +715,13 @@
   "sources": [
    "The Silmarillion, Quenta Silmarillion, chapter 14"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://irc.tolkiengateway.net/wiki/Of_Beleriand_and_Its_Realms"
+   ]
+  }
  },
  {
   "id": "lore:silm-qs-15",
@@ -704,7 +772,13 @@
   "sources": [
    "The Silmarillion, Quenta Silmarillion, chapter 15"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Of_the_Noldor_in_Beleriand"
+   ]
+  }
  },
  {
   "id": "lore:silm-qs-16",
@@ -749,7 +823,13 @@
   "sources": [
    "The Silmarillion, Quenta Silmarillion, chapter 16"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Of_Maeglin"
+   ]
+  }
  },
  {
   "id": "lore:silm-qs-17",
@@ -800,7 +880,13 @@
   "sources": [
    "The Silmarillion, Quenta Silmarillion, chapter 17"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Of_the_Coming_of_Men_into_the_West"
+   ]
+  }
  },
  {
   "id": "lore:silm-qs-18",
@@ -869,7 +955,13 @@
   "sources": [
    "The Silmarillion, Quenta Silmarillion, chapter 18"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Of_the_Ruin_of_Beleriand_and_the_Fall_of_Fingolfin"
+   ]
+  }
  },
  {
   "id": "lore:silm-qs-19",
@@ -928,7 +1020,13 @@
   "sources": [
    "The Silmarillion, Quenta Silmarillion, chapter 19"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Of_Beren_and_Lúthien"
+   ]
+  }
  },
  {
   "id": "lore:silm-qs-20",
@@ -977,7 +1075,14 @@
   "sources": [
    "The Silmarillion, Quenta Silmarillion, chapter 20"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Nírnaeth_Arnoediad",
+    "https://tolkiengateway.net/wiki/Uldor"
+   ]
+  }
  },
  {
   "id": "lore:silm-qs-21",
@@ -1039,7 +1144,13 @@
   "sources": [
    "The Silmarillion, Quenta Silmarillion, chapter 21"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Of_Túrin_Turambar"
+   ]
+  }
  },
  {
   "id": "lore:silm-qs-22",
@@ -1102,7 +1213,13 @@
   "sources": [
    "The Silmarillion, Quenta Silmarillion, chapter 22"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Of_the_Ruin_of_Doriath"
+   ]
+  }
  },
  {
   "id": "lore:silm-qs-23",
@@ -1165,7 +1282,14 @@
   "sources": [
    "The Silmarillion, Quenta Silmarillion, chapter 23"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Of_Tuor_and_the_Fall_of_Gondolin",
+    "https://tolkiengateway.net/wiki/Timeline/First_Age"
+   ]
+  }
  },
  {
   "id": "lore:silm-qs-24",
@@ -1218,7 +1342,13 @@
   "sources": [
    "The Silmarillion, Quenta Silmarillion, chapter 24"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Of_the_Voyage_of_Eärendil_and_the_War_of_Wrath"
+   ]
+  }
  },
  {
   "id": "lore:silm-akallabeth",
@@ -1269,7 +1399,14 @@
   "sources": [
    "The Silmarillion, Akallabêth"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Akallabêth",
+    "https://tolkiengateway.net/wiki/Timeline/Second_Age"
+   ]
+  }
  },
  {
   "id": "lore:silm-rings",
@@ -1341,6 +1478,12 @@
   "sources": [
    "The Silmarillion, Of the Rings of Power and the Third Age"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Of_the_Rings_of_Power_and_the_Third_Age"
+   ]
+  }
  }
 ]

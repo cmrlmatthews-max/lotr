@@ -185,7 +185,7 @@
   "kind": "Chapter 4",
   "aka": [],
   "blurb": "Storms and goblins trap the company in the Misty Mountains, and Bilbo is separated in the dark.",
-  "book": "The company climbs into the Misty Mountains by a high pass. A fierce storm breaks, and the travellers see stone giants hurl rocks at each other across the peaks. Thorin's company seeks shelter in a dry cave. They do not know that the cave is a goblin entrance.\n\nDuring the night a crack opens at the back of the cave. Goblins seize the dwarves and Bilbo and take them deep inside the mountain. Only Gandalf escapes capture. The goblins bring their captives to the Great Goblin, who sits in a great cave of torches.\n\nThe Great Goblin sees the sword Orcrist and grows angry, for the goblins know it as Biter. Suddenly the lights go out, and Gandalf, who slipped away when the goblins struck, kills the Great Goblin with his sword. He leads the prisoners away along dark tunnels. Dori carries Bilbo on his back.\n\nThe goblins give chase and catch up with the fleeing company. Gandalf and Thorin turn and fight with their Elvish swords, and the goblins fall back in fear. The company runs on, but goblins soon follow again. The chapter ends with the chase still going on in the dark.",
+  "book": "The company climbs into the Misty Mountains by a high pass. A fierce storm breaks, and the travellers see stone giants hurl rocks at each other across the peaks. Thorin's company seeks shelter in a dry cave. They do not know that the cave is a goblin entrance.\n\nDuring the night a crack opens at the back of the cave. Goblins seize the dwarves and Bilbo and take them deep inside the mountain. Only Gandalf escapes capture. The goblins bring their captives to the Great Goblin, who sits in a great cave of torches.\n\nThe Great Goblin sees the sword Orcrist and grows angry, for the goblins know it as Biter. Suddenly the lights go out, and Gandalf, who slipped away when the goblins struck, kills the Great Goblin with his sword. He leads the prisoners away along dark tunnels. Dori carries Bilbo on his back.\n\nThe goblins give chase and catch up with the fleeing company. Gandalf and Thorin turn and fight with their Elvish swords, and the goblins fall back in fear. Then goblins grab Dori from behind in the dark. Bilbo rolls off his shoulders, strikes his head on hard rock and remembers nothing more.",
   "film": "",
   "series": "",
   "facts": {
@@ -218,7 +218,13 @@
   "sources": [
    "The Hobbit, chapter 4"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Over_Hill_and_Under_Hill"
+   ]
+  }
  },
  {
   "id": "lore:hob-05",
@@ -477,7 +483,13 @@
   "sources": [
    "The Hobbit, chapter 10"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/A_Warm_Welcome"
+   ]
+  }
  },
  {
   "id": "lore:hob-11",
@@ -522,7 +534,13 @@
   "sources": [
    "The Hobbit, chapter 11"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/On_the_Doorstep"
+   ]
+  }
  },
  {
   "id": "lore:hob-12",
@@ -561,7 +579,13 @@
   "sources": [
    "The Hobbit, chapter 12"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Inside_Information"
+   ]
+  }
  },
  {
   "id": "lore:hob-13",
@@ -606,7 +630,13 @@
   "sources": [
    "The Hobbit, chapter 13"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Not_at_Home"
+   ]
+  }
  },
  {
   "id": "lore:hob-14",
@@ -652,7 +682,13 @@
   "sources": [
    "The Hobbit, chapter 14"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Fire_and_Water"
+   ]
+  }
  },
  {
   "id": "lore:hob-15",
@@ -703,7 +739,13 @@
   "sources": [
    "The Hobbit, chapter 15"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/The_Gathering_of_the_Clouds"
+   ]
+  }
  },
  {
   "id": "lore:hob-16",
@@ -793,7 +835,13 @@
   "sources": [
    "The Hobbit, chapter 17"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/The_Clouds_Burst"
+   ]
+  }
  },
  {
   "id": "lore:hob-18",
@@ -843,7 +891,13 @@
   "sources": [
    "The Hobbit, chapter 18"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/The_Return_Journey"
+   ]
+  }
  },
  {
   "id": "lore:hob-19",
@@ -894,6 +948,12 @@
   "sources": [
    "The Hobbit, chapter 19"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/The_Last_Stage"
+   ]
+  }
  }
 ]

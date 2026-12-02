@@ -60,4 +60,19 @@ This pass added five modules and closed three Low items of the list above. Each 
 - **Low item 17: done.** The menu has **All places of this sheet**: every place by kind, main places first. The list fills when it opens for the first time on a sheet.
 - **Card footer.** A card that passed the fact check of December 2026 shows one line with its reference pages (`.checked`).
 
+### Code review of the new modes (2 December 2026)
+
+A second model reviewed the five modules and confirmed 12 defects by test. All 12 are corrected:
+
+- The read-along cannot leave an open bar when the reader closes it during a sheet change. The timeline does not open on a wrong sheet.
+- A card that opens stops a playing timeline on every device, so the map stays at the place of the card. On an upright phone the timeline also stops below the card sheet.
+- Space presses the focused control. A modal dialog takes all keys: the journey, the timeline, and the read-along below it get none.
+- The layers of the modes (`#stages`, `#tl-layer`, `#tour-layer`) are inert below a modal dialog.
+- The address follows the state: `tl=<day>` and `tree=<id>` exist only while the timeline or a tree is open, and `fx=0` and `models=0` leave the address when the reader uses the switch. A start with `?tl=` and `?card=` keeps the card.
+- The list of companies below the day slider is built one time (focus stays on the button), and each button sits in a list item, so a screen reader announces a toggle button.
+- The atmosphere and the timeline ask for no frames while a modal dialog hides the map.
+- The day slider is 44 px high on touch screens. The Speed button announces its value. A film scene with no time of its own also shows its span on the second disc.
+
+For module authors: `MOD.covered` is true while a modal dialog hides the map; `MOD.urlState` takes a function that writes or removes the parameter of a module; `MOD.syncUrl()` rewrites the address; a mode object can have `onCard()`.
+
 Still open after this pass: the `!important` cleanup of item 13 (10 remain), the rest of item 16, and the tests on real devices that the list above names. The new modes were tested in simulated browsers only.

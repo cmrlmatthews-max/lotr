@@ -154,7 +154,7 @@ Select **Ask the loremaster** to ask a question in your own words, for example "
 
 ## Art and setting
 
-- **Card pictures.** 102 cards have a picture at the top. 24 are on the Númenor and Aman sheets (13 places and regions, 4 peoples, 7 events). 24 are things, for example the One Ring, the Arkenstone, Sting, and the Silmarils. Of the other 54: 30 are places (22 in Middle-earth, 8 in Beleriand). 12 are peoples, for example Hobbits, Rohirrim, Dwarves, Ents, Noldor, and Sindar. 12 are battles, for example the Hornburg, the Pelennor Fields, the Battle of Five Armies, and the Fall of Gondolin.
+- **Card pictures.** 116 cards have a picture at the top. 58 are places, regions, and realms (34 on the Middle-earth sheet, 10 in Beleriand, 7 in Númenor, 7 in Aman). 24 are things, for example the One Ring, the Arkenstone, Sting, and the Silmarils. 16 are peoples, for example Hobbits, Rohirrim, Dwarves, Ents, Noldor, and Sindar. 18 are battles and other events, for example the Hornburg, the Pelennor Fields, the Battle of Five Armies, and the Fall of Gondolin.
 - **Landmark drawings.** The 30 places with a picture also show a small sepia drawing on the map. 16 show at all distances. The other 14 show only when the view is near. The checkbox **Landmark drawings** hides them.
 - **3D landmarks.** 14 strongholds have a small 3D model: Minas Tirith, Orthanc, Barad-dûr, Minas Morgul, the Black Gate, the Hornburg, Edoras, the Argonath, Weathertop, Dol Guldur, Gondolin, Armenelos, Tirion, and the Two Trees. The model takes the place of the drawing when the view is near. Code builds each model from plain shapes in the colors of the map. The checkbox **3D landmarks** hides them. `source/models.js` holds them.
 - **Atmosphere.** Smoke and a red glow rise from Mount Doom. A red light burns on Barad-dûr and a dark shadow lies on Mordor. Mist lies on the Dead Marshes and smoke rises from Thangorodrim. The Two Trees give light in Aman. The sea has a faint moving light, and faint cloud shadows move over the land. The checkbox **Atmosphere** stops all of these. A phone shows fewer of them, and the setting "reduce motion" of the device stops the movement. `source/fx.js` holds them.
@@ -174,7 +174,7 @@ Select **Ask the loremaster** to ask a question in your own words, for example "
 
 An AI model wrote the card text in its own words. A second model then examined each card and corrected errors. For the 389 person, thing, and new-place cards, the review changed 324 cards and corrected 229 serious errors (a wrong fact, a wrong place link, or a film invention in the book text). The change logs are in `source/cards/review_A.md` to `review_D.md` (Middle-earth) and `source/cards-beleriand/review_X.md` to `review_Z.md` (Beleriand). For the 353 knowledge entries, the review changed 308 entries and corrected 238 serious errors (most often an event told in the wrong chapter, a wrong date, or a wrong name). The change logs are in `source/knowledge/review_know_1.md` to `review_know_8.md`. For the 116 cards and 46 link sets of the Númenor and Aman sheets, the review changed 74 and corrected 34 serious errors. The change logs are in `source/cards-numenor/` and `source/cards-aman/` (`review_places.md`, `review_realms_events.md`, and `geo_review.json` for positions). Errors are still possible. Cards with low confidence need a check against the books.
 
-**Fact check, December 2026.** A new pass compares each card of medium or low confidence with reference pages on the web, most often Tolkien Gateway. One model reads the pages and proposes a correction. A second model, which knows the books well, examines each correction. It accepts the correction, changes it, or rejects it. A card that passed shows the line **Fact check, December 2026** with links to the pages. <!-- fc-numbers -->At this time the pass covers 319 of the 1,005 cards in its scope. It changed the text of 60 cards and raised the confidence of 162 cards. The other cards follow.<!-- /fc-numbers --> The reference pages are fan-made sites. They can have errors too. The published books stay the measure.
+**Fact check, December 2026.** A new pass compares each card of medium or low confidence with reference pages on the web, most often Tolkien Gateway. One model reads the pages and proposes a correction. A second model, which knows the books well, examines each correction. It accepts the correction, changes it, or rejects it. A card that passed shows the line **Fact check, December 2026** with links to the pages. <!-- fc-numbers -->At this time the pass covers 714 of the 1,025 cards in its scope. It changed the text of 151 cards and raised the confidence of 306 cards. The other cards follow.<!-- /fc-numbers --> The reference pages are fan-made sites. They can have errors too. The published books stay the measure.
 
 ## Map data and license
 
@@ -208,16 +208,16 @@ An AI model wrote the card text in its own words. A second model then examined e
 - The data set stops at straight lines in the east, the north, and the south-east. The map shows plain paper there.
 - The data set has borders for Gondor, Rohan, and Mordor only. Other realms show a name at their centre.
 - Some names in the data set do not come from the books. Their cards say this.
-- Card pictures exist for 108 of the 1533 cards. Named persons have no picture.
+- Card pictures exist for 116 of the 1533 cards. Named persons have no picture.
 - 75 of the 321 person and thing cards have medium confidence. Check these against the books before you rely on them.
 - Film and series text is empty on many person and thing cards. The writers left it empty when they were not sure.
-- 268 of the 353 knowledge entries have medium confidence. The writers and the reviewers worked from their knowledge of the books, not from the book text. Check dates and chapter details against the books before you rely on them.
+- 182 of the 353 knowledge entries have medium confidence, and 1 have low confidence. The writers and the reviewers worked from their knowledge of the books, not from the book text. Check dates and chapter details against the books before you rely on them.
 - The loremaster test used a simulated API. No test called the real Anthropic API, because the builder had no key. If the first real question shows an error, the error text says what to do.
 - The loremaster can make errors, also in text that it gives a card for. The card is the source: open it to check.
 - The Aman sheet is a model with little support from the books. Do not use it as a source for where a place is.
-- 63 of the 116 map cards on the two new sheets have medium confidence, and 7 have low confidence.
+- 62 of the 116 map cards on the two new sheets have medium confidence, and 6 have low confidence.
 - The phone layout was tested in a simulated iPhone only (Chromium with touch emulation). No test used a real iPhone, Safari, or the Home Screen mode.
-- The file is about 25 MB. The first load can take some seconds.
+- The file is about 26 MB. The first load can take some seconds.
 - Film times are approximate. For *The Fellowship of the Ring* and *The Two Towers* they come from a list of scene lengths. For the other four films only some scenes have a published time. Your disc or stream can differ by some seconds, and by more if it has a different cut.
 - The timeline gives one position for each company on each day. Between two dated stages the position is an estimate along the route.
 - The 3D landmarks are plain shapes that suggest each place. They do not follow the descriptions in the books in every detail.

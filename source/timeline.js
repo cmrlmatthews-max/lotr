@@ -49,7 +49,7 @@ export function initTimeline(M) {
 
   /* ----- the bar ----- */
   const part = document.createElement('div'); part.className = 'jb'; part.dataset.m = 'tl'; part.hidden = true;
-  part.innerHTML = `<div class="row"><span class="tl-title"><span class="pre">The War of the Ring, </span>day by day</span><button id="tl-prev" title="One day back (←)" aria-label="One day back">◀</button><button id="tl-play" title="Play or pause (space)">Play</button><button id="tl-next" title="One day on (→)" aria-label="One day on">▶</button><button id="tl-speed" title="Change the speed" aria-label="Speed">1×</button><button id="tl-close" title="Close the timeline (Esc)">Close</button></div>
+  part.innerHTML = `<div class="row"><span class="tl-title"><span class="pre">The War of the Ring, </span>day by day</span><button id="tl-prev" title="One day back (←)" aria-label="One day back">◀</button><button id="tl-play" title="Play or pause (space)">Play</button><button id="tl-next" title="One day on (→)" aria-label="One day on">▶</button><button id="tl-speed" title="Change the speed" aria-label="Speed 1×">1×</button><button id="tl-close" title="Close the timeline (Esc)">Close</button></div>
 <div class="tl-date"><b id="tl-day"></b><button id="tl-pe" title="Go to the event before this day (Shift ←)">◀ event</button><button id="tl-ne" title="Go to the next event (Shift →)">event ▶</button></div>
 <input id="tl-range" type="range" min="0" max="${ticks.length - 1}" step="1" value="0" aria-label="Day of the War of the Ring">
 <div id="tl-events" aria-live="off"></div><div id="tl-who" role="list" aria-label="Where each company is"></div>`;
@@ -58,7 +58,14 @@ export function initTimeline(M) {
   const range = $('#tl-range', part), dayEl = $('#tl-day', part), evEl = $('#tl-events', part), whoEl = $('#tl-who', part), playBtn = $('#tl-play', part), speedBtn = $('#tl-speed', part);
   const SPEEDS = [1, 3, 8]; let speed = 0;
   const st = { on: false, idx: 0, playing: false, focus: null, shown: -1, acc: 0 };
-  const mode = { name: 'tl', label: 'Timeline of the War of the Ring', stop: close };
+  const mode = { name: 'tl', label: 'Timeline of the War of the Ring', stop: close, onCard: () => { if (st.playing) setPlaying(false); } };   // a card opens: stop, so the map stays at the place of the card
+  // the list of companies below the slider: one button for each company, made one time (a rebuild on each update loses the keyboard focus)
+  const whoNone = document.createElement('p'); whoNone.className = 'muted'; whoNone.textContent = 'No company is on the road on this day.'; whoEl.append(whoNone);
+  for (const tr of tracks) {
+    const li = document.createElement('div'); li.setAttribute('role', 'listitem'); li.hidden = true;
+    li.innerHTML = `<button data-t="${tr.id}" style="--c:${tr.color}" aria-pressed="false"><i>${tr.letter}</i><b>${esc(tr.name)}</b><span></span></button>`;
+    whoEl.append(li); tr.li = li; tr.btn = li.firstChild; tr.where = tr.btn.lastChild; tr.whereText = '';
+  }
 
   function build() {   // lines and tokens; needs the Middle-earth sheet
     for (const tr of tracks) {
@@ -104,43 +111,54 @@ export function initTimeline(M) {
       evEl.innerHTML = ev.length ? ev.map(e => `<p>${e.a ? '<em>About this day.</em> ' : ''}${esc(e.t)} ${chips([...new Set([...e.at, ...e.cards])])}</p>`).join('') : '<p class="muted">The Tale of Years has no entry for this day.</p>';
       M.kbify(evEl); if (announce) M.say(`${dayText(day)}. ${ev.length ? ev.map(e => e.t).join(' ') : 'No entry for this day.'}`);
     }
-    whoEl.innerHTML = tracks.filter(tr => tr.pos).map(tr => { const p = tr.pos, s = tr.it.stages; const where = p.at >= 0 ? `at ${s[p.at].title}` : `on the way to ${s[p.to].title}`;
-      return `<button role="listitem" data-t="${tr.id}" class="${st.focus === tr.id ? 'act' : ''}" style="--c:${tr.color}" aria-pressed="${st.focus === tr.id}"><i>${tr.letter}</i><b>${esc(tr.name)}</b><span>${esc(where)}</span></button>`; }).join('') || '<p class="muted">No company is on the road on this day.</p>';
+    let any = false;
+    for (const tr of tracks) {
+      const p = tr.pos, s = tr.it.stages, on = st.focus === tr.id; tr.li.hidden = !p; if (!p) continue; any = true;
+      const where = p.at >= 0 ? `at ${s[p.at].title}` : `on the way to ${s[p.to].title}`; if (where !== tr.whereText) tr.where.textContent = tr.whereText = where;
+      if (tr.btn.classList.contains('act') !== on) { tr.btn.classList.toggle('act', on); tr.btn.setAttribute('aria-pressed', on); }
+    }
+    whoNone.hidden = any;
     M.dirty();
   }
   function setIdx(i, announce) { st.idx = M.clamp(i, 0, ticks.length - 1); update(announce); }
-  function setPlaying(p) { st.playing = p && st.idx < ticks.length - 1; playBtn.textContent = st.playing ? 'Pause' : 'Play'; if (!st.playing) setIdx(Math.round(st.idx)); M.dirty(); }
+  function setPlaying(p) { const was = st.playing; st.playing = p && st.idx < ticks.length - 1; playBtn.textContent = st.playing ? 'Pause' : 'Play'; if (!st.playing) setIdx(Math.round(st.idx)); if (was && !st.playing) M.syncUrl(); M.dirty(); }
   function focus(id, fly) {
     st.focus = st.focus === id && !fly ? null : id; const tr = tracks.find(x => x.id === st.focus);
     if (tr && tr.xy) M.flyTo(tr.xy[0], tr.xy[1], Math.min(M.camera.position.distanceTo(M.controls.target), 520 * M.VF), 1000);
     update(false);
   }
-  function jumpEvent(dir) { const cur = Math.round(st.idx); const nx = dir > 0 ? evTicks.find(i => i > cur) : [...evTicks].reverse().find(i => i < cur); if (nx !== undefined) { setPlaying(false); setIdx(nx, true); } }
-  async function open(day) {
+  const stepTo = i => { setPlaying(false); setIdx(i, true); M.syncUrl(); };   // a step by the reader: the day goes into the address
+  function jumpEvent(dir) { const cur = Math.round(st.idx); const nx = dir > 0 ? evTicks.find(i => i > cur) : [...evTicks].reverse().find(i => i < cur); if (nx !== undefined) stepTo(nx); }
+  async function open(day, keepCard) {
     if (!M.LAND || M.LAND.id !== 'me') await M.setLand('me');
-    if (st.on) { if (day) setIdx(ticks.findIndex(d => d >= day), true); return; }
-    st.on = true; st.shown = -1; st.focus = null; build(); M.closeCard(); M.openMode(mode); document.body.classList.remove('menu');
+    if (!M.LAND || M.LAND.id !== 'me') return;   // the reader chose another sheet while Middle-earth loaded
+    if (st.on) { if (day) { setIdx(ticks.findIndex(d => d >= day), true); M.syncUrl(); } return; }
+    st.on = true; st.shown = -1; st.focus = null; build(); if (!keepCard) M.closeCard(); M.openMode(mode); document.body.classList.remove('menu');
     const i = day ? ticks.findIndex(d => d >= day) : ticks.indexOf(tracks.find(t => t.id === 'journey:frodo')?.first ?? first);
     setIdx(i < 0 ? 0 : i, true);
-    if (M.camera.position.distanceTo(M.controls.target) < 900 * M.VF) M.flyTo(1060, 1130, 2150 * M.VF, 1200);
+    if (!M.cardOpen && M.camera.position.distanceTo(M.controls.target) < 900 * M.VF) M.flyTo(1060, 1130, 2150 * M.VF, 1200);
     const b = $('#tl-open'); if (b) { b.classList.add('act'); b.setAttribute('aria-pressed', 'true'); }
+    M.syncUrl();
   }
   function close() {
     if (!st.on) return; st.on = false; st.playing = false; playBtn.textContent = 'Play'; drop(); M.closeMode(mode);
     const b = $('#tl-open'); if (b) { b.classList.remove('act'); b.setAttribute('aria-pressed', 'false'); }
+    M.syncUrl();
   }
+  M.urlState.push(p => { if (st.on) p.set('tl', String(Math.floor(dayAt(Math.round(st.idx)) + 1e-6))); else p.delete('tl'); });   // ?tl=<day> while the timeline is open
   part.addEventListener('click', e => {
     const b = e.target.closest('button,[data-go]'); if (!b) return;
-    if (b.id === 'tl-play') setPlaying(!st.playing); else if (b.id === 'tl-prev') { setPlaying(false); setIdx(Math.round(st.idx) - 1, true); } else if (b.id === 'tl-next') { setPlaying(false); setIdx(Math.round(st.idx) + 1, true); }
+    if (b.id === 'tl-play') setPlaying(!st.playing); else if (b.id === 'tl-prev') stepTo(Math.round(st.idx) - 1); else if (b.id === 'tl-next') stepTo(Math.round(st.idx) + 1);
     else if (b.id === 'tl-pe') jumpEvent(-1); else if (b.id === 'tl-ne') jumpEvent(1); else if (b.id === 'tl-close') close();
-    else if (b.id === 'tl-speed') { speed = (speed + 1) % SPEEDS.length; speedBtn.textContent = SPEEDS[speed] + '×'; }
+    else if (b.id === 'tl-speed') { speed = (speed + 1) % SPEEDS.length; speedBtn.textContent = SPEEDS[speed] + '×'; speedBtn.setAttribute('aria-label', `Speed ${SPEEDS[speed]}×`); }
     else if (b.dataset.t) focus(b.dataset.t, false); else if (b.dataset.go) { setPlaying(false); M.select(b.dataset.go); }
   });
   range.addEventListener('input', () => { setPlaying(false); setIdx(+range.value, false); });
-  range.addEventListener('change', () => M.say(dayText(st.shown)));
+  range.addEventListener('change', () => { M.say(dayText(st.shown)); M.syncUrl(); });
   layer.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; if (b.dataset.t) focus(b.dataset.t, true); else if (b.dataset.go) { setPlaying(false); M.select(b.dataset.go); } });
   M.hooks.frame.push(dt => {
     if (!st.on || !st.playing) return false;
+    if (mode.suspended || M.covered) { setPlaying(false); return false; }   // hidden below a card or a dialog: do not go on unseen
     if (M.RM) { st.acc += dt; if (st.acc < 1.1 / SPEEDS[speed]) return false; st.acc = 0; setIdx(Math.round(st.idx) + 1, false); }   // reduced motion: whole days, no glide
     else setIdx(st.idx + dt * 0.9 * SPEEDS[speed], false);
     if (st.idx >= ticks.length - 1) setPlaying(false);
@@ -158,7 +176,7 @@ export function initTimeline(M) {
   M.hooks.key.push(e => {
     if (!st.on || M.MODE !== mode || mode.suspended) return false;
     if (e.key === ' ') { setPlaying(!st.playing); return true; }
-    if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { const d = e.key === 'ArrowRight' ? 1 : -1; if (e.shiftKey) jumpEvent(d); else { setPlaying(false); setIdx(Math.round(st.idx) + d, true); } return true; }
+    if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { const d = e.key === 'ArrowRight' ? 1 : -1; if (e.shiftKey) jumpEvent(d); else stepTo(Math.round(st.idx) + d); return true; }
     return false;
   });
   M.hooks.land.push(L => {   // the entry in the menu, at the top of the journeys of the Middle-earth sheet
@@ -167,6 +185,6 @@ export function initTimeline(M) {
     b.addEventListener('click', e => { e.stopPropagation(); document.body.classList.remove('menu'); st.on ? close() : open(); });
   });
   const urlDay = M.params.get('tl');   // ?tl=1 opens the timeline; ?tl=<day number> opens it on that day
-  if (urlDay) { const iv = setInterval(() => { if (window.__ready) { clearInterval(iv); open(+urlDay > 1 ? +urlDay : 0); } }, 200); }
+  if (urlDay) { const iv = setInterval(() => { if (window.__ready) { clearInterval(iv); open(+urlDay > 1 ? +urlDay : 0, !!M.params.get('card')); } }, 200); }   // with ?card= too: the card stays open
   return { open, close, setDay: d => setIdx(ticks.findIndex(x => x >= d), false), setPlaying, focus, state: st, tracks, ticks, dayText };
 }

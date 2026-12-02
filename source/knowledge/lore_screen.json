@@ -926,7 +926,13 @@
   "sources": [
    "The Fellowship of the Ring and The Two Towers (for comparison)"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/The_Lord_of_the_Rings_(1978_film)"
+   ]
+  }
  },
  {
   "id": "lore:screen-rankin-bass",
@@ -953,7 +959,14 @@
   "sources": [
    "The Hobbit and The Return of the King (for comparison)"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/The_Hobbit_(1977_film)",
+    "https://tolkiengateway.net/wiki/The_Return_of_the_King_(1980_film)"
+   ]
+  }
  },
  {
   "id": "lore:screen-bbc-radio",
@@ -981,7 +994,13 @@
   "sources": [
    "The Lord of the Rings (for comparison)"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/The_Lord_of_the_Rings_(1981_radio_series)"
+   ]
+  }
  },
  {
   "id": "lore:screen-war-of-the-rohirrim",
@@ -1019,6 +1038,12 @@
   "sources": [
    "The Lord of the Rings, Appendix A (The House of Eorl)"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/The_Lord_of_the_Rings:_The_War_of_the_Rohirrim"
+   ]
+  }
  }
 ]

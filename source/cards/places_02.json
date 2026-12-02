@@ -517,7 +517,13 @@
   "sources": [
    "The Lord of the Rings, Prologue"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Rushey"
+   ]
+  }
  },
  {
   "id": "TO088",
@@ -525,7 +531,7 @@
   "kind": "Hobbit village",
   "tier": 3,
   "blurb": "A village by the Hills of Scary in the Eastfarthing, with a quarry.",
-  "book": "Scary is a hobbit village in the northern Eastfarthing of the Shire, below the Hills of Scary. It has a stone quarry. It plays no part in the main story.",
+  "book": "Scary is a hobbit village in the northern Eastfarthing of the Shire, below the Hills of Scary. It has a stone quarry. In T.A. 3019 the ruffians store loot in its quarries, and Fredegar Bolger's rebels hide in the hills.",
   "film": "",
   "series": "",
   "facts": {
@@ -541,7 +547,13 @@
    "The Return of the King, Book VI",
    "The Lord of the Rings, Prologue"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Scary"
+   ]
+  }
  },
  {
   "id": "TO089",
@@ -589,7 +601,13 @@
   "sources": [
    "The Lord of the Rings, Prologue"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Standelf"
+   ]
+  }
  },
  {
   "id": "TO091",
@@ -597,7 +615,7 @@
   "kind": "Hobbit village",
   "tier": 3,
   "blurb": "A village in the Eastfarthing beside the Stock-brook, north of the Marish.",
-  "book": "Stock is a hobbit village in the Eastfarthing of the Shire, on the Stock-brook north of the Marish. The Golden Perch inn stands here. Frodo and his friends pass close by on their way to the Bucklebury Ferry in T.A. 3018.",
+  "book": "Stock is a hobbit village in the Eastfarthing of the Shire, on the Stock-brook at the northern edge of the Marish. The Golden Perch inn stands here. Frodo and his friends avoid Stock on their way to the Bucklebury Ferry in T.A. 3018, to Pippin's regret.",
   "film": "",
   "series": "",
   "facts": {
@@ -614,7 +632,13 @@
   "sources": [
    "The Fellowship of the Ring, Book I"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Stock"
+   ]
+  }
  },
  {
   "id": "TO093",
@@ -640,20 +664,26 @@
    "The Lord of the Rings, Appendix A",
    "The Fellowship of the Ring, Book II"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Tharbad"
+   ]
+  }
  },
  {
   "id": "TO094",
   "title": "Tighfield",
   "kind": "Hobbit village",
   "tier": 3,
-  "blurb": "A village in the Westfarthing of the Shire.",
-  "book": "Tighfield is a hobbit village in the Westfarthing of the Shire. Several of Sam Gamgee's kin were rope-makers there, among them his uncle Andy. The story does not visit it.",
+  "blurb": "A Shire village known as the home of the Gamgee rope-makers.",
+  "book": "Tighfield is a hobbit village in the Shire. The books do not give its exact place. Sam Gamgee's forebears were rope-makers there, and his uncle Andy kept a rope-walk there. Sam's father Hamfast left it to garden in Hobbiton. The story does not visit it.",
   "film": "",
   "series": "",
   "facts": {
    "Realm": "The Shire",
-   "Location": "Westfarthing",
+   "Location": "The Shire, exact place not given",
    "People": "Hobbits"
   },
   "related": [
@@ -662,7 +692,13 @@
   "sources": [
    "The Lord of the Rings, Appendix C"
   ],
-  "confidence": "low"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Tighfield"
+   ]
+  }
  },
  {
   "id": "TO096",
@@ -685,7 +721,13 @@
   "sources": [
    "The Lord of the Rings, Prologue"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Tookbank"
+   ]
+  }
  },
  {
   "id": "TO097",
@@ -737,7 +779,13 @@
   "sources": [
    "The Return of the King, Book V"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Underharrow"
+   ]
+  }
  },
  {
   "id": "TO101",
@@ -761,7 +809,13 @@
   "sources": [
    "The Fellowship of the Ring, Book I"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Hobbiton"
+   ]
+  }
  },
  {
   "id": "TO102",
@@ -786,7 +840,13 @@
    "The Lord of the Rings, Appendix B",
    "The Lord of the Rings, Prologue"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Undertowers"
+   ]
+  }
  },
  {
   "id": "TO103",
@@ -811,7 +871,13 @@
   "sources": [
    "The Return of the King, Book V"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Upbourn"
+   ]
+  }
  },
  {
   "id": "TO107",
@@ -819,7 +885,7 @@
   "kind": "Hobbit town",
   "tier": 3,
   "blurb": "A Westfarthing town on the Great East Road.",
-  "book": "Waymeet is a hobbit town in the Westfarthing of the Shire, on the East Road. Roads from several parts of the Westfarthing meet here. It is not visited in the story.",
+  "book": "Waymeet is a hobbit town in the Westfarthing of the Shire, on the East Road. Smaller roads from Little Delving in the north and from Tookland and the Southfarthing meet here. In T.A. 3019 the ruffians keep a post here, and their men march from it toward Bywater.",
   "film": "",
   "series": "",
   "facts": {
@@ -834,7 +900,13 @@
   "sources": [
    "The Return of the King, Book VI"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Waymeet"
+   ]
+  }
  },
  {
   "id": "TO108",
@@ -857,7 +929,13 @@
   "sources": [
    "The Lord of the Rings, Prologue"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Whitfurrows"
+   ]
+  }
  },
  {
   "id": "TO109",
@@ -880,7 +958,13 @@
   "sources": [
    "The Lord of the Rings, Prologue"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Whitwell"
+   ]
+  }
  },
  {
   "id": "TO110",
@@ -903,7 +987,13 @@
   "sources": [
    "The Lord of the Rings, Prologue"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Willowbottom"
+   ]
+  }
  },
  {
   "id": "TO111",
@@ -927,6 +1017,12 @@
   "sources": [
    "The Lord of the Rings, Prologue"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Woodhall"
+   ]
+  }
  }
 ]

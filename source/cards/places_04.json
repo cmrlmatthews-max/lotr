@@ -5,7 +5,7 @@
   "kind": "Tower of Dol Amroth",
   "tier": 3,
   "blurb": "A tower at the haven of Dol Amroth in southern Gondor, looking out over the sea.",
-  "book": "Its Sindarin name is Tirith Aear. The map places it at Dol Amroth, the seat of the Princes of Dol Amroth in Belfalas, facing the Bay of Belfalas. I cannot confirm this tower in the books.",
+  "book": "Its Sindarin name is Tirith Aear. Tolkien places it in or near Dol Amroth, the seat of the Princes of Dol Amroth in Belfalas. It appears in The Adventures of Tom Bombadil, in the Preface and in the poem about the Man in the Moon.",
   "film": "",
   "series": "",
   "facts": {
@@ -21,7 +21,13 @@
    "The Lord of the Rings, Appendix A",
    "Unfinished Tales"
   ],
-  "confidence": "low"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Sea-ward_Tower"
+   ]
+  }
  },
  {
   "id": "BU053",
@@ -29,7 +35,7 @@
   "kind": "Rohirric dale",
   "tier": 3,
   "blurb": "A holding in the Westfold of Rohan, linked to the Rohirrim captain Grimbold.",
-  "book": "Grimslade lies in the Westfold of Rohan, close to the lands around Helm's Deep. Grimbold, a captain of the Westfold, takes his byname from the place. He leads Rohirrim men on the ride to Gondor and falls in the war.",
+  "book": "Grimslade lies in the Westfold of Rohan. Its exact site is not known. Grimbold, a captain of the Westfold, dwells there and is called Grimbold of Grimslade. He leads Westfold men on the ride to Gondor and is slain at the Pelennor.",
   "film": "",
   "series": "",
   "facts": {
@@ -44,7 +50,14 @@
   "sources": [
    "The Lord of the Rings, The Return of the King, Book V"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Grimslade",
+    "https://tolkiengateway.net/wiki/Grimbold"
+   ]
+  }
  },
  {
   "id": "BU061",
@@ -52,14 +65,14 @@
   "kind": "Elven smiths' guild house",
   "tier": 2,
   "blurb": "The hall of the jewel-smiths of Eregion, the guild that helped to forge the Rings of Power.",
-  "book": "The Mírdain, or Gwaith-i-Mírdain, were the Elven jewel-smiths of Eregion, a Noldorin realm west of Moria. Their greatest craftsman was Celebrimbor, a descendant of Fëanor. Their city was Ost-in-Edhil.\n\nTaught by Sauron in his fair disguise, they made the Rings of Power in the Second Age. Celebrimbor made the Three Rings in secret. When Sauron invaded Eregion about S.A. 1697, Ost-in-Edhil was destroyed and the guild was broken.",
+  "book": "The Mírdain, or Gwaith-i-Mírdain, were the Elven jewel-smiths of Eregion, a Noldorin realm west of Moria. Their greatest craftsman was Celebrimbor, a descendant of Fëanor. Their city was Ost-in-Edhil.\n\nTaught by Sauron in his fair disguise, they made the Rings of Power in the Second Age. Celebrimbor made the Three Rings in secret. Sauron invaded Eregion in S.A. 1695. Ost-in-Edhil fell in S.A. 1697 and the guild was broken.",
   "film": "",
   "series": "The series shows Celebrimbor's forge at Ost-in-Edhil, where he works with Annatar, Sauron in disguise, on the Rings.",
   "facts": {
    "Realm": "Eregion",
    "People": "Noldor, led by Celebrimbor",
    "Era": "Second Age",
-   "Fate": "Destroyed in Sauron's war, about S.A. 1697"
+   "Fate": "Destroyed in Sauron's war, S.A. 1695 to 1697"
   },
   "related": [
    "TO079",
@@ -70,7 +83,13 @@
    "The Silmarillion, Of the Rings of Power",
    "The Lord of the Rings, Appendix B"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Elves_of_Eregion"
+   ]
+  }
  },
  {
   "id": "BU063",
@@ -119,7 +138,13 @@
   "sources": [
    "The Hobbit, Chapter 9"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Huts_of_the_raft-elves"
+   ]
+  }
  },
  {
   "id": "BU066",
@@ -143,7 +168,13 @@
   "sources": [
    "The Lord of the Rings, Appendix A"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/King's_House"
+   ]
+  }
  },
  {
   "id": "BU067",
@@ -224,15 +255,15 @@
  {
   "id": "BU071",
   "title": "Old Grange",
-  "kind": "Hobbit house",
+  "kind": "Hobbiton granary",
   "tier": 3,
-  "blurb": "A house in the Hobbiton area of the Shire, shown on the Shire map.",
-  "book": "The Old Grange is a hobbit house near Hobbiton and Bywater in the Shire. It appears on the map of the Shire. I cannot confirm its place in the story.",
+  "blurb": "A granary in Hobbiton, torn down during the Scouring of the Shire.",
+  "book": "The Old Grange is a granary in Hobbiton, just down the hill from Bag End and north of the Water. It is torn down during the Scouring of the Shire, and tarred sheds are built in its place.",
   "film": "",
   "series": "",
   "facts": {
    "Realm": "The Shire",
-   "Place": "Near Hobbiton"
+   "Place": "Hobbiton"
   },
   "related": [
    "TO050",
@@ -242,7 +273,13 @@
   "sources": [
    "The Lord of the Rings, map of the Shire"
   ],
-  "confidence": "low"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Old_Grange"
+   ]
+  }
  },
  {
   "id": "BU072",
@@ -250,7 +287,7 @@
   "kind": "Hobbiton water mill",
   "tier": 3,
   "blurb": "The old water mill at Hobbiton, owned by the Sandymans before the Scouring of the Shire.",
-  "book": "The Old Mill stands on the Water at Hobbiton and belongs to the Sandyman family. Ted Sandyman works there with his father. During the Scouring of the Shire, it is torn down and a larger mill full of noise and smoke is built for Sharkey. After the war, the hobbits clear the new mill away.",
+  "book": "The Old Mill stands on the Water at Hobbiton and belongs to the Sandyman family. Ted Sandyman is the miller's son. During the Scouring of the Shire, it is torn down and a larger brick mill full of noise and smoke is built in its place. After Sharkey falls, the hobbits clear the new mill away.",
   "film": "",
   "series": "",
   "facts": {
@@ -266,7 +303,13 @@
   "sources": [
    "The Lord of the Rings, The Return of the King, Book VI"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Old_Mill"
+   ]
+  }
  },
  {
   "id": "BU073",
@@ -292,7 +335,13 @@
    "The Lord of the Rings, The Fellowship of the Ring, Book II",
    "The Hobbit, Chapter 7"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Rhosgobel"
+   ]
+  }
  },
  {
   "id": "BU074",
@@ -317,7 +366,13 @@
   "sources": [
    "The Lord of the Rings, The Fellowship of the Ring, Book II"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Second_Hall"
+   ]
+  }
  },
  {
   "id": "BU075",
@@ -342,7 +397,13 @@
    "The Lord of the Rings, Prologue",
    "The Return of the King, Book VI"
   ],
-  "confidence": "low"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Shirriff-house"
+   ]
+  }
  },
  {
   "id": "BU080",
@@ -366,7 +427,13 @@
   "sources": [
    "The Lord of the Rings, The Return of the King, Book V"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Tower_Hall"
+   ]
+  }
  },
  {
   "id": "BU081",
@@ -390,7 +457,13 @@
   "sources": [
    "The Lord of the Rings, Prologue"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Town_Hole"
+   ]
+  }
  },
  {
   "id": "BU082",
@@ -414,7 +487,13 @@
   "sources": [
    "The Lord of the Rings, The Fellowship of the Ring, Book II"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Twenty-first_Hall"
+   ]
+  }
  },
  {
   "id": "BU083",
@@ -440,7 +519,13 @@
   "sources": [
    "The Lord of the Rings, The Return of the King, Book VI"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Two_Watchers"
+   ]
+  }
  },
  {
   "id": "BU085_54",
@@ -467,7 +552,13 @@
    "Unfinished Tales, The Battles of the Fords of Isen",
    "The Lord of the Rings, Appendix A"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Halifirien"
+   ]
+  }
  },
  {
   "id": "BU085_55",
@@ -491,7 +582,13 @@
   "sources": [
    "The Lord of the Rings, The Return of the King, Book V"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Calenhad"
+   ]
+  }
  },
  {
   "id": "BU085_57",
@@ -514,7 +611,13 @@
   "sources": [
    "The Lord of the Rings, The Return of the King, Book V"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Erelas"
+   ]
+  }
  },
  {
   "id": "BU085_58",
@@ -538,7 +641,13 @@
   "sources": [
    "The Lord of the Rings, The Return of the King, Book V"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Nardol"
+   ]
+  }
  },
  {
   "id": "BU085_65",
@@ -546,12 +655,12 @@
   "kind": "Beacon hill of Gondor",
   "tier": 3,
   "blurb": "One of the seven beacon hills of Gondor, second from Minas Tirith.",
-  "book": "Eilenach is the second beacon hill west of Minas Tirith. It lies on a height above the Drúadan Forest. Its watchmen light the fire when they see the beacon of Amon Dîn burning to the east.",
+  "book": "Eilenach is the second beacon hill west of Minas Tirith. It is the highest point within the Drúadan Forest. Its watchmen light the fire when they see the beacon of Amon Dîn burning to the east.",
   "film": "",
   "series": "",
   "facts": {
    "Realm": "Gondor",
-   "Region": "Above the Drúadan Forest",
+   "Region": "Within the Drúadan Forest",
    "Role": "Beacon, second from Minas Tirith"
   },
   "related": [
@@ -562,7 +671,13 @@
   "sources": [
    "The Lord of the Rings, The Return of the King, Book V"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Eilenach"
+   ]
+  }
  },
  {
   "id": "BU085_66",
@@ -611,7 +726,13 @@
   "sources": [
    "The Lord of the Rings, The Two Towers, Book III"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Wellinghall"
+   ]
+  }
  },
  {
   "id": "BU088",
@@ -619,12 +740,12 @@
   "kind": "Weir in the Shire",
   "tier": 3,
   "blurb": "A place name on the Shire map, near the Withywindle and the Brandywine.",
-  "book": "This name comes from the map data set. I cannot confirm it in The Hobbit, The Lord of the Rings, The Silmarillion or Unfinished Tales. The map places it near where the Withywindle meets the Brandywine.",
+  "book": "The Withy-weir is a weir across the river Withywindle, above the Windle-reach. Tom Bombadil passes it in the poem about his boat trip.",
   "film": "",
   "series": "",
   "facts": {
    "Realm": "Eriador, by the Old Forest",
-   "Place": "Near the Withywindle"
+   "Place": "On the Withywindle, above the Windle-reach"
   },
   "related": [
    "RI083",
@@ -634,7 +755,13 @@
   "sources": [
    "The Lord of the Rings, map of the Shire"
   ],
-  "confidence": "low"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Withy-weir"
+   ]
+  }
  },
  {
   "id": "BU006",
@@ -657,7 +784,13 @@
   "sources": [
    "The Return of the King, Book V"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Old_Guesthouse"
+   ]
+  }
  },
  {
   "id": "BU089",
@@ -665,7 +798,7 @@
   "kind": "Dungeons of Mordor",
   "tier": 3,
   "blurb": "A place name from the map data, linked to Sauron's dungeons at Barad-dûr.",
-  "book": "This name comes from the map data set. I do not have a confirmed book source for it. It is placed at Barad-dûr in Mordor, which suggests the dungeons of the Dark Tower.",
+  "book": "The Black Pits are dungeons of torment below Barad-dûr, Sauron's tower in Mordor. In the Tower of Cirith Ungol, Shagrat names them when he curses Gorbag and warns Snaga.",
   "film": "",
   "series": "",
   "facts": {
@@ -680,7 +813,13 @@
   "sources": [
    "The Lord of the Rings, The Return of the King"
   ],
-  "confidence": "low"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Black_Pits"
+   ]
+  }
  },
  {
   "id": "BU090",
@@ -706,6 +845,12 @@
    "The Hobbit, Chapters 6 and 7",
    "The Lord of the Rings, The Fellowship of the Ring, Book II"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://www.tolkiengateway.net/wiki/Great_Shelf"
+   ]
+  }
  }
 ]

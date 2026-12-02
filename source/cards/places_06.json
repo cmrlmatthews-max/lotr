@@ -5,7 +5,7 @@
   "kind": "Shire hobbit settlement",
   "tier": 3,
   "blurb": "A small Shire place whose name means badger burrowings, in the east of the Shire.",
-  "book": "Brockenbores, also spelled Brockenborings, is a minor Shire place name. It is said to mean badger burrowings and appears on the Shire map rather than in any scene.",
+  "book": "Brockenbores, also spelled Brockenborings, is a Shire place in the northern part of the Eastfarthing. The name is said to mean badger burrowings. While Saruman's ruffians rule the Shire, Fredegar Bolger leads a band of hobbit rebels who hide there until they are caught.",
   "film": "",
   "series": "",
   "facts": {
@@ -17,17 +17,23 @@
    "TO050"
   ],
   "sources": [
-   "The Lord of the Rings, Prologue and map of the Shire"
+   "The Lord of the Rings, Book VI, Chapter 8, and the map of the Shire"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Brockenborings"
+   ]
+  }
  },
  {
   "id": "CA006",
   "title": "Front Porch",
   "kind": "Cave entrance",
   "tier": 3,
-  "blurb": "A cave entrance on the eastern side of the Misty Mountains, listed in the map data set.",
-  "book": "This name comes from the map data set. I do not have a confirmed book source for it.",
+  "blurb": "A cave on the High Pass of the Misty Mountains where Goblins ambushed Thorin's company.",
+  "book": "The Front Porch is a cave on the High Pass of the Misty Mountains. In The Hobbit, Goblins use it to seize Thorin's company.",
   "film": "",
   "series": "",
   "facts": {
@@ -35,9 +41,15 @@
   },
   "related": [],
   "sources": [
-   "Map data set"
+   "The Hobbit, Chapter 4"
   ],
-  "confidence": "low"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Front_Porch"
+   ]
+  }
  },
  {
   "id": "CA007",
@@ -169,7 +181,7 @@
   "kind": "Waterfall at Moria's west gate",
   "tier": 2,
   "blurb": "A stream and falls near the western approach to the Doors of Durin.",
-  "book": "The Stair Falls lie near the Dimrill Stair, where the road climbs toward the Doors of Durin. The water falls down steep rock and feeds the dark pool in front of the west wall of Moria.\n\nThe Fellowship follows this path in January T.A. 3019 after failing to cross Caradhras. The Watcher in the Water lives in the pool nearby and seizes Frodo.\n\nThe Fellowship then enters Moria through the Doors.",
+  "book": "The Stair Falls are the falls of the Sirannon, the Gate-stream, below the west wall of Moria. A stair cut into the cliff beside them climbs toward the Doors of Durin. The stream is blocked there and spreads into a dark pool before the cliff.\n\nThe Fellowship follows this path in January T.A. 3019 after failing to cross Caradhras. The Watcher in the Water lives in the pool nearby and seizes Frodo.\n\nThe Fellowship then enters Moria through the Doors.",
   "film": "",
   "series": "",
   "facts": {
@@ -185,7 +197,13 @@
   "sources": [
    "The Fellowship of the Ring, Book II"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Stair_Falls"
+   ]
+  }
  },
  {
   "id": "GR001",
@@ -219,7 +237,7 @@
   "kind": "Royal burial mounds of Rohan",
   "tier": 2,
   "blurb": "The grassy burial mounds of the Kings of Rohan outside Edoras.",
-  "book": "The Barrowfield lies below the hill of Edoras, in front of the hill's western slopes. Green mounds rise there, covered with white flowers called simbelmynë, or evermind.\n\nThe Kings of Rohan are buried in these mounds. The first line of the kings begins with Eorl the Young, who founded the realm in T.A. 2510. The mounds of the second line follow.\n\nKing Théoden's son Théodred is buried there in T.A. 3019. After the war, Théoden is brought back from Gondor and laid in a mound, and the people hold a great feast.",
+  "book": "The Barrowfield lies below the hill of Edoras, in front of the hill's western slopes. Green mounds rise there, covered with white flowers called simbelmynë, or evermind.\n\nThe Kings of Rohan are buried in these mounds. The first line of the kings begins with Eorl the Young, who founded the realm in T.A. 2510. The mounds of the second line follow.\n\nKing Théoden's son Théodred falls at the Fords of Isen in T.A. 3019. He is buried at the fords, not here. After the war, Théoden is brought back from Gondor and laid in a mound, and the people hold a great feast.",
   "film": "The film shows Théodred's funeral at the mounds and the white flowers growing there.",
   "series": "",
   "facts": {
@@ -236,7 +254,14 @@
    "The Two Towers, Book III",
    "The Return of the King, Book VI"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Barrowfield",
+    "https://tolkiengateway.net/wiki/Théodred"
+   ]
+  }
  },
  {
   "id": "GR005",
@@ -260,7 +285,13 @@
   "sources": [
    "The Return of the King, Book VI"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Battle_Pit"
+   ]
+  }
  },
  {
   "id": "GR006",
@@ -268,7 +299,7 @@
   "kind": "Orc burial mound",
   "tier": 3,
   "blurb": "A great grassless hill heaped over the Orcs who died at Helm's Deep.",
-  "book": "After the Battle of the Hornburg on 4 March T.A. 3019, the dead Orcs are gathered and piled into a mound in front of Helm's Deep. It is called Death Down. The trees of the Huorns stand near it. Men say that grass will not grow on the hill.",
+  "book": "After the Battle of the Hornburg on 4 March T.A. 3019, the dead Orcs lie in heaps near the Huorn trees in front of Helm's Deep. That night the forest departs, and by morning a new hill of stones covers the Orcs. It is called Death Down. Men say that grass will not grow on the hill.",
   "film": "The film shows the aftermath of the battle but not this mound.",
   "series": "",
   "facts": {
@@ -285,7 +316,13 @@
    "The Two Towers, Book III",
    "The Return of the King, Book V"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Death_Down"
+   ]
+  }
  },
  {
   "id": "GR008",
@@ -293,7 +330,7 @@
   "kind": "Burial mound of two Rohirrim",
   "tier": 3,
   "blurb": "The mound of the brothers Folcred and Fastred, who died fighting for Gondor.",
-  "book": "Folcred and Fastred were the sons of King Folcwine of Rohan. Folcwine sent them to Gondor's aid in T.A. 2885. They fought against the Haradrim at the crossings of the River Poros and fell together there. They were buried in a mound in southern Gondor.",
+  "book": "Folcred and Fastred were the twin sons of King Folcwine of Rohan. Folcwine sent them to Gondor's aid in T.A. 2885. They fought against the Haradrim at the crossings of the River Poros and fell together there. They were buried in one mound on the banks of the Poros.",
   "film": "",
   "series": "",
   "facts": {
@@ -309,7 +346,13 @@
   "sources": [
    "The Return of the King, Appendix A"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Haudh_in_Gwanûr"
+   ]
+  }
  },
  {
   "id": "GR012",
@@ -333,7 +376,14 @@
   "sources": [
    "The Return of the King, Book V and Appendix A"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/House_of_the_Kings",
+    "https://tolkiengateway.net/wiki/Rath_Dínen"
+   ]
+  }
  },
  {
   "id": "GR013",
@@ -341,8 +391,8 @@
   "kind": "Tomb house in Minas Tirith",
   "tier": 2,
   "blurb": "The tomb house of the Ruling Stewards of Gondor in Rath Dínen.",
-  "book": "The House of the Stewards is a tomb building in Rath Dínen. The Ruling Stewards of Gondor are laid there.\n\nIn T.A. 3019, Denethor believes that Faramir is dying and that Gondor will fall. He carries Faramir to the House and builds a pyre for both of them. Beregond and Gandalf stop him, and Denethor burns alone.\n\nAfter his death, the building is destroyed with its contents by fire.",
-  "film": "In the film, Denethor burns himself on a pyre near the Citadel instead.",
+  "book": "The House of the Stewards is a tomb building in Rath Dínen. The Ruling Stewards of Gondor are laid there.\n\nIn T.A. 3019, Denethor believes that Faramir is dying and that Gondor will fall. He carries Faramir to the House and builds a pyre for both of them. Beregond and Gandalf stop him, and Denethor burns alone.\n\nAfter his death, fire fills the building, and its dome cracks and falls in.",
+  "film": "In the film, Denethor sets the pyre alight, then runs out burning and leaps from the edge of the Citadel.",
   "series": "",
   "facts": {
    "Realm": "Gondor",
@@ -357,7 +407,14 @@
   "sources": [
    "The Return of the King, Book V"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/House_of_the_Stewards",
+    "https://tolkiengateway.net/wiki/Rath_Dínen"
+   ]
+  }
  },
  {
   "id": "GR016",
@@ -365,7 +422,7 @@
   "kind": "Burial mound at the Fords of Isen",
   "tier": 3,
   "blurb": "A mound at the Fords of Isen, raised for Riders who fell in battle there.",
-  "book": "In February T.A. 3019, the Riders of Rohan fight Saruman's forces at the Fords of Isen. Many fall, including Théodred. The dead of the battle are buried in a green mound beside the road, and spears are planted around it.",
+  "book": "In February T.A. 3019, the Riders of Rohan fight Saruman's forces at the Fords of Isen. Many fall, including Théodred. The dead are buried in a mound on a bare eyot in the middle of the fords. Stones ring it, and spears are planted around it.",
   "film": "",
   "series": "",
   "facts": {
@@ -381,7 +438,14 @@
   "sources": [
    "The Two Towers, Book III"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Mound_of_the_Riders",
+    "https://tolkiengateway.net/wiki/Théodred"
+   ]
+  }
  },
  {
   "id": "GR018",
@@ -405,7 +469,13 @@
   "sources": [
    "The Return of the King, Book V and Book VI"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Mounds_of_Mundburg"
+   ]
+  }
  },
  {
   "id": "GR021",
@@ -429,7 +499,13 @@
    "The Return of the King, Book V",
    "The Return of the King, Appendix A"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Halifirien"
+   ]
+  }
  },
  {
   "id": "LA002",
@@ -451,7 +527,14 @@
   "sources": [
    "The Return of the King, Book VI"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Bywater_Pool",
+    "https://tolkiengateway.net/wiki/Battle_Pit"
+   ]
+  }
  },
  {
   "id": "LA006",
@@ -459,7 +542,7 @@
   "kind": "Lake of Eriador",
   "tier": 2,
   "blurb": "A great lake in northern Eriador, beside the ruins of Annúminas.",
-  "book": "Lake Evendim lies north of the Shire. Its Elvish name is Nenuial, which means Lake of Twilight. The River Baranduin flows from it south through the Shire.\n\nThe city of Annúminas stands on its southern shore. Elendil founded it as the capital of Arnor after he arrived in Middle-earth in S.A. 3320. The Hills of Evendim lie to the north.\n\nAfter Arnor fell, the lake region was largely abandoned. Few people lived there in the Third Age.",
+  "book": "Lake Evendim lies north of the Shire. Its Elvish name is Nenuial, which means Lake of Twilight. The River Baranduin flows out of its eastern end and then south through the Shire.\n\nThe city of Annúminas stands on its southern shore. Elendil founded it as the capital of Arnor after he arrived in Middle-earth in S.A. 3320. The Hills of Evendim bound the lake on the west and south.\n\nAfter Arnor fell, the lake region was largely abandoned. Few people lived there in the Third Age.",
   "film": "",
   "series": "",
   "facts": {
@@ -475,7 +558,13 @@
   "sources": [
    "The Lord of the Rings, Appendix A"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Nenuial"
+   ]
+  }
  },
  {
   "id": "LA009",
@@ -498,7 +587,13 @@
   "sources": [
    "The Hobbit, Chapters 10 and 14"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Long_Lake"
+   ]
+  }
  },
  {
   "id": "LA012",
@@ -570,7 +665,13 @@
   "sources": [
    "The Return of the King, Appendix A"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Sea_of_Rhûn"
+   ]
+  }
  },
  {
   "id": "LA017",
@@ -592,14 +693,20 @@
   "sources": [
    "The Return of the King, Book VI"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://www.tolkiengateway.net/wiki/Nurnen"
+   ]
+  }
  },
  {
   "id": "IS019",
   "title": "Tolfalas",
   "kind": "Island off Gondor",
   "tier": 3,
-  "blurb": "An island at the mouth of the Bay of Belfalas, off the coast of Gondor.",
+  "blurb": "An island in the Bay of Belfalas beyond the Anduin mouths, off the coast of Gondor.",
   "book": "Tolfalas is an island in the Bay of Belfalas, off the coast of Gondor near the mouths of the Anduin. Men of Gondor from the coast and islands came to defend Minas Tirith in T.A. 3019.",
   "film": "",
   "series": "",
@@ -614,7 +721,13 @@
   "sources": [
    "The Return of the King, Book V"
   ],
-  "confidence": "low"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Tolfalas"
+   ]
+  }
  },
  {
   "id": "IS012",
@@ -660,7 +773,13 @@
   "sources": [
    "Map of the Shire"
   ],
-  "confidence": "low"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Girdley_Island"
+   ]
+  }
  },
  {
   "id": "IS003",
@@ -683,7 +802,13 @@
   "sources": [
    "The Hobbit, Chapter 6 and Chapter 7"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Carrock"
+   ]
+  }
  },
  {
   "id": "IS002",
@@ -707,7 +832,13 @@
   "sources": [
    "The Return of the King, Book V"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Cair_Andros"
+   ]
+  }
  },
  {
   "id": "BA013",
@@ -715,7 +846,7 @@
   "kind": "Northern bay",
   "tier": 2,
   "blurb": "A frozen bay in the far north of Eriador, home of the Lossoth.",
-  "book": "The Icebay of Forochel lies in the far north of Eriador. It is a cold place with ice, and the Lossoth, or Snowmen, live on its shores.\n\nIn T.A. 1975, King Arvedui of Arnor flees north to the Lossoth after the fall of Fornost. Círdan sends a ship to rescue him. Ice crushes the ship in the bay, and Arvedui dies in the wreck.",
+  "book": "The Icebay of Forochel lies in the far north of Eriador. It is a cold place with ice, and the Lossoth, or Snowmen, live on its shores.\n\nIn T.A. 1974, King Arvedui of Arnor flees north to the Lossoth after the fall of Fornost. Círdan sends a ship to rescue him. In T.A. 1975, ice crushes the ship in the bay, and Arvedui dies in the wreck.",
   "film": "",
   "series": "",
   "facts": {
@@ -729,7 +860,14 @@
   "sources": [
    "The Return of the King, Appendix A"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Forochel",
+    "https://tolkiengateway.net/wiki/Arvedui"
+   ]
+  }
  },
  {
   "id": "BA012",
@@ -750,28 +888,41 @@
   "sources": [
    "The Return of the King, Book VI"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Gulf_of_Lune"
+   ]
+  }
  },
  {
   "id": "BA007",
   "title": "Cobas Haven",
   "kind": "Bay on the coast of Gondor",
   "tier": 3,
-  "blurb": "A bay on the southern coast of Gondor, named in the map data set.",
-  "book": "This name comes from the map data set. I do not have a confirmed book source for it.",
+  "blurb": "An inlet on the coast of Belfalas, between Anfalas and Dol Amroth, where the Morthond reaches the sea.",
+  "book": "Cobas Haven is an inlet of the Bay of Belfalas, between Anfalas and Dol Amroth. The Morthond, which carries the waters of the Ciril and the Ringló, flows into it.",
   "film": "",
   "series": "",
   "facts": {
-   "Realm": "Gondor"
+   "Realm": "Gondor (coast of Belfalas)"
   },
   "related": [
    "BA003",
    "TO026"
   ],
   "sources": [
-   "Map data set"
+   "The Treason of Isengard (First Map)",
+   "The War of the Ring (Second Map)"
   ],
-  "confidence": "low"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Cobas_Haven"
+   ]
+  }
  },
  {
   "id": "BA003",
@@ -794,7 +945,13 @@
   "sources": [
    "The Return of the King, Book V"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Bay_of_Belfalas"
+   ]
+  }
  },
  {
   "id": "WA001",
@@ -802,7 +959,7 @@
   "kind": "Wall of Minas Tirith",
   "tier": 2,
   "blurb": "The wall of the first circle, surrounding the lowest level of Minas Tirith.",
-  "book": "Minas Tirith has seven levels, and each level has its own wall. The outermost wall is the greatest, and it faces the Pelennor Fields. It is made of strong smooth stone that the Men of Gondor built with Númenórean skill.\n\nThe Great Gate stands in this wall. In March T.A. 3019, the Witch-king of Angmar breaks the gate with the battering ram Grond. The Orcs of Mordor then enter the city.",
+  "book": "Minas Tirith has seven levels, and each level has its own wall. The outermost wall is the greatest, and it faces the Pelennor Fields. It is made of strong smooth stone that the Men of Gondor built with Númenórean skill.\n\nThe Great Gate stands in this wall. In March T.A. 3019, the Witch-king of Angmar breaks the gate with the battering ram Grond. He then rides in, and Gandalf alone faces him until the Rohirrim arrive.",
   "film": "The film shows the white city and the great gate being broken in The Return of the King.",
   "series": "",
   "facts": {
@@ -817,7 +974,13 @@
   "sources": [
    "The Return of the King, Book V"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Othram"
+   ]
+  }
  },
  {
   "id": "WA002",
@@ -841,7 +1004,13 @@
   "sources": [
    "The Two Towers, Book III"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Deeping_Wall"
+   ]
+  }
  },
  {
   "id": "WA004",
@@ -865,7 +1034,13 @@
    "The Two Towers, Book III",
    "The Return of the King, Appendix A"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Helm's_Dike"
+   ]
+  }
  },
  {
   "id": "WA005",
@@ -873,13 +1048,13 @@
   "kind": "Hedge of Buckland",
   "tier": 2,
   "blurb": "A great hedge that guards Buckland, the east border of the Shire.",
-  "book": "The High Hay is a very tall and thick hedge. It runs along the eastern edge of Buckland, between the Shire and the Old Forest. The hobbits of Buckland planted it in T.A. 2340 to keep out the trees of the forest.\n\nThe hedge has a gate that is shut every night. In T.A. 3018, Frodo and his friends travel through the gate with the Black Riders close behind.",
+  "book": "The High Hay is a very tall and thick hedge. It runs along the eastern edge of Buckland, between the Shire and the Old Forest. The hobbits of Buckland planted it after they settled the land in T.A. 2340, to keep out the trees of the forest.\n\nThe hedge has a gate that is shut every night. In T.A. 3018, Frodo and his friends travel through the gate with the Black Riders close behind.",
   "film": "The film does not show the hedge. The hobbits cross the river by ferry.",
   "series": "",
   "facts": {
    "Realm": "The Shire, Buckland",
    "Built by": "Hobbits of Buckland",
-   "Founded": "T.A. 2340"
+   "Founded": "Planted after Buckland was settled in T.A. 2340"
   },
   "related": [
    "DO005",
@@ -889,7 +1064,13 @@
   "sources": [
    "The Fellowship of the Ring, Book I"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/High_Hay"
+   ]
+  }
  },
  {
   "id": "WA006",
@@ -897,12 +1078,12 @@
   "kind": "Outer wall of the Pelennor",
   "tier": 2,
   "blurb": "The great outer wall that surrounds the Pelennor Fields around Minas Tirith.",
-  "book": "The Rammas Echor is a great wall around the Pelennor Fields. Its name means Great-wall Circle. The Men of Gondor built it with great labour when Ithilien fell under shadow.\n\nA gate in the wall gives access to the Causeway Forts and the road to Osgiliath. On 13 March T.A. 3019, the armies of Mordor break the wall at several places and enter the Pelennor Fields. The Battle of the Pelennor Fields follows.",
+  "book": "The Rammas Echor is a great wall around the Pelennor Fields. Its name means the great wall of the outer circle. The Men of Gondor built it with great labour when Ithilien fell under shadow.\n\nA gate in the wall gives access to the Causeway Forts and the road to Osgiliath. On 13 March T.A. 3019, the armies of Mordor break the wall at several places and enter the Pelennor Fields. The Battle of the Pelennor Fields follows.",
   "film": "The film does not show the Rammas Echor.",
   "series": "",
   "facts": {
    "Realm": "Gondor",
-   "Meaning": "Great-wall Circle"
+   "Meaning": "Great wall of the outer circle"
   },
   "related": [
    "FI024",
@@ -913,7 +1094,13 @@
   "sources": [
    "The Return of the King, Book V"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Rammas_Echor"
+   ]
+  }
  },
  {
   "id": "WA007",
@@ -938,6 +1125,12 @@
   "sources": [
    "The Two Towers, Book III"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Ring_of_Isengard"
+   ]
+  }
  }
 ]

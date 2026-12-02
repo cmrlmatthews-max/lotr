@@ -66,7 +66,13 @@
   "sources": [
    "The Silmarillion, Ainulindalë and Valaquenta"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Valar"
+   ]
+  }
  },
  {
   "id": "lore:idea-a-arda-and-ea",
@@ -101,7 +107,13 @@
    "The Silmarillion, Akallabêth",
    "The Lord of the Rings, Appendix B"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Arda"
+   ]
+  }
  },
  {
   "id": "lore:idea-a-undying-lands",
@@ -145,7 +157,13 @@
    "The Lord of the Rings, Appendix A and Appendix B",
    "The Silmarillion, Akallabêth"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Undying_Lands"
+   ]
+  }
  },
  {
   "id": "lore:idea-a-mandos-and-elves",
@@ -179,7 +197,13 @@
    "The Silmarillion, Of Beren and Lúthien",
    "The Silmarillion, Of the Return of the Noldor"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Halls_of_Mandos"
+   ]
+  }
  },
  {
   "id": "lore:idea-a-gift-of-men",
@@ -407,7 +431,13 @@
   "sources": [
    "The Silmarillion, Quenta Silmarillion chapters 9, 22 and 24"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Kinslaying"
+   ]
+  }
  },
  {
   "id": "lore:idea-a-ban-of-the-valar",
@@ -530,7 +560,13 @@
    "The Lord of the Rings, Book II, chapter 2",
    "The Lord of the Rings, Appendix A and Appendix B"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://en.wikipedia.org/wiki/Rings_of_Power"
+   ]
+  }
  },
  {
   "id": "lore:idea-a-fates-of-rings",
@@ -580,7 +616,13 @@
    "The Lord of the Rings, Appendix A and Appendix B",
    "The Silmarillion, Of the Rings of Power and the Third Age"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://en.wikipedia.org/wiki/Rings_of_Power"
+   ]
+  }
  },
  {
   "id": "lore:idea-a-power-of-one-ring",
@@ -687,7 +729,13 @@
    "The Letters of J.R.R. Tolkien, letter 211",
    "The Peoples of Middle-earth, Last Writings"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Blue_Wizards"
+   ]
+  }
  },
  {
   "id": "lore:idea-a-white-council",
@@ -733,7 +781,13 @@
    "The Lord of the Rings, Appendix B and Book II, chapter 2",
    "The Silmarillion, Of the Rings of Power and the Third Age"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/White_Council"
+   ]
+  }
  },
  {
   "id": "lore:idea-a-nazgul-nine",
@@ -782,7 +836,13 @@
    "The Silmarillion, Of the Rings of Power and the Third Age",
    "Unfinished Tales, The Hunt for the Ring"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Nazgul"
+   ]
+  }
  },
  {
   "id": "lore:idea-a-balrogs-kind",
@@ -833,7 +893,13 @@
    "The Lord of the Rings, Book II, chapter 5, and Appendix A",
    "Morgoth's Ring (later note on the number of Balrogs)"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Balrog"
+   ]
+  }
  },
  {
   "id": "lore:idea-a-orcs-origin-kinds",
@@ -882,7 +948,14 @@
    "The Silmarillion, Quenta Silmarillion chapter 3",
    "The Lord of the Rings, Book III, chapters 3 and 4; Appendix A; Appendix F"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Orc",
+    "https://tolkiengateway.net/wiki/Uruk"
+   ]
+  }
  },
  {
   "id": "lore:idea-a-trolls-kinds",
@@ -932,7 +1005,13 @@
    "The Lord of the Rings, Appendix F",
    "The Silmarillion, Quenta Silmarillion chapter 20"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Troll"
+   ]
+  }
  },
  {
   "id": "lore:idea-a-wargs-werewolves",
@@ -968,7 +1047,13 @@
    "The Lord of the Rings, Book II, chapter 4",
    "The Silmarillion, Of Beren and Lúthien"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Warg"
+   ]
+  }
  },
  {
   "id": "lore:idea-a-barrow-wights",
@@ -1007,7 +1092,13 @@
   "sources": [
    "The Lord of the Rings, Book I, chapters 7 and 8; Appendix A"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Barrow-wight"
+   ]
+  }
  },
  {
   "id": "lore:idea-a-dead-men-of-dunharrow",
@@ -1116,7 +1207,13 @@
    "The Silmarillion, Quenta Silmarillion chapter 2",
    "The Letters of J.R.R. Tolkien"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Ent"
+   ]
+  }
  },
  {
   "id": "lore:idea-a-great-spiders",
@@ -1173,7 +1270,13 @@
    "The Lord of the Rings, Book IV, chapters 9 and 10",
    "The Hobbit, chapter 8"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Shelob"
+   ]
+  }
  },
  {
   "id": "lore:idea-a-fell-beasts",
@@ -1222,7 +1325,13 @@
    "The Lord of the Rings, Book II, chapter 9; Book III, chapter 11; Book IV, chapter 2; Book V, chapter 6",
    "The Letters of J.R.R. Tolkien, letter 211"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Fell_beast"
+   ]
+  }
  },
  {
   "id": "lore:idea-a-mearas",
@@ -1235,7 +1344,7 @@
    "Children of Felaróf"
   ],
   "blurb": "The Mearas are the noble horses of Rohan. They are descended from Felaróf and serve only the king's house.",
-  "book": "The Mearas are the greatest horses of Rohan. They are descended from Felaróf, the horse of Eorl the Young. Felaróf killed Eorl's father Léod when Léod tried to ride him. Eorl, still a young man, then tamed the horse.\n\nThe Mearas are swift and strong and live very long. They understand the speech of Men. Appendix A says they would bear no rider but the King of the Mark or his sons, until the time of Shadowfax.\n\nShadowfax, Lord of the Mearas, is the best known. He permits Gandalf to ride him. He is the greatest of his kind in the Third Age.\n\nThe details of the Mearas are given in Appendix A and in Unfinished Tales. The books do not explain the source of their longer life. Appendix A says that Men believed Béma, whom the Elves call Oromë, brought the sire of Felaróf from the West. The books give it only as a belief.\n\nThe Mearas do not appear as a herd in the main story. Only Shadowfax is shown acting in his full strength.",
+  "book": "The Mearas are the greatest horses of Rohan. They are descended from Felaróf, the horse of Eorl the Young. Felaróf killed Eorl's father Léod when Léod tried to ride him. Eorl, still a young man, then tamed the horse.\n\nThe Mearas are swift and strong and live about as long as Men. Felaróf understood all the speech of Men. Appendix A says they would bear no rider but the King of the Mark or his sons, until the time of Shadowfax.\n\nShadowfax, Lord of the Mearas, is the best known. He permits Gandalf to ride him. He is the greatest of his kind in the Third Age.\n\nThe details of the Mearas are given in Appendix A and in Unfinished Tales. The books do not explain the source of their gifts. Appendix A says that Men believed Béma, whom the Elves call Oromë, brought their sire from the West over the Sea. The books give it only as a belief.\n\nThe Mearas do not appear as a herd in the main story. Only Shadowfax is shown acting in his full strength.",
   "film": "",
   "series": "",
   "facts": {
@@ -1255,7 +1364,14 @@
    "The Lord of the Rings, Book III, chapters 5 and 6; Appendix A",
    "Unfinished Tales, Cirion and Eorl"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Mearas",
+    "https://www.encyclopedia-of-arda.com/m/mearas.html"
+   ]
+  }
  },
  {
   "id": "lore:idea-a-magic-in-middle-earth",
@@ -1293,7 +1409,13 @@
    "The Lord of the Rings, Book I, chapters 11 and 12",
    "The Letters of J.R.R. Tolkien, letter 131"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Magic"
+   ]
+  }
  },
  {
   "id": "lore:idea-a-prophecy-foresight",
@@ -1342,7 +1464,13 @@
    "The Lord of the Rings, Book II, chapter 7; Book V, chapter 2",
    "The Silmarillion, chapter 9"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Malbeth_the_Seer"
+   ]
+  }
  },
  {
   "id": "lore:idea-a-pity-and-providence",
@@ -1419,6 +1547,12 @@
    "The Silmarillion, Ainulindalë and Valaquenta",
    "Morgoth's Ring (later writings)"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Morgoth%27s_Ring"
+   ]
+  }
  }
 ]

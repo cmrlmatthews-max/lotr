@@ -147,7 +147,13 @@
    "The Silmarillion, chapters 17, 18 and 21",
    "Unfinished Tales, Part Two"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Haleth"
+   ]
+  }
  },
  {
   "id": "lore:line-thingol-elrond",
@@ -229,7 +235,13 @@
    "The Lord of the Rings, Appendix A (I)",
    "Unfinished Tales, Part Two"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Tar-Ardamin"
+   ]
+  }
  },
  {
   "id": "lore:line-andunie-lords",
@@ -601,7 +613,13 @@
    "The Lord of the Rings, Appendix A (III)",
    "The Hobbit, chapters 12 to 18"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Dale"
+   ]
+  }
  },
  {
   "id": "lore:line-baggins",
@@ -665,7 +683,13 @@
    "The Lord of the Rings, Prologue and Appendix C",
    "The Lord of the Rings, Appendix B"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Thain"
+   ]
+  }
  },
  {
   "id": "lore:line-brandybuck",
@@ -696,7 +720,13 @@
    "The Lord of the Rings, Prologue, 'Of the Ordering of the Shire'",
    "The Lord of the Rings, Appendix C"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Brandybuck"
+   ]
+  }
  },
  {
   "id": "lore:line-gamgee-cotton",
@@ -984,7 +1014,13 @@
   "sources": [
    "The Silmarillion, chapters 5, 22, 24"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Amras"
+   ]
+  }
  },
  {
   "id": "lore:line-named-weapons",
@@ -1020,6 +1056,13 @@
    "The Lord of the Rings",
    "The Hobbit"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Anguirel",
+    "https://tolkiengateway.net/wiki/And%C3%BAril"
+   ]
+  }
  }
 ]

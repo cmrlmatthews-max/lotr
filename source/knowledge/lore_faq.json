@@ -193,7 +193,13 @@
    "The Fellowship of the Ring, Book II, chapter 5",
    "The Silmarillion, Quenta Silmarillion"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Balrog"
+   ]
+  }
  },
  {
   "id": "lore:faq-orc-origin",
@@ -259,7 +265,13 @@
    "Unfinished Tales, The Istari",
    "Tolkien, Letters, no. 211"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Blue_Wizards"
+   ]
+  }
  },
  {
   "id": "lore:faq-radagast-fate",
@@ -631,7 +643,13 @@
    "The Silmarillion, Of the Rings of Power; Akallabêth",
    "Unfinished Tales, The Hunt for the Ring"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Nine_Rings"
+   ]
+  }
  },
  {
   "id": "lore:faq-gandalf-return",
@@ -1127,7 +1145,7 @@
   "aka": [],
   "blurb": "The books say Dwarf-women exist but are few and rarely seen. Outsiders think they do not exist.",
   "book": "Appendix A answers this. There are few Dwarf-women, perhaps only a third of the whole people.\n\nThe women seldom leave their homes. When they do, they are dressed like Dwarf-men and have a similar voice. Other peoples therefore think the Dwarves have no women, and that Dwarves spring from stones.\n\nThis is also why the Dwarves increase slowly. Many Dwarf-men never wed. Some do not wish to, some cannot have the one they want, and some are given wholly to their crafts.\n\nDís, the sister of Thorin Oakenshield, is the only Dwarf-woman named in The Lord of the Rings. She is the mother of Fíli and Kíli.\n\nThe Dwarves are secretive about the matter and tell little to outsiders.\n\nThe books therefore give some of the answer but keep a veil.",
-  "film": "Dwarf-women barely appear in the films. In The Two Towers, Aragorn and Gimli joke to Éowyn that Dwarf-women look so like the men that people think there are none.",
+  "film": "Dwarf-women barely appear in the films. In The Two Towers, Gimli tells Éowyn that Dwarf-women look so like the men that people think there are none. Aragorn adds that it is the beards.",
   "series": "",
   "facts": {
    "Share": "About one third of the Dwarves",
@@ -1145,7 +1163,13 @@
   "sources": [
    "The Lord of the Rings, Appendix A (Durin's Folk)"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Dwarf_Women_(scene)"
+   ]
+  }
  },
  {
   "id": "lore:faq-sauron-hobbits",
@@ -1155,7 +1179,7 @@
   "aka": [],
   "blurb": "Not in a useful way. He learned the words Shire and Baggins from Gollum, whom his servants held in Mordor before T.A. 3017.",
   "book": "Not in any useful way. Until he questioned Gollum, Sauron knew little of Hobbits. They were small and hidden and had no part in the old wars. In Gondor most people knew Halflings only from old tales.\n\nGollum went towards Mordor and was caught. Sauron's servants held him and questioned him under torment, and he was released in T.A. 3017. From him Sauron learned the words Shire and Baggins, and that a Hobbit had the Ring.\n\nThat is why the Black Riders go to the Shire. Gandalf tells Frodo that the Enemy now knows of Hobbits, and the war reaches them.\n\nSaruman knew much earlier. He had watched the Shire and traded for its pipe-weed.\n\nSauron's own ignorance helps the quest. He does not expect a Hobbit to take the Ring to Mount Doom. He thinks only of a great lord who would use it.",
-  "film": "The films do not show Gollum's capture. Sauron's knowledge of Hobbits is not stated in them.",
+  "film": "The films do not show Gollum's capture. In the Bag End scene, Gandalf says that Sauron learned of Bilbo and the Shire from Gollum.",
   "series": "",
   "facts": {
    "Gollum released from Mordor": "T.A. 3017",
@@ -1186,7 +1210,13 @@
    "The Lord of the Rings, Appendix B",
    "Unfinished Tales, The Hunt for the Ring"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/The_Shadow_of_the_Past_(scene)"
+   ]
+  }
  },
  {
   "id": "lore:faq-gollum-survives",

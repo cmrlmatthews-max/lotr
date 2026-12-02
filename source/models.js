@@ -185,7 +185,9 @@ export function initModels(MOD) {
   /* ---------- the switch in the menu ("3D landmarks"); the choice stays in this browser ---------- */
   let on = MOD.tryRun(() => localStorage.getItem('me-explorer.models')) !== '0' && MOD.params.get('models') !== '0';
   const box = MOD.$('#models-on');
-  if (box) { box.checked = on; box.addEventListener('change', () => { on = box.checked; MOD.tryRun(() => localStorage.setItem('me-explorer.models', on ? '1' : '0')); MOD.dirty(); }); }
+  let touched = false;   // the reader used the switch: ?models=0 leaves the address
+  MOD.urlState.push(p => { if (touched) p.delete('models'); });
+  if (box) { box.checked = on; box.addEventListener('change', () => { on = box.checked; touched = true; MOD.tryRun(() => localStorage.setItem('me-explorer.models', on ? '1' : '0')); MOD.syncUrl(); MOD.dirty(); }); }
 
   /* ---------- hooks ---------- */
   hooks.land.push(L => {

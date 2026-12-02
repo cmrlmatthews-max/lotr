@@ -92,7 +92,13 @@
   "sources": [
    "The Two Towers, Book III, chapter 2"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/The_Riders_of_Rohan"
+   ]
+  }
  },
  {
   "id": "lore:tt-3-03",
@@ -141,7 +147,14 @@
   "sources": [
    "The Two Towers, Book III, chapter 3"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/The_Uruk-hai",
+    "https://tolkiengateway.net/wiki/Grishnákh"
+   ]
+  }
  },
  {
   "id": "lore:tt-3-04",
@@ -200,7 +213,13 @@
   "sources": [
    "The Two Towers, Book III, chapter 4"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Treebeard_(chapter)"
+   ]
+  }
  },
  {
   "id": "lore:tt-3-05",
@@ -253,7 +272,13 @@
   "sources": [
    "The Two Towers, Book III, chapter 5"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/The_White_Rider"
+   ]
+  }
  },
  {
   "id": "lore:tt-3-06",
@@ -298,7 +323,13 @@
   "sources": [
    "The Two Towers, Book III, chapter 6"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/The_King_of_the_Golden_Hall"
+   ]
+  }
  },
  {
   "id": "lore:tt-3-07",
@@ -353,7 +384,13 @@
   "sources": [
    "The Two Towers, Book III, chapter 7"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Helm's_Deep_(chapter)"
+   ]
+  }
  },
  {
   "id": "lore:tt-3-08",
@@ -458,7 +495,13 @@
   "sources": [
    "The Two Towers, Book III, chapter 9"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Flotsam_and_Jetsam"
+   ]
+  }
  },
  {
   "id": "lore:tt-3-10",
@@ -501,7 +544,13 @@
   "sources": [
    "The Two Towers, Book III, chapter 10"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/The_Voice_of_Saruman"
+   ]
+  }
  },
  {
   "id": "lore:tt-3-11",
@@ -549,7 +598,13 @@
   "sources": [
    "The Two Towers, Book III, chapter 11"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/The_Palantír"
+   ]
+  }
  },
  {
   "id": "lore:tt-4-01",
@@ -589,7 +644,13 @@
   "sources": [
    "The Two Towers, Book IV, chapter 1"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/The_Taming_of_Sméagol"
+   ]
+  }
  },
  {
   "id": "lore:tt-4-02",
@@ -628,7 +689,14 @@
   "sources": [
    "The Two Towers, Book IV, chapter 2"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/The_Passage_of_the_Marshes",
+    "https://tolkiengateway.net/wiki/Dead_Marshes"
+   ]
+  }
  },
  {
   "id": "lore:tt-4-03",
@@ -672,7 +740,13 @@
   "sources": [
    "The Two Towers, Book IV, chapter 3"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/The_Black_Gate_is_Closed"
+   ]
+  }
  },
  {
   "id": "lore:tt-4-04",
@@ -709,7 +783,13 @@
   "sources": [
    "The Two Towers, Book IV, chapter 4"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Of_Herbs_and_Stewed_Rabbit"
+   ]
+  }
  },
  {
   "id": "lore:tt-4-05",
@@ -750,7 +830,13 @@
   "sources": [
    "The Two Towers, Book IV, chapter 5"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/The_Window_on_the_West"
+   ]
+  }
  },
  {
   "id": "lore:tt-4-06",
@@ -788,7 +874,13 @@
   "sources": [
    "The Two Towers, Book IV, chapter 6"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/The_Forbidden_Pool"
+   ]
+  }
  },
  {
   "id": "lore:tt-4-07",
@@ -832,7 +924,14 @@
   "sources": [
    "The Two Towers, Book IV, chapter 7"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Journey_to_the_Cross-roads",
+    "https://tolkiengateway.net/wiki/Cross-roads"
+   ]
+  }
  },
  {
   "id": "lore:tt-4-08",
@@ -888,7 +987,13 @@
   "sources": [
    "The Two Towers, Book IV, chapter 8"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/The_Stairs_of_Cirith_Ungol"
+   ]
+  }
  },
  {
   "id": "lore:tt-4-09",
@@ -931,7 +1036,13 @@
   "sources": [
    "The Two Towers, Book IV, chapter 9"
   ],
-  "confidence": "medium"
+  "confidence": "low",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Shelob%27s_Lair_(chapter)"
+   ]
+  }
  },
  {
   "id": "lore:tt-4-10",
@@ -977,6 +1088,12 @@
   "sources": [
    "The Two Towers, Book IV, chapter 10"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/The_Choices_of_Master_Samwise"
+   ]
+  }
  }
 ]

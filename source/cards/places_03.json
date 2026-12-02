@@ -48,19 +48,26 @@
    "The Fellowship of the Ring, Prologue",
    "The Silmarillion"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/White_Towers"
+   ]
+  }
  },
  {
   "id": "BU001",
   "title": "All-Welcome Inn",
   "kind": "Hobbit inn",
   "tier": 3,
-  "blurb": "A Shire inn named in the map data set.",
-  "book": "This name comes from the map data set. I do not have a confirmed book source for it. The map places it in the Shire, west of the Brandywine Bridge.",
+  "blurb": "An inn in the Eastfarthing, known from an unfinished rewrite of The Hobbit.",
+  "book": "The All-Welcome Inn comes from an unfinished 1960 rewrite of The Hobbit, not from the published books. It stands just west of Frogmorton in the Eastfarthing, where the Northway meets the East Road. Thorin and Company were to stop there.",
   "film": "",
   "series": "",
   "facts": {
    "Realm": "The Shire",
+   "Location": "Eastfarthing, just west of Frogmorton",
    "People": "Hobbits"
   },
   "related": [
@@ -70,7 +77,13 @@
   "sources": [
    "The Fellowship of the Ring, Book I"
   ],
-  "confidence": "low"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/All-Welcome_Inn"
+   ]
+  }
  },
  {
   "id": "BU015",
@@ -98,7 +111,13 @@
    "The Fellowship of the Ring, Prologue",
    "The Silmarillion"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Elostirion"
+   ]
+  }
  },
  {
   "id": "BU002",
@@ -106,7 +125,7 @@
   "kind": "Hobbit inn",
   "tier": 3,
   "blurb": "An inn standing by the Brandywine Bridge on the eastern edge of the Shire.",
-  "book": "The Bridge Inn stands near the Brandywine Bridge, where the Great East Road crosses the river into the Shire, north of Buckland. Travellers on the road stop there. Little else is known of it.",
+  "book": "The Bridge Inn stands on the Shire side of the Brandywine Bridge, where the Great East Road crosses the river, north of Buckland. In T.A. 3019 the ruffians pull it down and put a guard house in its place.",
   "film": "",
   "series": "",
   "facts": {
@@ -121,7 +140,13 @@
   "sources": [
    "The Fellowship of the Ring, Book I"
   ],
-  "confidence": "low"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Bridge_Inn"
+   ]
+  }
  },
  {
   "id": "BU004",
@@ -145,7 +170,13 @@
   "sources": [
    "The Fellowship of the Ring, Book I"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Green_Dragon_Inn"
+   ]
+  }
  },
  {
   "id": "BU007",
@@ -167,15 +198,21 @@
   "sources": [
    "The Return of the King, Book VI"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Floating_Log"
+   ]
+  }
  },
  {
   "id": "BU008",
   "title": "The Golden Perch",
   "kind": "Hobbit inn",
   "tier": 3,
-  "blurb": "An inn at Stock in the Eastfarthing, known for good ale.",
-  "book": "The Golden Perch is an inn at Stock in the Eastfarthing of the Shire. Hobbits praise its ale. Pippin praises its beer, but the hobbits hurry past Stock to the ferry.",
+  "blurb": "An inn at Stock in the Eastfarthing, praised by Pippin for its beer.",
+  "book": "The Golden Perch is an inn at Stock in the Eastfarthing of the Shire. Pippin calls its beer the best in the Eastfarthing, but Frodo takes a short cut to the ferry and the party skips Stock.",
   "film": "",
   "series": "",
   "facts": {
@@ -190,7 +227,13 @@
   "sources": [
    "The Fellowship of the Ring, Book I"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Golden_Perch"
+   ]
+  }
  },
  {
   "id": "BU009",
@@ -244,7 +287,13 @@
    "The Fellowship of the Ring, Book II",
    "The Two Towers, Book III"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Durin%27s_Tower"
+   ]
+  }
  },
  {
   "id": "BU021",
@@ -297,7 +346,13 @@
   "sources": [
    "The Return of the King, Book V"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Tower_of_Ecthelion"
+   ]
+  }
  },
  {
   "id": "BU031",
@@ -349,7 +404,13 @@
    "The Fellowship of the Ring, Book I",
    "The Fellowship of the Ring, Prologue"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Brandy_Hall"
+   ]
+  }
  },
  {
   "id": "BU034",
@@ -408,7 +469,7 @@
   "kind": "Hall of Osgiliath",
   "tier": 3,
   "blurb": "A great domed hall in Osgiliath that held the city's palantír.",
-  "book": "The Dome of Stars stood in Osgiliath, the old capital of Gondor. It held the city's palantír. In the Kin-strife, the city burned, and the Dome and its palantír fell into the river.",
+  "book": "The Dome of Stars stood in Osgiliath, the old capital of Gondor. It held the city's palantír. In the Kin-strife, the city burned, the Dome was destroyed, and the palantír was lost in the river.",
   "film": "",
   "series": "",
   "facts": {
@@ -425,7 +486,13 @@
    "The Return of the King, Appendix A",
    "Unfinished Tales"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Dome_of_Stars"
+   ]
+  }
  },
  {
   "id": "BU041",
@@ -449,7 +516,13 @@
    "The Two Towers, Book III",
    "The Fellowship of the Ring, Book II"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Endless_Stair"
+   ]
+  }
  },
  {
   "id": "BU042",
@@ -457,7 +530,7 @@
   "kind": "Dwellings of Ents",
   "tier": 3,
   "blurb": "Dwelling places of the Ents in and near Fangorn Forest.",
-  "book": "The Ents live in halls and deep dells in Fangorn Forest. Treebeard's home is Wellinghall, a hollow under a rock near a spring. The Ents do not build houses as Men do.",
+  "book": "The Ents live in halls and deep dells in Fangorn Forest. Treebeard keeps several Ent-houses, and Wellinghall is a grand one, a rocky bay with a curtain of falling water. Quickbeam's is a flat stone among rowans. The Ents do not build houses as Men do.",
   "film": "",
   "series": "",
   "facts": {
@@ -473,7 +546,13 @@
   "sources": [
    "The Two Towers, Book III"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Ent-houses"
+   ]
+  }
  },
  {
   "id": "BU045",
@@ -496,7 +575,13 @@
   "sources": [
    "The Fellowship of the Ring, Book II"
   ],
-  "confidence": "low"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/First_Hall"
+   ]
+  }
  },
  {
   "id": "BU047",
@@ -520,7 +605,13 @@
   "sources": [
    "The Hobbit, chapters 12 and 13"
   ],
-  "confidence": "low"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Great_Chamber_of_Thrór"
+   ]
+  }
  },
  {
   "id": "BU048",
@@ -528,7 +619,7 @@
   "kind": "Hall of Minas Tirith",
   "tier": 3,
   "blurb": "A great feasting hall in Minas Tirith, named Merethrond in Elvish.",
-  "book": "The Great Hall of Feasts is a hall in Minas Tirith. Its Elvish name is Merethrond. Gondor uses it for feasts and gatherings. It stands in the city of the Stewards, below the high tower.",
+  "book": "The Great Hall of Feasts is a hall in Minas Tirith. Its Elvish name is Merethrond. Gondor uses it for feasts and gatherings. It stands in the Citadel of the city, beside the Tower of Ecthelion.",
   "film": "",
   "series": "",
   "facts": {
@@ -543,7 +634,13 @@
   "sources": [
    "The Return of the King, Book V"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Merethrond"
+   ]
+  }
  },
  {
   "id": "BU049",
@@ -567,7 +664,13 @@
   "sources": [
    "The Return of the King, Appendix A"
   ],
-  "confidence": "low"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Great_Hall_of_Osgiliath"
+   ]
+  }
  },
  {
   "id": "BU050",
@@ -592,7 +695,13 @@
    "The Hobbit, chapter 12",
    "The Return of the King, Appendix A"
   ],
-  "confidence": "low"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Great_Hall_of_Thráin"
+   ]
+  }
  },
  {
   "id": "BU051",
@@ -615,7 +724,13 @@
   "sources": [
    "The Hobbit, chapter 10"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Great_House"
+   ]
+  }
  },
  {
   "id": "BU052",
@@ -640,7 +755,13 @@
    "The Fellowship of the Ring, Prologue",
    "The Return of the King, Appendix B"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Great_Smials"
+   ]
+  }
  },
  {
   "id": "BU054",
@@ -663,7 +784,13 @@
   "sources": [
    "The Fellowship of the Ring, Book II"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Hall_of_Fire"
+   ]
+  }
  },
  {
   "id": "BU003",
@@ -686,7 +813,13 @@
   "sources": [
    "The Fellowship of the Ring, Book I"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Forsaken_Inn"
+   ]
+  }
  },
  {
   "id": "BU005",
@@ -710,6 +843,12 @@
   "sources": [
    "The Fellowship of the Ring, Book I"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Ivy_Bush"
+   ]
+  }
  }
 ]

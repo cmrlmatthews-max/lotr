@@ -24,7 +24,13 @@
    "The Lord of the Rings, The Fellowship of the Ring, Book I",
    "The Lord of the Rings, Appendix A"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/East_Road"
+   ]
+  }
  },
  {
   "id": "RD017",
@@ -49,7 +55,14 @@
    "The Lord of the Rings, The Fellowship of the Ring, Book I",
    "The Lord of the Rings, Appendix A"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Greenway",
+    "https://tolkiengateway.net/wiki/North-South_Road"
+   ]
+  }
  },
  {
   "id": "RD024",
@@ -76,7 +89,13 @@
    "The Lord of the Rings, The Fellowship of the Ring, Book I",
    "The Lord of the Rings, Appendix A"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/North-South_Road"
+   ]
+  }
  },
  {
   "id": "RD044",
@@ -100,7 +119,13 @@
   "sources": [
    "The Lord of the Rings, The Two Towers, Book III"
   ],
-  "confidence": "low"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Great_West_Road"
+   ]
+  }
  },
  {
   "id": "RD035",
@@ -124,7 +149,13 @@
   "sources": [
    "The Lord of the Rings, The Return of the King, Book V"
   ],
-  "confidence": "low"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/South_Road"
+   ]
+  }
  },
  {
   "id": "RD046",
@@ -150,7 +181,13 @@
    "The Lord of the Rings, The Two Towers, Book IV",
    "The Lord of the Rings, The Return of the King, Book V"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Morgul-road"
+   ]
+  }
  },
  {
   "id": "RD047",
@@ -175,7 +212,13 @@
   "sources": [
    "The Lord of the Rings, The Return of the King, Book VI"
   ],
-  "confidence": "low"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Gorgoroth"
+   ]
+  }
  },
  {
   "id": "RD018",
@@ -201,7 +244,13 @@
    "The Lord of the Rings, The Two Towers, Book IV",
    "The Lord of the Rings, The Return of the King, Appendix A"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Harad_Road"
+   ]
+  }
  },
  {
   "id": "RD049",
@@ -225,7 +274,13 @@
   "sources": [
    "The Lord of the Rings, The Return of the King, Book VI"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Sauron%27s_Road"
+   ]
+  }
  },
  {
   "id": "RD005",
@@ -233,7 +288,7 @@
   "kind": "Road in the Shire",
   "tier": 3,
   "blurb": "The road in the Shire connecting Hobbiton to Bywater.",
-  "book": "The Bywater Road runs from Hobbiton down to Bywater. Hobbits use it for travel between the villages of the Westfarthing.",
+  "book": "The Bywater Road branches off the Great East Road near the Three-Farthing Stone and runs to Bywater. It then goes on to Hobbiton. Hobbits use it for travel between the villages of the Westfarthing.",
   "film": "",
   "series": "",
   "facts": {
@@ -250,7 +305,13 @@
   "sources": [
    "The Lord of the Rings, The Fellowship of the Ring, Book I"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Bywater_Road"
+   ]
+  }
  },
  {
   "id": "RD006_10",
@@ -274,7 +335,13 @@
   "sources": [
    "The Lord of the Rings, The Fellowship of the Ring, Book I"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Causeway"
+   ]
+  }
  },
  {
   "id": "RD004",
@@ -300,7 +367,13 @@
    "The Lord of the Rings, The Fellowship of the Ring, Book I",
    "The Lord of the Rings, The Return of the King, Book VI"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Bagshot_Row"
+   ]
+  }
  },
  {
   "id": "RD013",
@@ -325,15 +398,21 @@
   "sources": [
    "The Hobbit"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Elf-path"
+   ]
+  }
  },
  {
   "id": "RD038",
   "title": "Stock Road",
   "kind": "Road in the Shire",
   "tier": 3,
-  "blurb": "A road in the Shire's Eastfarthing leading toward Stock.",
-  "book": "This name comes from the map data set. I do not have a confirmed book source for it. A road in the Eastfarthing does lead to Stock, and Frodo and his friends head that way before cutting across country.",
+  "blurb": "A road in the Shire that runs from Stock through Woody End and the Green Hills.",
+  "book": "The Stock Road is a road in the Shire that runs from the village of Stock through Woody End and the Green Hills. In T.A. 3021 Frodo and Sam meet Elrond, Galadriel and their Elves on it in Woody End, on the way to the Grey Havens.",
   "film": "",
   "series": "",
   "facts": {
@@ -349,15 +428,21 @@
   "sources": [
    "The Lord of the Rings, The Fellowship of the Ring, Book I"
   ],
-  "confidence": "low"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Stock_Road"
+   ]
+  }
  },
  {
   "id": "RD025",
   "title": "Northway",
   "kind": "Road in the Shire",
   "tier": 3,
-  "blurb": "A small road in the northern Shire running through Hobbiton country.",
-  "book": "This name comes from the map data set. I do not have a confirmed book source for it.",
+  "blurb": "A road in the northern Shire that leaves the East Road near Frogmorton and leads to Oatbarton.",
+  "book": "The Northway is a road in the Shire. It leaves the East Road just west of Frogmorton, crosses the Water, and leads to Oatbarton. The Shire map shows the road without a name. The name comes only from Tolkien's 1960 notes for a new Hobbit.",
   "film": "",
   "series": "",
   "facts": {
@@ -371,7 +456,13 @@
   "sources": [
    "The Lord of the Rings, The Fellowship of the Ring, Book I"
   ],
-  "confidence": "low"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Northway"
+   ]
+  }
  },
  {
   "id": "RD014",
@@ -395,7 +486,13 @@
   "sources": [
    "The Lord of the Rings, The Fellowship of the Ring, Book I"
   ],
-  "confidence": "low"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Ferry_Lane"
+   ]
+  }
  },
  {
   "id": "RD016",

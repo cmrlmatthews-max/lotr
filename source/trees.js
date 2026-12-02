@@ -356,8 +356,10 @@ export function initTrees(MOD) {
     foot.open = false;
     dlg.open();   // the layer must show before the boxes are measured
     show(t.id, personId ? { id: personId, name: MOD.ITEMS[personId] && MOD.ITEMS[personId].title } : null, true);
+    MOD.syncUrl();
   }
   function close() { cancelAnimationFrame(anim); dlg.close(); }
+  MOD.urlState.push(p => { if (dlg.isOpen() && cur) p.set('tree', String(cur.id).replace(/^tree:/, '')); else p.delete('tree'); });   // ?tree=<id> while a tree is open
 
   /* ---------- ?tree=finwe in the address ---------- */
   const want = MOD.params.get('tree');

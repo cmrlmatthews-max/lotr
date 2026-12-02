@@ -111,7 +111,14 @@
   "sources": [
    "The Return of the King, Book V, chapter 2"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/The_Passing_of_the_Grey_Company",
+    "https://www.sparknotes.com/lit/returnking/section2/"
+   ]
+  }
  },
  {
   "id": "lore:rotk-5-03",
@@ -156,7 +163,13 @@
   "sources": [
    "The Return of the King, Book V, chapter 3"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/The_Muster_of_Rohan"
+   ]
+  }
  },
  {
   "id": "lore:rotk-5-04",
@@ -204,7 +217,13 @@
   "sources": [
    "The Return of the King, Book V, chapter 4"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/The_Siege_of_Gondor"
+   ]
+  }
  },
  {
   "id": "lore:rotk-5-05",
@@ -261,7 +280,13 @@
   "sources": [
    "The Return of the King, Book V, chapter 5"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/The_Ride_of_the_Rohirrim"
+   ]
+  }
  },
  {
   "id": "lore:rotk-5-06",
@@ -313,7 +338,13 @@
   "sources": [
    "The Return of the King, Book V, chapter 6"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/The_Battle_of_the_Pelennor_Fields"
+   ]
+  }
  },
  {
   "id": "lore:rotk-5-07",
@@ -359,7 +390,13 @@
   "sources": [
    "The Return of the King, Book V, chapter 7"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/The_Pyre_of_Denethor"
+   ]
+  }
  },
  {
   "id": "lore:rotk-5-08",
@@ -402,7 +439,13 @@
   "sources": [
    "The Return of the King, Book V, chapter 8"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/The_Houses_of_Healing"
+   ]
+  }
  },
  {
   "id": "lore:rotk-5-09",
@@ -446,7 +489,13 @@
   "sources": [
    "The Return of the King, Book V, chapter 9"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/The_Last_Debate"
+   ]
+  }
  },
  {
   "id": "lore:rotk-5-10",
@@ -503,7 +552,14 @@
   "sources": [
    "The Return of the King, Book V, chapter 10"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/The_Black_Gate_Opens",
+    "https://tolkiengateway.net/wiki/Battle_of_the_Morannon"
+   ]
+  }
  },
  {
   "id": "lore:rotk-6-01",
@@ -550,7 +606,13 @@
   "sources": [
    "The Return of the King, Book VI, chapter 1"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/The_Tower_of_Cirith_Ungol"
+   ]
+  }
  },
  {
   "id": "lore:rotk-6-02",
@@ -605,7 +667,13 @@
   "sources": [
    "The Return of the King, Book VI, chapter 2"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/The_Land_of_Shadow"
+   ]
+  }
  },
  {
   "id": "lore:rotk-6-03",
@@ -653,7 +721,13 @@
   "sources": [
    "The Return of the King, Book VI, chapter 3"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Mount_Doom_(chapter)"
+   ]
+  }
  },
  {
   "id": "lore:rotk-6-04",
@@ -662,7 +736,7 @@
   "kind": "Book VI, chapter 4",
   "aka": [],
   "blurb": "Frodo and Sam wake in Ithilien and are honored by the Captains of the West after the fall of Sauron.",
-  "book": "Sam wakes in a soft bed in Ithilien. Gandalf, robed in white, sits beside him and laughs. Sam asks whether all the sad things have come undone. Gandalf tells him that Sauron has fallen and that they have slept for many days. Frodo lies nearby and is healing too.\n\nThe two hobbits are dressed in fine clothes and led to the Field of Cormallen. The host greets them with praise in many tongues. The king on the throne is Aragorn, and Frodo and Sam know him at once as Strider. He honours them and leads them to sit upon his throne.\n\nA minstrel of Gondor asks leave to sing. He sings the lay of Frodo of the Nine Fingers and the Ring of Doom. Sam weeps with joy. At the feast they meet Merry and Pippin again, and Legolas and Gimli. Sam marvels that Merry and Pippin have grown taller.\n\nThe company stays in Ithilien for some time. Then they go by ship down the river toward Minas Tirith, where the king will soon enter the city.",
+  "book": "Sam wakes in a soft bed in Ithilien. Gandalf, robed in white, sits beside him and laughs. Sam asks whether all the sad things have come undone. Gandalf tells him that Sauron has fallen and that they have slept for many days. Frodo lies nearby and is healing too.\n\nThe two hobbits keep their worn travel clothes and are led to the Field of Cormallen. The host greets them with praise in many tongues. The king on the throne is Aragorn, and Frodo and Sam know him at once as Strider. He honours them and leads them to sit upon his throne.\n\nA minstrel of Gondor asks leave to sing. He sings the lay of Frodo of the Nine Fingers and the Ring of Doom. Sam weeps with joy. At the feast they meet Merry and Pippin again, and Legolas and Gimli. Sam marvels that Merry and Pippin have grown taller.\n\nThe company stays in Ithilien for some time. Then they go by ship down the river toward Minas Tirith, where the king will soon enter the city.",
   "film": "In the film, Frodo wakes in Minas Tirith, not in Ithilien, and finds his friends there. The scene at Cormallen does not appear.",
   "series": "",
   "facts": {
@@ -696,7 +770,13 @@
   "sources": [
    "The Return of the King, Book VI, chapter 4"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/The_Field_of_Cormallen"
+   ]
+  }
  },
  {
   "id": "lore:rotk-6-05",
@@ -750,7 +830,13 @@
   "sources": [
    "The Return of the King, Book VI, chapter 5"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/The_Steward_and_the_King"
+   ]
+  }
  },
  {
   "id": "lore:rotk-6-06",
@@ -804,7 +890,13 @@
   "sources": [
    "The Return of the King, Book VI, chapter 6"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Many_Partings"
+   ]
+  }
  },
  {
   "id": "lore:rotk-6-07",
@@ -857,7 +949,13 @@
   "sources": [
    "The Return of the King, Book VI, chapter 7"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Homeward_Bound"
+   ]
+  }
  },
  {
   "id": "lore:rotk-6-08",
@@ -916,7 +1014,13 @@
   "sources": [
    "The Return of the King, Book VI, chapter 8"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/The_Scouring_of_the_Shire"
+   ]
+  }
  },
  {
   "id": "lore:rotk-6-09",
@@ -970,7 +1074,13 @@
   "sources": [
    "The Return of the King, Book VI, chapter 9"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/The_Grey_Havens_(chapter)"
+   ]
+  }
  },
  {
   "id": "lore:rotk-app-a1",
@@ -1021,7 +1131,13 @@
   "sources": [
    "The Return of the King, Appendix A, part I"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Appendix_A"
+   ]
+  }
  },
  {
   "id": "lore:rotk-app-aragorn-arwen",
@@ -1078,7 +1194,14 @@
   "sources": [
    "The Return of the King, Appendix A, part I (v)"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Arwen",
+    "https://tolkiengateway.net/wiki/The_Tale_of_Aragorn_and_Arwen"
+   ]
+  }
  },
  {
   "id": "lore:rotk-app-a2",
@@ -1129,7 +1252,13 @@
   "sources": [
    "The Return of the King, Appendix A, part II"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Rohan"
+   ]
+  }
  },
  {
   "id": "lore:rotk-app-a3",

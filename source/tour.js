@@ -7,7 +7,11 @@ export function sceneTime(f, sc) {   // the words for where a scene is in its fi
   const part = t => (f.part2_at && t >= f.part2_at ? ` (part 2 of the disc set: ${hms(t - f.part2_at)})` : '');
   if (sc.t != null) return (sc.k === 'i' ? 'at about ' : f.basis === 'lengths' ? 'starts at about ' : 'starts at ') + hms(sc.t) + part(sc.t);
   let a = null, b = null; for (const x of f.scenes) { if (x.t == null) continue; if (x.n < sc.n) a = x; else if (x.n > sc.n && !b) b = x; }
-  if (a && b) return `between ${hms(a.t)} and ${hms(b.t)}`; if (a) return `after ${hms(a.t)}`; if (b) return `before ${hms(b.t)}`; return 'no time found';
+  // no time of its own: the two known times around the scene, and the same span on the second disc when the scene is there
+  const p2 = f.part2_at && sc.n >= f.part2_from, d2 = t => hms(Math.max(0, t - f.part2_at));
+  if (a && b) return `between ${hms(a.t)} and ${hms(b.t)}` + (p2 ? ` (part 2 of the disc set: between ${d2(a.t)} and ${d2(b.t)})` : '');
+  if (a) return `after ${hms(a.t)}` + (p2 ? ` (part 2 of the disc set: after ${d2(a.t)})` : '');
+  if (b) return `before ${hms(b.t)}`; return 'no time found';
 }
 export function initTour(M) {
   const { $, esc, ITEMS, D } = M, films = (D.films || []).filter(f => f && f.scenes && f.scenes.length);
@@ -62,7 +66,12 @@ export function initTour(M) {
   async function go(u, s) {
     if (st.busy) return; const q = st.seq; u = M.clamp(u, 0, q.units.length - 1); const un = q.units[u]; s = M.clamp(s, 0, Math.max(0, un.stops.length - 1));
     const newUnit = u !== st.u || !st.els.length; st.u = u; st.s = s; const sp = un.stops[s], it = sp ? ITEMS[sp.at] : null;
-    if (it && it.land && (!M.LAND || M.LAND.id !== it.land)) { st.busy = true; st.switching = true; try { await M.setLand(it.land); } finally { st.busy = false; st.switching = false; } M.openMode(mode); marks(); }
+    if (it && it.land && (!M.LAND || M.LAND.id !== it.land)) {
+      st.busy = true; st.switching = true; try { await M.setLand(it.land); } finally { st.busy = false; st.switching = false; }
+      if (!st.on || st.seq !== q) return;                    // the reader closed the read-along, or opened another one, while the sheet loaded
+      if (!M.LAND || M.LAND.id !== it.land) { marks(); text(); return; }   // the reader chose another sheet meanwhile: stay on this stop, do not fly
+      M.openMode(mode); marks();
+    }
     else if (newUnit) marks();
     text();
     if (it && it.x != null) { M.setHighlight(it.type === 'place' ? it : null); M.flyTo(it.x, it.y, flyDist(it), 1300); }
@@ -75,7 +84,7 @@ export function initTour(M) {
     st.seq = q; st.on = true; st.u = -1; st.els = []; M.closeCard(); M.openMode(mode); document.body.classList.remove('menu');
     const r = saved[key] || {}; go(u ?? r.u ?? 0, s ?? r.s ?? 0); list();
   }
-  function close() { if (!st.on) return; st.on = false; clearMarks(); M.closeMode(mode); list(); }
+  function close() { const was = st.on; st.on = false; M.closeMode(mode); if (!was) return; clearMarks(); list(); }   // closeMode always: the bar can never stay open without a read-along
   part.addEventListener('click', e => {
     const b = e.target.closest('button,[data-go]'); if (!b) return;
     if (b.id === 'tour-ns') step(1); else if (b.id === 'tour-ps') step(-1); else if (b.id === 'tour-nc') go(st.u + 1, 0); else if (b.id === 'tour-pc') go(st.s > 0 ? st.u : st.u - 1, 0); else if (b.id === 'tour-close') close();

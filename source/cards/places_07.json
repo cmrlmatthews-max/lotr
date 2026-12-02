@@ -110,7 +110,7 @@
   "kind": "Mountain range",
   "tier": 2,
   "blurb": "A northern range, once home to Dwarves and later to dragons and Orcs.",
-  "book": "The Grey Mountains, called Ered Mithrin in Sindarin, lie in the far north of Rhovanion. They stand to the north of Mirkwood and join the Misty Mountains at the western end. The range was once rich in gold and other metals.\n\nDurin's folk, the Longbeard Dwarves, settled there and mined its wealth. Dragons later came to the mountains, drawn by the Dwarf hoards. The cold-drakes bred in these northern wastes, and they drove the Dwarves out. Orcs also took many places in the range.\n\nThe Dwarves who fled moved to other halls. Some of Durin's line went to Erebor, the Lonely Mountain, and to the Iron Hills.",
+  "book": "The Grey Mountains, called Ered Mithrin in Sindarin, lie in the far north of Rhovanion. They stand to the north of Mirkwood and join the Misty Mountains at the western end. The range was once rich in gold and other metals.\n\nDurin's folk, the Longbeard Dwarves, settled there and mined its wealth. Dragons later came to the mountains, drawn by the Dwarf hoards. The cold-drakes bred in the Withered Heath, and they drove the Dwarves out. Orcs also took many places in the range.\n\nThe Dwarves who fled moved to other halls. Some of Durin's line went to Erebor, the Lonely Mountain, and to the Iron Hills.",
   "film": "",
   "series": "",
   "facts": {
@@ -129,7 +129,13 @@
    "The Hobbit, Chapter I",
    "The Lord of the Rings, Appendix A"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Ered_Mithrin"
+   ]
+  }
  },
  {
   "id": "MT055",
@@ -165,7 +171,7 @@
   "kind": "Mountain range",
   "tier": 2,
   "blurb": "The Ash Mountains, a harsh range forming the northern wall of Mordor.",
-  "book": "Ered Lithui means the Ash Mountains. They form the northern wall of Mordor and also bend around its eastern side. Together with the Ephel Dúath in the west, they enclose the plateau of Gorgoroth and the Dark Land.\n\nThe range is barren and grey. Few paths cross it, and Sauron guards them all. The mountains protect Sauron's land and hide his preparations for war. Beyond them lie the harsh lands of Núrn, where slaves work the fields to feed his armies.\n\nIn T.A. 3019 Frodo and Sam cross Gorgoroth with the Ash Mountains to the north. They avoid the Orcs as they go to Mount Doom.",
+  "book": "Ered Lithui means the Ash Mountains. They form the northern wall of Mordor and also bend around its eastern side. Together with the Ephel Dúath in the west, they enclose the plateau of Gorgoroth and the Dark Land.\n\nThe range is barren and grey. Few paths cross it, and Sauron guards them all. The mountains protect Sauron's land and hide his preparations for war. Far to the south, inside Mordor, lies the land of Núrn, where slaves work the fields to feed his armies.\n\nIn T.A. 3019 Frodo and Sam cross Gorgoroth with the Ash Mountains to the north. They avoid the Orcs as they go to Mount Doom.",
   "film": "",
   "series": "",
   "facts": {
@@ -183,7 +189,14 @@
   "sources": [
    "The Return of the King, Book VI"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Ered_Lithui",
+    "https://www.tolkiengateway.net/wiki/Nurn"
+   ]
+  }
  },
  {
   "id": "MT036",
@@ -219,7 +232,7 @@
   "kind": "Mountain range",
   "tier": 2,
   "blurb": "The range on the western edge of Eriador, home to Dwarf settlements and the border of Lindon.",
-  "book": "The Blue Mountains, called Ered Luin in Sindarin, mark the western border of Eriador. In the First Age they stood in Beleriand, and the sea broke in after the War of Wrath. Only the eastern part of the old range remained as the Blue Mountains of the Third Age.\n\nThe Gulf of Lune cuts the range in two. Lindon, the Elf land, lies to the west of the mountains. Three Dwarf houses lived there: Broadbeams, Firebeards and Longbeards.\n\nAfter Smaug destroyed Erebor in T.A. 2770, Thorin Oakenshield and his people settled in the Blue Mountains. Thorin lives here in exile when Gandalf meets him.",
+  "book": "The Blue Mountains, called Ered Luin in Sindarin, mark the western border of Eriador. In the First Age they formed the eastern border of Beleriand, and the sea broke through them after the War of Wrath. Only part of the old range remained as the Blue Mountains of the Third Age.\n\nThe Gulf of Lune cuts the range in two. Lindon, the Elf land, lies to the west of the mountains. Three Dwarf houses lived there: Broadbeams, Firebeards and Longbeards.\n\nAfter Smaug drove the Dwarves out of Erebor in T.A. 2770, the exiles wandered, and Thorin Oakenshield's people later settled in the Blue Mountains. Thorin lives here in exile when Gandalf meets him.",
   "film": "",
   "series": "",
   "facts": {
@@ -237,7 +250,13 @@
    "The Hobbit, Chapter I",
    "The Lord of the Rings, Appendix A"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Ered_Luin"
+   ]
+  }
  },
  {
   "id": "MT029",
@@ -290,7 +309,13 @@
   "sources": [
    "The Return of the King, Book V"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Halifirien"
+   ]
+  }
  },
  {
   "id": "MT064",
@@ -314,15 +339,21 @@
   "sources": [
    "The Return of the King, Book V"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Írensaga"
+   ]
+  }
  },
  {
   "id": "MT048",
   "title": "Ras Morthil",
-  "kind": "Mountain peak",
+  "kind": "Cape",
   "tier": 3,
-  "blurb": "A peak named on the map at the far western end of the White Mountains.",
-  "book": "Ras Morthil is named on the map as a peak near the western end of the White Mountains, in far western Gondor. The name means dark horn. The story does not visit this region, and the books say very little about it.",
+  "blurb": "A dark cape at the far western end of the White Mountains, named in Unfinished Tales.",
+  "book": "Ras Morthil is a cape on the coast of far western Gondor, at the end of the White Mountains. It is probably another name for the headland Andrast. Aldarion sails around it in Unfinished Tales. The name probably means dark horn.",
   "film": "",
   "series": "",
   "facts": {
@@ -334,30 +365,44 @@
    "MT055"
   ],
   "sources": [
-   "The Lord of the Rings, Map of Gondor"
+   "Unfinished Tales, Aldarion and Erendis",
+   "Unfinished Tales, map of the West of Middle-earth"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Ras_Morthil"
+   ]
+  }
  },
  {
   "id": "MT009",
   "title": "Cûl Bîn",
   "kind": "Mountain peak",
   "tier": 3,
-  "blurb": "A name from the map data set with no confirmed book source.",
-  "book": "This name comes from the map data set. I do not have a confirmed book source for it.",
+  "blurb": "A small peak at Tarlang's Neck, named only in Tolkien's notes on names.",
+  "book": "Cûl Bîn is the southernmost of three peaks at Tarlang's Neck, a spur on the south side of the White Mountains. The others are Dol Tarlang and Cûl Veleg. Its name means little load. Tolkien named it only in his notes on names, not in The Lord of the Rings.",
   "film": "",
   "series": "",
   "facts": {
    "Realm": "Gondor",
-   "Range": "White Mountains"
+   "Range": "White Mountains",
+   "Meaning": "Little load"
   },
   "related": [
    "MT055"
   ],
   "sources": [
-   "Map data set only"
+   "Nomenclature of The Lord of the Rings (omitted entry), in The Lord of the Rings: A Reader's Companion"
   ],
-  "confidence": "low"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Cûl_Bîn"
+   ]
+  }
  },
  {
   "id": "MT011",
@@ -381,28 +426,41 @@
   "sources": [
    "The Return of the King, Book V"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Dol_Tarlang"
+   ]
+  }
  },
  {
   "id": "MT010",
   "title": "Cûl Veleg",
   "kind": "Mountain peak",
   "tier": 3,
-  "blurb": "A name from the map data set with no confirmed book source.",
-  "book": "This name comes from the map data set. I do not have a confirmed book source for it.",
+  "blurb": "A peak at Tarlang's Neck, named only in Tolkien's notes on names.",
+  "book": "Cûl Veleg is the middle one of three peaks at Tarlang's Neck, a spur on the south side of the White Mountains. The others are Dol Tarlang and Cûl Bîn. Its name means great load. Tolkien named it only in his notes on names, not in The Lord of the Rings.",
   "film": "",
   "series": "",
   "facts": {
    "Realm": "Gondor",
-   "Range": "White Mountains"
+   "Range": "White Mountains",
+   "Meaning": "Great load"
   },
   "related": [
    "MT055"
   ],
   "sources": [
-   "Map data set only"
+   "Nomenclature of The Lord of the Rings (omitted entry), in The Lord of the Rings: A Reader's Companion"
   ],
-  "confidence": "low"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Cûl_Veleg"
+   ]
+  }
  },
  {
   "id": "MT024",
@@ -427,7 +485,13 @@
    "The Hobbit, Chapter XVII",
    "The Silmarillion, Of the Rings of Power"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Mount_Gundabad"
+   ]
+  }
  },
  {
   "id": "MT033",
@@ -503,7 +567,13 @@
   "sources": [
    "The Return of the King, Book VI"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Morgai"
+   ]
+  }
  },
  {
   "id": "MT014",
@@ -554,7 +624,13 @@
   "sources": [
    "The Return of the King, Book V"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Calenhad"
+   ]
+  }
  },
  {
   "id": "MT041",
@@ -579,7 +655,13 @@
    "The Lord of the Rings, Appendix A",
    "Unfinished Tales"
   ],
-  "confidence": "low"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Emyn_Duir"
+   ]
+  }
  },
  {
   "id": "HI004",
@@ -631,7 +713,13 @@
   "sources": [
    "The Fellowship of the Ring, Book II"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Amon_Lhaw"
+   ]
+  }
  },
  {
   "id": "HI013",
@@ -688,22 +776,28 @@
   "title": "Dol Baran",
   "kind": "Hill",
   "tier": 3,
-  "blurb": "A name from the map data set with no confirmed book source.",
-  "book": "This name comes from the map data set. I do not have a confirmed book source for it.",
+  "blurb": "A round hill at the southern end of the Misty Mountains, near Isengard.",
+  "book": "Dol Baran is a round hill, crowned with heather, at the southern end of the Misty Mountains. Théoden and Gandalf camp here after leaving Isengard, and Pippin looks into the palantír of Orthanc. The name means bare or shaven hill, since no trees grow on it.",
   "film": "",
   "series": "",
   "facts": {
    "Realm": "Rohan",
-   "Meaning": "Shaven hill"
+   "Meaning": "Bare or shaven hill"
   },
   "related": [
    "FO012",
    "FT017"
   ],
   "sources": [
-   "Map data set only"
+   "The Two Towers, Book III"
   ],
-  "confidence": "low"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Dol_Baran"
+   ]
+  }
  },
  {
   "id": "HI020",
@@ -727,7 +821,13 @@
   "sources": [
    "The Return of the King, Appendix A"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Emyn_Arnen"
+   ]
+  }
  },
  {
   "id": "HI022",
@@ -802,7 +902,13 @@
   "sources": [
    "The Return of the King, Book V"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Hill_of_Guard"
+   ]
+  }
  },
  {
   "id": "HI052",
@@ -838,7 +944,7 @@
   "kind": "Hills",
   "tier": 3,
   "blurb": "Hills in northern Eriador, near Lake Evendim and the ruins of Annúminas.",
-  "book": "The Hills of Evendim lie in northern Eriador, close to Lake Evendim. Their Sindarin name is Emyn Uial, the hills of dusk. The ruined city of Annúminas stands near them. The lands are empty in the Third Age.",
+  "book": "The Hills of Evendim lie in northern Eriador, close to Lake Evendim. Their Sindarin name is Emyn Uial, the hills of dusk. The ruined city of Annúminas stands near them. The lands are almost empty by the time of the War of the Ring.",
   "film": "",
   "series": "",
   "facts": {
@@ -853,7 +959,13 @@
   "sources": [
    "The Lord of the Rings, Appendix A"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Hills_of_Evendim"
+   ]
+  }
  },
  {
   "id": "HI035",
@@ -885,20 +997,28 @@
   "title": "Tarnost",
   "kind": "Hills",
   "tier": 3,
-  "blurb": "A name from the map data set with no confirmed book source.",
-  "book": "This name comes from the map data set. I do not have a confirmed book source for it.",
+  "blurb": "Hills in Gondor named only in early notes and maps, not in The Lord of the Rings.",
+  "book": "Tarnost is a place in Gondor, in the foothills of Belfalas, between the Gilrain and Dol Amroth. The name does not appear in The Lord of the Rings. It comes from published map notes and drafts.",
   "film": "",
   "series": "",
   "facts": {
-   "Realm": "Gondor"
+   "Realm": "Gondor",
+   "Near": "Ringló crossings"
   },
   "related": [
    "MT055"
   ],
   "sources": [
-   "Map data set only"
+   "The War of the Ring",
+   "Sauron Defeated"
   ],
-  "confidence": "low"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Tarnost"
+   ]
+  }
  },
  {
   "id": "HI039",
@@ -922,7 +1042,13 @@
   "sources": [
    "The Lord of the Rings, Appendix A"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/North_Downs"
+   ]
+  }
  },
  {
   "id": "HI051",
@@ -930,7 +1056,7 @@
   "kind": "Hill range",
   "tier": 2,
   "blurb": "A range of hills in Eriador east of Bree, with Weathertop at the southern end.",
-  "book": "The Weather Hills, in Sindarin Emyn Sûl, are a line of rough hills in Eriador, east of Bree. Weathertop, the tall hill with the ruins of Amon Sûl, stands at the southern end.\n\nThe hills belonged to the kingdom of Arnor. The Dúnedain kept watch from them in old days. In the Third Age they are empty of people.\n\nIn T.A. 3018 Frodo, his friends and Strider travel along the northern side of the hills. The road passes through bare hilly country on the way to Rivendell. They then reach the Last Bridge and the Trollshaws.",
+  "book": "The Weather Hills, in Sindarin Emyn Sûl, are a line of rough hills in Eriador, east of Bree. Weathertop, the tall hill with the ruins of Amon Sûl, stands at the southern end.\n\nThe hills belonged to the kingdom of Arnor. The Dúnedain kept watch from them in old days. In the Third Age they are empty of people.\n\nIn T.A. 3018 Frodo, his friends and Strider come to Weathertop on the way to Rivendell. They then reach the Last Bridge and the Trollshaws.",
   "film": "",
   "series": "",
   "facts": {
@@ -947,7 +1073,13 @@
   "sources": [
    "The Fellowship of the Ring, Book I"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Weather_Hills"
+   ]
+  }
  },
  {
   "id": "HI037",
@@ -981,7 +1113,7 @@
   "kind": "Ridge",
   "tier": 3,
   "blurb": "A ridge in Hollin, west of the Misty Mountains, where the Fellowship saw spying crebain.",
-  "book": "Hollin Ridge lies in Hollin, the old land of Eregion, west of the Misty Mountains. In T.A. 3019 the Fellowship rests here after turning back from Caradhras. Legolas sees dark birds, the crebain of Dunland, flying overhead. The company hides until the birds pass.",
+  "book": "Hollin Ridge lies in Hollin, the old land of Eregion, west of the Misty Mountains. In T.A. 3019 the Fellowship rests here before it tries the pass of Caradhras. Legolas sees dark birds, the crebain of Dunland, flying overhead. The company hides, and it moves on after nightfall.",
   "film": "",
   "series": "",
   "facts": {
@@ -996,20 +1128,26 @@
   "sources": [
    "The Fellowship of the Ring, Book II"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Hollin_Ridge"
+   ]
+  }
  },
  {
   "id": "HI048",
   "title": "Tower Hills",
   "kind": "Hills",
   "tier": 3,
-  "blurb": "Hills west of the Shire where the Elf-towers of Emyn Beriad stand.",
-  "book": "The Tower Hills lie on the western edge of the Shire. The Elves built tall white towers on them. The tallest, Elostirion, holds the palantír of Elendil. It looks only across the sea toward Valinor. Cirdan the Shipwright keeps the Grey Havens nearby.",
+  "blurb": "Hills west of the Shire where the Elf-towers of Emyn Beraid stand.",
+  "book": "The Tower Hills lie on the western edge of the Shire. The Elves built tall white towers on them. The tallest, Elostirion, holds the palantír of Elendil. It looks only across the sea toward Valinor. Círdan the Shipwright keeps the Grey Havens nearby.",
   "film": "",
   "series": "",
   "facts": {
    "Realm": "Lindon border",
-   "Other names": "Emyn Beriad (Sindarin)",
+   "Other names": "Emyn Beraid (Sindarin)",
    "Contains": "Elostirion, the White Towers"
   },
   "related": [
@@ -1021,7 +1159,13 @@
   "sources": [
    "The Lord of the Rings, Prologue and Appendix A"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Tower_Hills"
+   ]
+  }
  },
  {
   "id": "HI025",
@@ -1044,7 +1188,13 @@
   "sources": [
    "The Lord of the Rings, Prologue"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Far_Downs"
+   ]
+  }
  },
  {
   "id": "HI033",
@@ -1066,7 +1216,13 @@
   "sources": [
    "The Lord of the Rings, Map of the Shire"
   ],
-  "confidence": "low"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Hills_of_Scary"
+   ]
+  }
  },
  {
   "id": "HI053",
@@ -1090,7 +1246,13 @@
   "sources": [
    "The Lord of the Rings, Prologue"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/White_Downs"
+   ]
+  }
  },
  {
   "id": "HI012",
@@ -1122,8 +1284,8 @@
   "title": "South Downs",
   "kind": "Hills",
   "tier": 3,
-  "blurb": "Hills south of Bree and the Barrow-downs, named on the map of Eriador.",
-  "book": "The South Downs are grassy hills in Eriador, south of Bree and the Barrow-downs. The Greenway road passes along them toward the south. Few people live there in the Third Age.",
+  "blurb": "Bleak hills south-east of Bree and east of the Barrow-downs, named on the map of Eriador.",
+  "book": "The South Downs are bleak, empty hills in central Eriador, south-east of Bree and east of the Barrow-downs. The Greenway runs between them and the Barrow-downs. Few people live there in the Third Age.",
   "film": "",
   "series": "",
   "facts": {
@@ -1138,7 +1300,13 @@
   "sources": [
    "The Lord of the Rings, Map of Eriador"
   ],
-  "confidence": "low"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/South_Downs"
+   ]
+  }
  },
  {
   "id": "HI011",
@@ -1187,7 +1355,13 @@
   "sources": [
    "The Hobbit, Chapters XV-XVIII"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Ravenhill"
+   ]
+  }
  },
  {
   "id": "HI027",
@@ -1211,7 +1385,13 @@
   "sources": [
    "The Lord of the Rings, Prologue"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Green_Hill_Country"
+   ]
+  }
  },
  {
   "id": "HI044",
@@ -1234,6 +1414,12 @@
   "sources": [
    "The Two Towers, Book IV"
   ],
-  "confidence": "low"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Slag-hills"
+   ]
+  }
  }
 ]

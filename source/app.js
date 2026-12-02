@@ -46,9 +46,11 @@ const isLore = it => it && (it.type === 'person' || it.type === 'thing' || it.ty
 /* modules (timeline, tour, trees, atmosphere, models) register functions in `hooks`; app.js calls them at fixed points (see MOD near the end of this file) */
 const hooks = { land: [], clear: [], frame: [], draw: [], card: [], escape: [], key: [] };
 const runHooks = (list, ...a) => { let r = false; for (const f of list) { try { if (f(...a)) r = true; } catch (e) { console.error(e); } } return r; };
+const URLSTATE = [];  // functions (searchParams) of the modules: they keep the address equal to the state
 const DIALOGS = [];   // modal dialogs of modules: { name, el, focus }. A dialog is open while <body> has the class "dlg-<name>".
 const EXT = { modelFade: null };   // set by the models module: modelFade(placeId) -> 0..1, how far a 3D model replaces the landmark drawing
-let MODE = null;      // a module that owns the bottom bar in place of a journey: { name, label, stop(), suspended }
+let MODE = null;
+let viewReady = false;   // true after the first frame: from then on the address follows the state      // a module that owns the bottom bar in place of a journey: { name, label, stop(), suspended }
 
 /* ---------- art (Gemini drawings prepared by art/process.py) ---------- */
 const ART = D.art || {}, artImg = {};
@@ -714,6 +716,8 @@ window.addEventListener('keydown', e => {
   if ((e.key === 'Enter' || e.key === ' ') && e.target.matches && e.target.matches('[data-kb]')) { e.preventDefault(); e.target.click(); return; }
   if (e.target.closest && e.target.closest('input,textarea,select')) { if (e.key === 'Escape') e.target.blur(); return; }
   if (e.key === '/') { e.preventDefault(); document.body.classList.remove('nopanel'); q.focus(); q.select(); }
+  if (MOD.covered) return;   // a modal dialog is open: the journey and the modes below it get no keys
+  if (e.key === ' ' && e.target.closest && e.target.closest('button,a,[role=button],summary')) return;   // Space presses the focused control
   if (runHooks(hooks.key, e)) { e.preventDefault(); return; }
   if (e.key === ' ' && J) { e.preventDefault(); setPlaying(!J.playing); }
   if (J && e.key === 'ArrowRight') gotoStage(J.stage + 1, true); if (J && e.key === 'ArrowLeft') gotoStage(J.stage - 1, true);
@@ -823,7 +827,6 @@ async function boot() {
   requestAnimationFrame(t => { frame(t); document.body.classList.add('ready'); window.__ready = true; if (PHONE && !hintSeen() && !params.get('q')) setTimeout(() => showHint(true), 900); });
 }
 /* ---------- state in the address, saved camera, resume record for the hub ---------- */
-let viewReady = false;
 const VIEW_KEY = 'me-explorer.view';
 function syncUrl() {
   tryRun(() => {
@@ -831,6 +834,7 @@ function syncUrl() {
     if (LAND) p.set('land', LAND.id);
     const it = S.sel && ITEMS[S.sel]; if (it && !it.hidden) p.set('card', S.sel); else p.delete('card');
     const keys = Object.keys(S.layers), on = keys.filter(k => S.layers[k]); if (on.length === keys.length) p.delete('layers'); else p.set('layers', on.join(','));
+    for (const f of URLSTATE) f(p);   // each module writes or removes its own parameter
     const s = (u.pathname + u.search + u.hash).replace(/%3A/gi, ':').replace(/%2C/gi, ',');
     if (s !== location.pathname + location.search + location.hash) history.replaceState(history.state, '', s);
   });
@@ -954,9 +958,10 @@ function syncLayers() {
   menuBtn.setAttribute('aria-expanded', PHONE && b.classList.contains('menu') ? 'true' : 'false');
   const dlg = n => DIALOGS.find(d => d.name === n), box = n => (dlg(n) ? dlg(n).el : n === 'about' ? aboutEl : n === 'chat' ? chatEl : panelEl);
   const modal = cur === 'about' || dlg(cur) ? cur : PHONE && cur ? cur : null, keep = modal === 'chat' ? chatEl : modal === 'menu' ? panelEl : null;
-  for (const el of document.querySelectorAll('#topbar,#panel,#card,#jbar,.tools,#btn-panel,#chat,#hint')) el.inert = !!modal && el !== keep;
+  for (const el of document.querySelectorAll('#topbar,#panel,#card,#jbar,.tools,#btn-panel,#chat,#hint,#stages,#tl-layer,#tour-layer')) el.inert = !!modal && el !== keep;
   if (cur === prevLayer) return;
   const was = prevLayer; prevLayer = cur;
+  if (viewReady) syncUrl();   // a dialog of a module opened or closed: its parameter in the address follows
   if (cur) {
     const a = document.activeElement; layerOpeners[cur] = a && a !== document.body && a !== document.documentElement && !box(cur).contains(a) ? a : null;
     if (!booting) tryRun(() => (dlg(cur) ? dlg(cur).focus || dlg(cur).el : cur === 'about' ? $('#about>div') : cur === 'chat' ? chatEl : panelEl).focus({ preventScroll: true }));
@@ -999,11 +1004,13 @@ function showBarPart(name) { for (const c of bar.children) c.hidden = c.dataset.
 function openMode(m) {   // a module takes the bottom bar; a journey or another mode stops first
   if (J) stopJourney(); if (MODE && MODE !== m) MODE.stop();
   MODE = m; m.suspended = false; showBarPart(m.name); bar.setAttribute('aria-label', m.label || 'Mode'); bar.classList.add('open'); document.body.classList.add('journey', 'mode-' + m.name); dirty = true;
+  if (card.classList.contains('open')) suspendMode();   // a card is open already (start from the address)
 }
 function closeMode(m) {
   if (MODE !== m) return; MODE = null; bar.classList.remove('open'); bar.setAttribute('aria-label', 'Journey'); document.body.classList.remove('journey', 'mode-' + m.name); dirty = true;
 }
-function suspendMode() {   // upright phone: the card sheet takes the place of the bar until the card closes
+function suspendMode() {   // a card opens. Upright phone: the card sheet takes the place of the bar until the card closes
+  if (MODE && MODE.onCard) MODE.onCard();   // on every device: a mode that plays stops, so the map stays at the card's place
   if (!MODE || MODE.suspended || !PHONE || LANDSCAPE) return; MODE.suspended = true; bar.classList.remove('open'); document.body.classList.remove('journey'); dirty = true;
 }
 function resumeMode() { if (!MODE || !MODE.suspended) return; MODE.suspended = false; bar.classList.add('open'); document.body.classList.add('journey'); dirty = true; }
@@ -1015,6 +1022,8 @@ const MOD = {
   get PHONE() { return PHONE; }, get LANDSCAPE() { return LANDSCAPE; }, get RM() { return RM; }, get vw() { return vw; }, get vh() { return vh; },
   get J() { return J; }, get MODE() { return MODE; }, get tween() { return tween; }, get booting() { return booting; },
   get heights() { return heights; }, get GW() { return GW; }, get GH() { return GH; }, EXT, artReady: k => haveArt(k),
+  get covered() { const c = topLayer(); return c === 'about' || DIALOGS.some(d => d.name === c); },   // a modal dialog hides the map
+  urlState: URLSTATE, syncUrl: () => syncUrl(), get cardOpen() { return card.classList.contains('open'); },
   dirty() { dirty = true; },
   dialog(name, el, focus) {   // register a modal dialog; open() and close() change the body class, the layer code does focus, inert and Escape
     DIALOGS.push({ name, el, focus }); const c = 'dlg-' + name, b = document.body;

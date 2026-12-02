@@ -388,7 +388,7 @@ export function initFx(MOD) {
   hooks.land.push(L => { build(L); });
   hooks.clear.push(() => { clear(); });
   hooks.frame.push((dt, now) => {
-    if (!on || !FX.length) return false;
+    if (!on || !FX.length || MOD.covered) return false;   // nothing to draw below a dialog that hides the map
     readCamera();
     const s = [camera.position.x, camera.position.y, camera.position.z, MOD.EX, MOD.vh, S.layers.art ? 1 : 0].map(v => v.toFixed(2)).join(',');
     const moved = s !== sig; sig = s;
@@ -408,6 +408,8 @@ export function initFx(MOD) {
     MOD.dirty();
   }
   const ck = document.getElementById('fx-on');
-  if (ck) { ck.checked = on; ck.addEventListener('change', () => { setOn(ck.checked); store.set(on ? '1' : '0'); MOD.say(on ? 'Atmosphere on' : 'Atmosphere off'); }); }
+  let touched = false;   // the reader used the switch: ?fx=0 leaves the address
+  MOD.urlState.push(p => { if (touched) p.delete('fx'); });
+  if (ck) { ck.checked = on; ck.addEventListener('change', () => { setOn(ck.checked); touched = true; store.set(on ? '1' : '0'); MOD.syncUrl(); MOD.say(on ? 'Atmosphere on' : 'Atmosphere off'); }); }
   return { setOn, isOn: () => on };
 }

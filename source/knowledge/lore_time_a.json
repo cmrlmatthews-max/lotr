@@ -39,7 +39,13 @@
    "The Silmarillion, Valaquenta",
    "The Silmarillion, Quenta Silmarillion, chapters 1 and 2"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Years_of_the_Lamps"
+   ]
+  }
  },
  {
   "id": "lore:time-a-02",
@@ -73,7 +79,14 @@
   "sources": [
    "The Silmarillion, Quenta Silmarillion, chapters 1 to 5"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Timeline/Years_of_the_Trees",
+    "https://tolkiengateway.net/wiki/Great_Journey"
+   ]
+  }
  },
  {
   "id": "lore:time-a-03",
@@ -125,7 +138,14 @@
    "The Silmarillion, Quenta Silmarillion, chapters 6 to 9",
    "The Silmarillion, Quenta Silmarillion, chapters 9 to 13"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Timeline/Years_of_the_Trees",
+    "https://tolkiengateway.net/wiki/Flight_of_the_Noldor"
+   ]
+  }
  },
  {
   "id": "lore:time-a-04",
@@ -136,7 +156,7 @@
    "First century of the Sun"
   ],
   "blurb": "The first century of the Sun in Beleriand, from the rising of the Sun to the Dagor Aglareb.",
-  "book": "The First Age begins with the Sun in the sky and the Noldor of Fingolfin in Beleriand. The early years bring the Siege of Angband.\n\nF.A. 1: the Sun rises for the first time, and Fingolfin's host marches into Mithrim.\nF.A. 1: Fingolfin's people camp by Lake Mithrim, apart from the people of Fëanor.\nEarly years: Fingolfin and his people learn of Fëanor's death and the doom of the Silmarils.\nEarly years: Fingon rescues Maedhros from Thangorodrim, with help from Thorondor, king of the Eagles.\nEarly years: Maedhros gives up his claim to the kingship in favour of Fingolfin.\nEarly years: Fëanor's sons keep the eastern lands, and Maedhros takes Himring as his fortress.\nEarly years: the Feast of Reuniting is held in Mithrim, and the Noldor and the Sindar become friends.\nEarly years: Thingol rules in Doriath behind the Girdle of Melian, and he allows the Noldor to settle elsewhere in Beleriand.\nEarly years: Finrod Felagund founds Nargothrond, and Turgon begins to plan a hidden city.\nEarly years: Fingolfin rules Hithlum, and Fingon holds Dor-lómin.\nEarly years: Dwarves of Belegost and Nogrod trade with Thingol and the Elves.\nF.A. 60: Melkor sends his orcs against the Elves, and the Dagor Aglareb ends in a Noldorin victory.\nF.A. 60: the Noldor besiege Angband, and the Siege lasts for about four hundred years.",
+  "book": "The First Age begins with the Sun in the sky and the Noldor of Fingolfin in Beleriand. The early years bring the Siege of Angband.\n\nF.A. 1: the Sun rises for the first time, and Fingolfin's host marches into Mithrim.\nF.A. 1: Fingolfin's people camp by Lake Mithrim, apart from the people of Fëanor.\nEarly years: Fingolfin and his people learn of Fëanor's death and the doom of the Silmarils.\nEarly years: Fingon rescues Maedhros from Thangorodrim, with help from Thorondor, king of the Eagles.\nEarly years: Maedhros gives up his claim to the kingship in favour of Fingolfin.\nEarly years: Fëanor's sons keep the eastern lands, and Maedhros takes Himring as his fortress.\nEarly years: the Feast of Reuniting is held near the Pools of Ivrin, and the Noldor and the Sindar become friends.\nEarly years: Thingol rules in Doriath behind the Girdle of Melian, and he allows the Noldor to settle elsewhere in Beleriand.\nEarly years: Finrod Felagund founds Nargothrond, and Turgon begins to plan a hidden city.\nEarly years: Fingolfin rules Hithlum, and Fingon holds Dor-lómin.\nEarly years: Dwarves of Belegost and Nogrod trade with Thingol and the Elves.\nF.A. 60: Melkor sends his orcs against the Elves, and the Dagor Aglareb ends in a Noldorin victory.\nF.A. 60: the Noldor besiege Angband, and the Siege lasts for about four hundred years.",
   "film": "",
   "series": "",
   "facts": {
@@ -189,7 +209,14 @@
    "The Silmarillion, Quenta Silmarillion, chapters 13 and 14",
    "The Silmarillion, Annals of Beleriand"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Mereth_Aderthad",
+    "https://tolkiengateway.net/wiki/Dagor_Aglareb"
+   ]
+  }
  },
  {
   "id": "lore:time-a-05",
@@ -201,7 +228,7 @@
    "Siege of Angband"
   ],
   "blurb": "The long peace of the Siege of Angband, the coming of the Edain, and the years before the Battle of Sudden Flame.",
-  "book": "For about three centuries the Siege of Angband held Melkor's armies in the north. The Noldor prospered, and Men arrived in Beleriand.\n\nEarly in this period: Turgon builds Gondolin in the hidden valley of Tumladen and withdraws behind its walls.\nEarly in this period: the Elves of Beleriand live in peace behind the Siege, and their realms grow rich.\nEarly in this period: Thingol and Melian dwell in Menegroth, and Doriath is closed to strangers by the Girdle.\nEarly in this period: Fingolfin rules his people from Hithlum, and Fingon holds the north-west.\nAbout F.A. 260: Glaurung, the first of the dragons, comes out of Angband, but the Noldor drive him back.\nAbout F.A. 260: Fingon and the Noldor drive the fire-drake back, and the Siege still holds.\nAbout F.A. 310: Bëor and his people, the first Men to cross the Blue Mountains, enter Beleriand and meet Finrod.\nAbout F.A. 310: Bëor becomes a loyal man of Finrod, and his people later hold lands in Dorthonion and Ladros.\nLater: the Haladin come into Beleriand under Haldad. After his death his daughter Haleth leads them, and they settle in the forest of Brethil.\nLater: the people of Marach cross the Blue Mountains, and many of them settle in Estolad.\nLater: Hador Lórindol is given the lordship of Dor-lómin by Fingolfin.\nLater: the Edain become friends of the Noldor, and many of them serve the lords of the Elves.\nLate in this period: Melkor prepares a great attack and breeds new creatures in the deep of Angband.\nF.A. 455: the Siege ends in the Dagor Bragollach, the Battle of Sudden Flame.",
+  "book": "For nearly four centuries the Siege of Angband held Melkor's armies in the north. The Noldor prospered, and Men arrived in Beleriand.\n\nEarly in this period: Turgon builds Gondolin in the hidden valley of Tumladen and withdraws behind its walls.\nEarly in this period: the Elves of Beleriand live in peace behind the Siege, and their realms grow rich.\nEarly in this period: Thingol and Melian dwell in Menegroth, and Doriath is closed to strangers by the Girdle.\nEarly in this period: Fingolfin rules his people from Hithlum, and Fingon holds the north-west.\nAbout F.A. 260: Glaurung, the first of the dragons, comes out of Angband, but the Noldor drive him back.\nAbout F.A. 260: Fingon and the Noldor drive the fire-drake back, and the Siege still holds.\nAbout F.A. 310: Bëor and his people, the first Men to cross the Blue Mountains, enter Beleriand and meet Finrod.\nAbout F.A. 310: Bëor becomes a loyal man of Finrod, and his people later hold lands in Dorthonion and Ladros.\nLater: the Haladin come into Beleriand under Haldad. After his death his daughter Haleth leads them, and they settle in the forest of Brethil.\nLater: the people of Marach cross the Blue Mountains, and many of them settle in Estolad.\nLater: Hador Lórindol is given the lordship of Dor-lómin by Fingolfin.\nLater: the Edain become friends of the Noldor, and many of them serve the lords of the Elves.\nLate in this period: Melkor prepares a great attack and breeds new creatures in the deep of Angband.\nF.A. 455: the Siege ends in the Dagor Bragollach, the Battle of Sudden Flame.",
   "film": "",
   "series": "",
   "facts": {
@@ -255,7 +282,14 @@
    "The Silmarillion, Quenta Silmarillion, chapters 15 to 17",
    "The Silmarillion, Annals of Beleriand"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Siege_of_Angband",
+    "https://tolkiengateway.net/wiki/Timeline/First_Age"
+   ]
+  }
  },
  {
   "id": "lore:time-a-06",
@@ -321,7 +355,14 @@
    "The Silmarillion, Quenta Silmarillion, chapters 18 to 20",
    "The Silmarillion, Annals of Beleriand"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Dagor_Bragollach",
+    "https://tolkiengateway.net/wiki/Timeline/First_Age"
+   ]
+  }
  },
  {
   "id": "lore:time-a-07",
@@ -390,7 +431,14 @@
    "The Children of Húrin",
    "Unfinished Tales, Narn i Hîn Húrin"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Timeline/First_Age",
+    "https://tolkiengateway.net/wiki/Of_Túrin_Turambar"
+   ]
+  }
  },
  {
   "id": "lore:time-a-08",
@@ -456,7 +504,14 @@
   "sources": [
    "The Silmarillion, Quenta Silmarillion, chapters 22 to 24"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Timeline/First_Age",
+    "https://tolkiengateway.net/wiki/War_of_Wrath"
+   ]
+  }
  },
  {
   "id": "lore:time-a-09",
@@ -507,7 +562,13 @@
    "The Silmarillion, Of the Rings of Power and the Third Age",
    "Unfinished Tales, Part Two, The Line of Elros"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Timeline/Second_Age"
+   ]
+  }
  },
  {
   "id": "lore:time-a-10",
@@ -606,7 +667,13 @@
    "The Silmarillion, Akallabêth",
    "Unfinished Tales, Part Two, The Line of Elros"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Timeline/Second_Age"
+   ]
+  }
  },
  {
   "id": "lore:time-a-12",
@@ -644,7 +711,13 @@
    "The Silmarillion, Akallabêth",
    "The Lord of the Rings, Appendix B"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Timeline/Second_Age"
+   ]
+  }
  },
  {
   "id": "lore:time-a-13",

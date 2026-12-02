@@ -59,7 +59,13 @@
    "The Return of the King, Appendix B, The Tale of Years",
    "The Return of the King, Appendix A, I"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Timeline/Third_Age"
+   ]
+  }
  },
  {
   "id": "lore:time-b-02-ta-1000-1636",
@@ -119,7 +125,13 @@
    "The Return of the King, Appendix B, The Tale of Years",
    "The Return of the King, Appendix A, I and III"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Timeline/Third_Age"
+   ]
+  }
  },
  {
   "id": "lore:time-b-03-ta-1636-2050",
@@ -181,7 +193,13 @@
    "The Return of the King, Appendix B, The Tale of Years",
    "The Return of the King, Appendix A, I"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Timeline/Third_Age"
+   ]
+  }
  },
  {
   "id": "lore:time-b-04-ta-2050-2510",
@@ -244,7 +262,13 @@
    "The Return of the King, Appendix B, The Tale of Years",
    "The Return of the King, Appendix A, I"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Timeline/Third_Age"
+   ]
+  }
  },
  {
   "id": "lore:time-b-05-ta-2510-2799",
@@ -318,7 +342,13 @@
    "The Return of the King, Appendix B, The Tale of Years",
    "The Return of the King, Appendix A, II and III"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Timeline/Third_Age"
+   ]
+  }
  },
  {
   "id": "lore:time-b-06-ta-2800-2940",
@@ -382,7 +412,13 @@
    "The Return of the King, Appendix A, I and III",
    "The Hobbit, chapter 1"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Timeline/Third_Age"
+   ]
+  }
  },
  {
   "id": "lore:time-b-07-ta-2941-2942",
@@ -457,7 +493,14 @@
    "The Return of the King, Appendix B, The Tale of Years",
    "Unfinished Tales, Part Three, The Quest of Erebor"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Attack_on_Dol_Guldur",
+    "https://tolkiengateway.net/wiki/Timeline/Third_Age"
+   ]
+  }
  },
  {
   "id": "lore:time-b-08-ta-2942-3017",
@@ -522,7 +565,13 @@
    "The Return of the King, Appendix A, I",
    "The Fellowship of the Ring, Book I, chapters 1 and 2"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Timeline/Third_Age"
+   ]
+  }
  },
  {
   "id": "lore:time-b-09-3018",
@@ -531,7 +580,7 @@
   "kind": "Dated list of events",
   "aka": [],
   "blurb": "Dated events from Gandalf's return to the Shire to the departure of the Fellowship.",
-  "book": "In 3018 Gandalf learned the truth about the Ring, the Nazgûl came north, and Frodo set out from the Shire to Rivendell, where the Fellowship was formed.\n\n12 April 3018: Gandalf reaches Hobbiton and tells Frodo the history of the Ring at Bag End.\n20 June 3018: Sauron attacks Osgiliath. About the same time Thranduil is attacked, and Gollum escapes.\n4 July 3018: Boromir sets out from Minas Tirith on a long road to Rivendell.\n10 July 3018: Saruman takes Gandalf prisoner and holds him on the pinnacle of Orthanc.\n18 September 3018: The Eagle Gwaihir carries Gandalf away from Orthanc in the early hours.\n22 September 3018: Frodo turns fifty at Bag End. That evening the Black Riders reach Sarn Ford.\n23 September 3018: Four Riders enter the Shire before dawn. That night Frodo leaves Bag End with Sam and Pippin.\n26 to 28 September 3018: The hobbits pass the Old Forest and the Barrow-downs, and Tom Bombadil helps them twice.\n29 September 3018: They reach Bree, where Aragorn meets them and offers to guide them.\n6 October 3018: The Nazgûl attack Frodo on Weathertop, and the Witch-king wounds him with a Morgul-knife.\n18 October 3018: Glorfindel finds the travellers on the Great East Road at dusk. Gandalf reaches Rivendell.\n20 October 3018: Frodo crosses the Ford of Bruinen, and the flood sweeps away the Nazgûl.\n24 October 3018: Frodo wakes in Rivendell and meets Gandalf.\n25 October 3018: Boromir, who arrived that morning, joins the Council of Elrond. Frodo offers to take the Ring, and the Council accepts him as Ring-bearer.\n25 December 3018: The Nine Walkers of the Fellowship leave Rivendell at dusk.",
+  "book": "In 3018 Gandalf learned the truth about the Ring, the Nazgûl came north, and Frodo set out from the Shire to Rivendell, where the Fellowship was formed.\n\n12 April 3018: Gandalf reaches Hobbiton and tells Frodo the history of the Ring at Bag End.\n20 June 3018: Sauron attacks Osgiliath. About the same time Thranduil is attacked, and Gollum escapes.\n4 July 3018: Boromir sets out from Minas Tirith on a long road to Rivendell.\n10 July 3018: Saruman takes Gandalf prisoner and holds him on the pinnacle of Orthanc.\n18 September 3018: The Eagle Gwaihir carries Gandalf away from Orthanc in the early hours.\n22 September 3018: Frodo turns fifty at Bag End. That evening the Black Riders reach Sarn Ford.\n23 September 3018: Four Riders enter the Shire before dawn. That night Frodo leaves Bag End with Sam and Pippin.\n26 to 28 September 3018: The hobbits pass the Old Forest and the Barrow-downs, and Tom Bombadil helps them twice.\n29 September 3018: They reach Bree, where Aragorn meets them and offers to guide them.\n6 October 3018: The Nazgûl attack Frodo on Weathertop, and the Witch-king wounds him with a Morgul-knife.\n18 October 3018: Glorfindel finds the travellers on the Great East Road at dusk. Gandalf reaches Rivendell.\n20 October 3018: Frodo crosses the Ford of Bruinen, and the flood sweeps away the Nazgûl.\n24 October 3018: Frodo wakes in Rivendell and meets Gandalf.\n25 October 3018: Boromir, who arrived the night before, joins the Council of Elrond. Frodo offers to take the Ring, and the Council accepts him as Ring-bearer.\n25 December 3018: The Nine Walkers of the Fellowship leave Rivendell at dusk.",
   "film": "",
   "series": "",
   "facts": {
@@ -586,7 +635,13 @@
    "The Fellowship of the Ring, Book I and Book II, chapters 1 to 3",
    "The Return of the King, Appendix B, The Tale of Years"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://valarguild.org/tolkien/encyc/events/timeline/Great_Years.htm"
+   ]
+  }
  },
  {
   "id": "lore:time-b-10-jan-feb-3019",
@@ -649,7 +704,13 @@
    "The Fellowship of the Ring, Book II, chapters 3 to 10",
    "The Return of the King, Appendix B, The Tale of Years"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://valarguild.org/tolkien/encyc/events/timeline/Great_Years.htm"
+   ]
+  }
  },
  {
   "id": "lore:time-b-11-1-15-mar-3019",
@@ -719,7 +780,13 @@
    "The Return of the King, Book V, chapters 1 to 3",
    "The Return of the King, Appendix B, The Tale of Years"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://valarguild.org/tolkien/encyc/events/timeline/Great_Years.htm"
+   ]
+  }
  },
  {
   "id": "lore:time-b-12-15-25-mar-3019",
@@ -789,7 +856,13 @@
    "The Return of the King, Book VI, chapters 1 to 3",
    "The Return of the King, Appendix B, The Tale of Years"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://valarguild.org/tolkien/encyc/events/timeline/Great_Years.htm"
+   ]
+  }
  },
  {
   "id": "lore:time-b-13-25-mar-end-3019",
@@ -859,7 +932,13 @@
    "The Return of the King, Book VI, chapters 3 to 9",
    "The Return of the King, Appendix B, The Tale of Years"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://valarguild.org/tolkien/encyc/events/timeline/Great_Years.htm"
+   ]
+  }
  },
  {
   "id": "lore:time-b-14-3020-3021",
@@ -917,7 +996,14 @@
    "The Return of the King, Book VI, chapter 9",
    "The Return of the King, Appendix B, The Tale of Years"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://www.tolkiengateway.net/wiki/Timeline_of_Frodo_Baggins",
+    "https://tolkiengateway.net/wiki/Third_Age_3021"
+   ]
+  }
  },
  {
   "id": "lore:time-b-15-fourth-age",
@@ -980,6 +1066,12 @@
    "The Return of the King, Appendix B, Later Events concerning the Members of the Fellowship",
    "The Return of the King, Appendix A, I and VI"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://valarguild.org/tolkien/encyc/events/timeline/Fourth_Age.htm"
+   ]
+  }
  }
 ]

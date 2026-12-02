@@ -4,13 +4,13 @@
   "title": "Tarlang's Neck",
   "kind": "Mountain ridge pass",
   "tier": 3,
-  "blurb": "A high ridge of the White Mountains running out to Dol Tarlang in Gondor.",
-  "book": "Tarlang's Neck is a ridge in the White Mountains. It links the heights of Dol Tarlang with the main range. It lies between the Blackroot Vale and the lands of Lamedon in Gondor. Travellers on the road to Erech pass close to it.",
+  "blurb": "A pass over a southern spur of the White Mountains, near Dol Tarlang in Gondor.",
+  "book": "Tarlang's Neck is a pass over a southern spur of the White Mountains, near Dol Tarlang. It lies between the Blackroot Vale and the lands of Lamedon in Gondor. In T.A. 3019 Aragorn and the Grey Company crossed it with the Army of the Dead.",
   "film": "",
   "series": "",
   "facts": {
    "Realm": "Gondor",
-   "Type": "Mountain ridge"
+   "Type": "Mountain pass"
   },
   "related": [
    "MT011",
@@ -20,7 +20,13 @@
   "sources": [
    "The Return of the King, Book V"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Tarlang%27s_Neck"
+   ]
+  }
  },
  {
   "id": "VA021",
@@ -47,7 +53,13 @@
    "The Lord of the Rings, Book VI",
    "The Silmarillion"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Ud%C3%BBn_(valley)"
+   ]
+  }
  },
  {
   "id": "VA026",
@@ -71,7 +83,13 @@
    "The Hobbit",
    "The Lord of the Rings, Appendix A"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Withered_Heath"
+   ]
+  }
  },
  {
   "id": "VA031",
@@ -123,7 +141,13 @@
   "sources": [
    "The Lord of the Rings, Book VI"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Carach_Angren"
+   ]
+  }
  },
  {
   "id": "VA034",
@@ -173,7 +197,13 @@
   "sources": [
    "The Fellowship of the Ring, Book II"
   ],
-  "confidence": "low"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/North_Stair"
+   ]
+  }
  },
  {
   "id": "VA036",
@@ -197,7 +227,13 @@
   "sources": [
    "The Hobbit"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/High_Pass"
+   ]
+  }
  },
  {
   "id": "VA035",
@@ -220,7 +256,13 @@
   "sources": [
    "The Fellowship of the Ring, Book II"
   ],
-  "confidence": "low"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Dimrill_Stair"
+   ]
+  }
  },
  {
   "id": "VA028",
@@ -243,7 +285,13 @@
   "sources": [
    "Unfinished Tales"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Andrath"
+   ]
+  }
  },
  {
   "id": "VA018",
@@ -267,7 +315,13 @@
   "sources": [
    "The Return of the King, Book V"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Stonewain_Valley"
+   ]
+  }
  },
  {
   "id": "VA017",
@@ -290,7 +344,13 @@
   "sources": [
    "The Return of the King, Book V"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Ringl%C3%B3_Vale"
+   ]
+  }
  },
  {
   "id": "VA014",
@@ -348,13 +408,13 @@
   "title": "Tumladen",
   "kind": "Valley of Gondor",
   "tier": 3,
-  "blurb": "A green valley in Gondor, west of Minas Tirith.",
-  "book": "Tumladen is a valley of Gondor named only briefly in The Return of the King. Its name means smooth valley. The same name belongs to the hidden plain of Gondolin in the First Age.",
+  "blurb": "A valley in southern Gondor, in the east of Lebennin, named in The Return of the King.",
+  "book": "Tumladen is a valley in southern Gondor, in eastern Lebennin between the rivers Celos and Sirith. The Return of the King names it briefly as a refuge for people sent away from Minas Tirith. Its name means smooth valley. The same name belongs to the hidden valley of Gondolin in the First Age.",
   "film": "",
   "series": "",
   "facts": {
    "Realm": "Gondor",
-   "Meaning": "Valley of smoothness"
+   "Meaning": "Smooth valley"
   },
   "related": [
    "TO065",
@@ -363,7 +423,14 @@
   "sources": [
    "The Return of the King, Book V"
   ],
-  "confidence": "low"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Tumladen_(Gondor)",
+    "https://tolkiengateway.net/wiki/Tumladen"
+   ]
+  }
  },
  {
   "id": "VA011",
@@ -386,7 +453,13 @@
   "sources": [
    "The Return of the King, Book V"
   ],
-  "confidence": "low"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Imloth_Melui"
+   ]
+  }
  },
  {
   "id": "VA008",
@@ -419,8 +492,8 @@
   "title": "Entwash Vale",
   "kind": "Valley of Rohan",
   "tier": 3,
-  "blurb": "The wide grassy valley of the Entwash river in eastern Rohan.",
-  "book": "Entwash Vale is the grassy valley of the river Entwash in eastern Rohan. Horse herds graze there. Tolkien gives few other details about it.",
+  "blurb": "The wide green and fenny valley of the lower Entwash river in Rohan.",
+  "book": "Entwash Vale is the green and fenny valley of the lower river Entwash in Rohan. Horse herds graze there. Tolkien gives few other details about it.",
   "film": "",
   "series": "",
   "facts": {
@@ -435,7 +508,13 @@
   "sources": [
    "The Two Towers, Book III"
   ],
-  "confidence": "low"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Entwash_Vale"
+   ]
+  }
  },
  {
   "id": "VA005",
@@ -459,7 +538,13 @@
   "sources": [
    "The Return of the King, Book V"
   ],
-  "confidence": "low"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Dwimorberg"
+   ]
+  }
  },
  {
   "id": "VA004",
@@ -536,7 +621,13 @@
   "sources": [
    "The Return of the King, Book V"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Blackroot_Vale"
+   ]
+  }
  },
  {
   "id": "VA025",
@@ -560,7 +651,13 @@
   "sources": [
    "The Fellowship of the Ring, Book I"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Water-valley"
+   ]
+  }
  },
  {
   "id": "VA040",

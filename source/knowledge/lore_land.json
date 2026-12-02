@@ -125,7 +125,13 @@
   "sources": [
    "The Silmarillion, Quenta Silmarillion, chapters 3 and 6 to 9"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Tirion"
+   ]
+  }
  },
  {
   "id": "lore:land-alqualonde",
@@ -942,6 +948,12 @@
    "The Silmarillion, Quenta Silmarillion, chapters 21 and 24; Of the Rings of Power",
    "The Lord of the Rings, general map"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Himling"
+   ]
+  }
  }
 ]

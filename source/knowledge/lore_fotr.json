@@ -81,7 +81,13 @@
   "sources": [
    "The Fellowship of the Ring, Prologue"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://encyclopedia-of-arda.com/p/pipeweed.php"
+   ]
+  }
  },
  {
   "id": "lore:fotr-1-01",
@@ -172,7 +178,13 @@
   "sources": [
    "The Fellowship of the Ring, Book I, chapter 2"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/The_Shadow_of_the_Past"
+   ]
+  }
  },
  {
   "id": "lore:fotr-1-03",
@@ -217,7 +229,13 @@
   "sources": [
    "The Fellowship of the Ring, Book I, chapter 3"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Three_is_Company"
+   ]
+  }
  },
  {
   "id": "lore:fotr-1-04",
@@ -260,7 +278,13 @@
   "sources": [
    "The Fellowship of the Ring, Book I, chapter 4"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/A_Short_Cut_to_Mushrooms"
+   ]
+  }
  },
  {
   "id": "lore:fotr-1-05",
@@ -269,7 +293,7 @@
   "kind": "Book I, chapter 5",
   "aka": [],
   "blurb": "At Crickhollow, Frodo learns that his friends know his secret and mean to go with him.",
-  "book": "Merry takes Frodo and his companions to the house in Crickhollow, in Buckland. Frodo has bought the house and planned to live there as part of his story. Fredegar Bolger, called Fatty, is already there.\n\nAfter baths and supper that night they talk, and Frodo plans to tell his friends part of the truth. He prepares to say farewell and leave alone. Then Merry stops him. He says that the friends know much more than Frodo thinks.\n\nMerry, Pippin, Sam and Fredegar have been watching Frodo for a long time. They have listened, followed Gandalf's hints, and guessed that Frodo has a dangerous secret. They know about the Ring, and they know that Frodo must go. They tell him that they will not leave him to face the road alone.\n\nFrodo is moved. He accepts that they are loyal friends. Merry and Pippin will go with him, as will Sam. Fatty Bolger agrees to stay at Crickhollow and keep up the pretence that Frodo still lives there.\n\nThe party plans to leave the next morning, going through the Old Forest, which the Black Riders may not expect.",
+  "book": "Frodo, Sam and Pippin come to the house in Crickhollow, in Buckland. Merry has gone ahead to prepare it. Frodo has bought the house and planned to live there as part of his story. Fredegar Bolger, called Fatty, is already there.\n\nAfter baths and supper that night they talk, and Frodo plans to tell his friends part of the truth. He prepares to say farewell and leave alone. Then Merry stops him. He says that the friends know much more than Frodo thinks.\n\nMerry, Pippin, Sam and Fredegar have pieced the matter together over a long time. Much of their news comes from Sam, who overheard Frodo and Gandalf talking. Merry once saw Bilbo vanish with the Ring. They know about the Ring, and they know that Frodo must go. They tell him that they will not leave him to face the road alone.\n\nFrodo is moved. He accepts that they are loyal friends. Merry and Pippin will go with him, as will Sam. Fatty Bolger agrees to stay at Crickhollow and keep up the pretence that Frodo still lives there.\n\nThe party plans to leave the next morning, going through the Old Forest, which the Black Riders may not expect.",
   "film": "The film omits Crickhollow and Fatty Bolger. Merry and Pippin join the journey by chance, rather than through a plan to confront Frodo.",
   "series": "",
   "facts": {
@@ -298,7 +322,13 @@
   "sources": [
    "The Fellowship of the Ring, Book I, chapter 5"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/A_Conspiracy_Unmasked"
+   ]
+  }
  },
  {
   "id": "lore:fotr-1-06",
@@ -341,7 +371,13 @@
   "sources": [
    "The Fellowship of the Ring, Book I, chapter 6"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://reactormag.com/lotr-re-read-fellowship-i6-the-old-forest/"
+   ]
+  }
  },
  {
   "id": "lore:fotr-1-07",
@@ -381,7 +417,13 @@
   "sources": [
    "The Fellowship of the Ring, Book I, chapter 7"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/In_the_House_of_Tom_Bombadil"
+   ]
+  }
  },
  {
   "id": "lore:fotr-1-08",
@@ -419,7 +461,13 @@
   "sources": [
    "The Fellowship of the Ring, Book I, chapter 8"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Fog_on_the_Barrow-downs"
+   ]
+  }
  },
  {
   "id": "lore:fotr-1-09",
@@ -465,7 +513,13 @@
   "sources": [
    "The Fellowship of the Ring, Book I, chapter 9"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/At_the_Sign_of_the_Prancing_Pony"
+   ]
+  }
  },
  {
   "id": "lore:fotr-1-10",
@@ -506,7 +560,13 @@
   "sources": [
    "The Fellowship of the Ring, Book I, chapter 10"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Strider_(chapter)"
+   ]
+  }
  },
  {
   "id": "lore:fotr-1-11",
@@ -515,7 +575,7 @@
   "kind": "Book I, chapter 11",
   "aka": [],
   "blurb": "Riders raid Crickhollow and the inn, Strider leads the hobbits to Weathertop, and Frodo is stabbed by the Witch-king.",
-  "book": "That night the Black Riders come to Crickhollow. Fatty Bolger flees and raises the alarm in Buckland, and the Riders ride away. In Bree, the hobbits' empty rooms at the inn are broken into, and the bolsters in the beds are slashed. In the morning all the horses and ponies are gone. The hobbits buy a poor pony from Bill Ferny at a high price. Sam names him Bill.\n\nStrider leads the hobbits off the road, through the Chetwood and the Midgewater Marshes, to Weathertop. On the summit they find signs of burning and a stone with marks. Strider reads them as a message that Gandalf was there on 3 October. From the hilltop they see Riders on the road.\n\nThey camp in a dell on the west side of the hill. Strider tells the tale of Beren and Lúthien. At night five Riders creep toward the dell. Frodo is overcome and puts on the Ring. He sees them as tall figures with pale, cruel faces. Their tall leader wears a crown. Frodo calls on Elbereth and strikes at the leader's foot. The leader stabs him in the left shoulder with a knife.\n\nStrider leaps out with flaming brands, and the Riders withdraw. The blade of the knife melts away. Frodo's arm grows cold and numb. Strider finds athelas nearby and bathes the wound, which eases the pain.",
+  "book": "That night the Black Riders come to Crickhollow. Fatty Bolger flees and raises the alarm in Buckland, and the Riders ride away. In Bree, the hobbits' empty rooms at the inn are broken into, and the bolsters in the beds are slashed. In the morning all the horses and ponies are gone. The hobbits buy a poor pony from Bill Ferny at a high price. Sam names him Bill.\n\nStrider leads the hobbits off the road, through the Chetwood and the Midgewater Marshes, to Weathertop. On the summit they find signs of burning and a stone with marks. Strider reads them as a message that Gandalf was there on 3 October. From the hilltop they see Riders on the road.\n\nThey camp in a dell on the west side of the hill. Strider tells the tale of Beren and Lúthien. At night five Riders creep toward the dell. Frodo is overcome and puts on the Ring. He sees them as tall figures with pale, cruel faces. Their tall leader wears a crown. Frodo calls on Elbereth and strikes at the leader's foot. The leader stabs him in the left shoulder with a knife.\n\nAs Frodo swoons, he sees Strider leap out of the dark with a flaming brand in each hand. With a last effort Frodo slips the Ring from his finger.",
   "film": "The film places the fight on the top of Weathertop, with all five Riders. Aragorn drives them off with fire and a sword, and Frodo is stabbed and weakened. Aragorn then takes Frodo on toward Rivendell, where Arwen helps.",
   "series": "",
   "facts": {
@@ -563,7 +623,14 @@
   "sources": [
    "The Fellowship of the Ring, Book I, chapter 11"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/A_Knife_in_the_Dark",
+    "https://tolkiengateway.net/wiki/Flight_to_the_Ford"
+   ]
+  }
  },
  {
   "id": "lore:fotr-1-12",
@@ -612,7 +679,13 @@
   "sources": [
    "The Fellowship of the Ring, Book I, chapter 12"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Flight_to_the_Ford"
+   ]
+  }
  },
  {
   "id": "lore:fotr-2-01",
@@ -653,7 +726,13 @@
   "sources": [
    "The Fellowship of the Ring, Book II, chapter 1"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Many_Meetings"
+   ]
+  }
  },
  {
   "id": "lore:fotr-2-02",
@@ -691,7 +770,13 @@
   "sources": [
    "The Fellowship of the Ring, Book II, chapter 2"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/The_Council_of_Elrond"
+   ]
+  }
  },
  {
   "id": "lore:fotr-2-03",
@@ -701,7 +786,7 @@
   "aka": [],
   "blurb": "The Fellowship of nine is chosen, leaves Rivendell, and is driven back from the pass of Caradhras by snow.",
   "book": "After the Council, Elrond sends scouts out for two months to learn what the Riders are doing. Elrond then names the Company of the Ring. Frodo and Sam go with Gandalf, Aragorn, Legolas, Gimli and Boromir. Merry and Pippin beg to go, and Gandalf supports them, so the Company is nine. Bilbo gives Frodo his sword Sting and his coat of mithril rings.\n\nOn 25 December, T.A. 3018, the Company leaves Rivendell. They go south and reach Hollin. There flocks of crebain, crows from Dunland and Fangorn, pass over them, and Aragorn fears they are spies. The Company travels on by night, and a shadow passes across the stars.\n\nThey try the pass of the Redhorn Gate under Caradhras, as planned. A great storm of snow and wind blocks the way. The mountain itself seems to rise against them. Gandalf lights a fire to save them from the cold.\n\nIn the morning the snow is too deep. Boromir and Aragorn force a path back down through the drifts and carry the hobbits. The Company retreats from the mountain, weary and defeated.",
-  "film": "The film shows the storm on Caradhras, with Saruman casting a spell from Orthanc to raise it. The Company then chooses the road through Moria on the mountainside.",
+  "film": "The film shows the storm on Caradhras, with Saruman casting a spell from Orthanc to raise it. The Company then chooses the road under the mountain, through Moria.",
   "series": "",
   "facts": {
    "Date": "25 December T.A. 3018 to 12 January T.A. 3019"
@@ -743,7 +828,13 @@
   "sources": [
    "The Fellowship of the Ring, Book II, chapter 3"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/The_Ring_Goes_South"
+   ]
+  }
  },
  {
   "id": "lore:fotr-2-04",
@@ -794,7 +885,13 @@
   "sources": [
    "The Fellowship of the Ring, Book II, chapter 4"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/A_Journey_in_the_Dark"
+   ]
+  }
  },
  {
   "id": "lore:fotr-2-05",
@@ -954,7 +1051,13 @@
   "sources": [
    "The Fellowship of the Ring, Book II, chapter 7"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/The_Mirror_of_Galadriel"
+   ]
+  }
  },
  {
   "id": "lore:fotr-2-08",
@@ -1058,7 +1161,13 @@
   "sources": [
    "The Fellowship of the Ring, Book II, chapter 9"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/The_Great_River"
+   ]
+  }
  },
  {
   "id": "lore:fotr-2-10",

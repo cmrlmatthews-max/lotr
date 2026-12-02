@@ -180,7 +180,13 @@
    "The Two Towers, Book III, chapter 7",
    "The Silmarillion, chapter 10"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Khuzdul"
+   ]
+  }
  },
  {
   "id": "lore:idea-b-westron",
@@ -267,7 +273,13 @@
    "The Lord of the Rings, Appendix F",
    "The Two Towers, Book III, chapter 3"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Black_Speech"
+   ]
+  }
  },
  {
   "id": "lore:idea-b-rohirric-and-men-tongues",
@@ -312,7 +324,13 @@
    "The Lord of the Rings, Appendix A (The House of Eorl)",
    "The Return of the King, Book V, chapter 5"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Rohirric"
+   ]
+  }
  },
  {
   "id": "lore:idea-b-tengwar",
@@ -403,7 +421,13 @@
    "The Hobbit, chapter 3",
    "The Fellowship of the Ring, Book II, chapters 4 and 5"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Cirth"
+   ]
+  }
  },
  {
   "id": "lore:idea-b-shire-reckoning",
@@ -447,7 +471,13 @@
    "The Lord of the Rings, Appendix D",
    "The Lord of the Rings, Prologue, 'Concerning Hobbits'"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Shire_Reckoning"
+   ]
+  }
  },
  {
   "id": "lore:idea-b-calendars-elves-kings-stewards",
@@ -490,7 +520,13 @@
   "sources": [
    "The Lord of the Rings, Appendix D"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Kings%27_Reckoning"
+   ]
+  }
  },
  {
   "id": "lore:idea-b-hobbit-customs",
@@ -503,7 +539,7 @@
   ],
   "blurb": "Hobbits love gifts, good food and comfort. Their customs include birthday presents, mathoms, round homes and many meals.",
   "book": "Hobbits give presents on their own birthdays. The host hands them out to the guests. Bilbo's eleventy-first birthday party was famous for its gifts.\n\nA mathom is an object that has no clear use but that nobody wishes to throw away. Hobbits pass them on as gifts. The Mathom-house at Michel Delving held many that were never given away.\n\nHobbits like homes with round doors and windows, all on one floor, dug into banks and hillsides. Such a home is called a smial. Bag End in Hobbiton and the Great Smials of Tuckborough are examples. By the time of the story many Hobbits lived in ordinary houses.\n\nMeals matter greatly. The Prologue says Hobbits like six meals a day when they can get them.\n\nHobbits also keep long family records. They are fond of pipe-weed, beer and tales of their forebears. Most prefer not to go far from home.\n\nThey laugh easily, they go barefoot, and most of them distrust adventures.",
-  "film": "In the 2001 film Pippin asks about second breakfast, and Merry adds elevenses, luncheon, afternoon tea, dinner and supper.",
+  "film": "In the 2001 film Pippin asks about second breakfast, and Merry says that Strider does not know about it. Pippin then lists elevenses, luncheon, afternoon tea, dinner and supper.",
   "series": "",
   "facts": {
    "Birthday": "The host gives presents",
@@ -543,7 +579,13 @@
    "The Fellowship of the Ring, Book I, chapters 1 and 2",
    "The Hobbit, chapter 1"
   ],
-  "confidence": "medium"
+  "confidence": "high",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Second_breakfast"
+   ]
+  }
  },
  {
   "id": "lore:idea-b-government-of-the-shire",
@@ -597,7 +639,13 @@
    "The Lord of the Rings, Prologue, 'Of the Ordering of the Shire'",
    "The Return of the King, Book VI, chapter 8"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Thain"
+   ]
+  }
  },
  {
   "id": "lore:idea-b-three-kinds-of-hobbits",
@@ -647,7 +695,13 @@
    "The Lord of the Rings, Appendix B (The Third Age)",
    "The Fellowship of the Ring, Book I, chapter 2"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Hobbits"
+   ]
+  }
  },
  {
   "id": "lore:idea-b-dunedain-descent-and-rangers",
@@ -702,7 +756,13 @@
    "The Lord of the Rings, Appendix A",
    "The Two Towers, Book IV, chapters 4 to 6"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Black_N%C3%BAmen%C3%B3reans"
+   ]
+  }
  },
  {
   "id": "lore:idea-b-government-of-gondor",
@@ -762,7 +822,13 @@
    "The Lord of the Rings, Appendix A (Gondor and the Heirs of Anárion)",
    "The Return of the King, Book V, chapters 1 and 4"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Standard_of_Elendil"
+   ]
+  }
  },
  {
   "id": "lore:idea-b-rohan-customs-army",
@@ -825,7 +891,13 @@
    "The Two Towers, Book III, chapters 2 and 6",
    "The Return of the King, Book V, chapters 5 and 6; Book VI, chapter 6"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Mearas"
+   ]
+  }
  },
  {
   "id": "lore:idea-b-dwarves-houses-names-durins-day",
@@ -877,7 +949,14 @@
    "The Hobbit, chapters 3, 11 and 18",
    "The Silmarillion, chapter 2"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Dwarf",
+    "https://tolkiengateway.net/wiki/Firebeards"
+   ]
+  }
  },
  {
   "id": "lore:idea-b-faithful-kings-men-black-numenoreans",
@@ -917,7 +996,14 @@
    "The Lord of the Rings, Appendix A",
    "The Return of the King, Book V, chapter 10"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Faithful",
+    "https://tolkiengateway.net/wiki/Black_N%C3%BAmen%C3%B3reans"
+   ]
+  }
  },
  {
   "id": "lore:idea-b-wainriders-balchoth-variags",
@@ -973,7 +1059,13 @@
    "The Lord of the Rings, Appendix A (Gondor and the Heirs of Anárion)",
    "The Return of the King, Book V, chapters 4 and 6"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Third_Age"
+   ]
+  }
  },
  {
   "id": "lore:idea-b-haradrim-and-mumakil",
@@ -1022,7 +1114,13 @@
    "The Two Towers, Book IV, chapters 3 and 4",
    "The Return of the King, Book V, chapters 4 and 6"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Third_Age"
+   ]
+  }
  },
  {
   "id": "lore:idea-b-corsairs-of-umbar",
@@ -1066,7 +1164,13 @@
    "The Lord of the Rings, Appendix A (Gondor and the Heirs of Anárion)",
    "The Return of the King, Book V, chapters 1 and 9"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Third_Age"
+   ]
+  }
  },
  {
   "id": "lore:idea-b-northmen-and-eotheod",
@@ -1117,7 +1221,13 @@
    "The Lord of the Rings, Appendix A (Gondor and the Heirs of Anárion; The House of Eorl)",
    "Unfinished Tales, 'Cirion and Eorl'"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Third_Age"
+   ]
+  }
  },
  {
   "id": "lore:idea-b-the-wise",
@@ -1172,7 +1282,13 @@
    "The Fellowship of the Ring, Book II, chapter 2",
    "Unfinished Tales, 'The Istari'"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Third_Age"
+   ]
+  }
  },
  {
   "id": "lore:idea-b-emblems-and-banners",
@@ -1238,7 +1354,13 @@
    "The Two Towers, Book III, chapters 1 to 3",
    "The Two Towers, Book IV, chapter 8"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Standard_of_Elendil"
+   ]
+  }
  },
  {
   "id": "lore:idea-b-songs-and-verse",
@@ -1295,7 +1417,13 @@
    "The Two Towers, Book III, chapter 6; Book IV, chapter 3",
    "The Return of the King, Book VI, chapters 1 and 6"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Old_Winyards"
+   ]
+  }
  },
  {
   "id": "lore:idea-b-food-and-drink",
@@ -1347,7 +1475,13 @@
    "The Two Towers, Book III, chapters 3 and 4; Book IV, chapter 4",
    "The Return of the King, Book VI, chapter 9"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Old_Winyards"
+   ]
+  }
  },
  {
   "id": "lore:idea-b-riddle-game",
@@ -1390,7 +1524,13 @@
    "The Hobbit, chapter 12",
    "The Fellowship of the Ring, Book I, chapter 2"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Third_Age"
+   ]
+  }
  },
  {
   "id": "lore:idea-b-travel-and-distance",

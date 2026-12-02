@@ -5,7 +5,7 @@
   "kind": "Wood in the Shire",
   "tier": 3,
   "blurb": "A wood in the Shire near Hobbiton, shown on the map of the Shire.",
-  "book": "Bindbole Wood lies in the Westfarthing of the Shire, close to Hobbiton and Bywater. It appears on the map of the Shire and is a place of ordinary hobbit country. The name is spelled Bindbale in some texts.",
+  "book": "Bindbole Wood lies in the south of the Northfarthing of the Shire, just north of Hobbiton and the Hill. It appears on the map of the Shire and is a place of ordinary hobbit country. The name is spelled Bindbale in some texts.",
   "film": "",
   "series": "",
   "facts": {
@@ -20,7 +20,13 @@
   "sources": [
    "The Lord of the Rings, map of the Shire"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Bindbole_Wood"
+   ]
+  }
  },
  {
   "id": "FO005",
@@ -28,7 +34,7 @@
   "kind": "Forest near Bree",
   "tier": 3,
   "blurb": "A wood east of Bree-hill that gives its name to part of Bree-land.",
-  "book": "Chetwood is a forest on the eastern side of Bree-hill, in Bree-land. Bree-men and hobbits live nearby. Its name comes from an old British word for a wood. Travellers on the Great East Road pass its edge before they reach the Midgewater Marshes.",
+  "book": "Chetwood is a forest on the eastern side of Bree-hill, in Bree-land. Bree-men and hobbits live nearby. Its name comes from an old British word for a wood. Strider leads the hobbits through it for three days before they reach the Midgewater Marshes.",
   "film": "",
   "series": "",
   "facts": {
@@ -44,7 +50,13 @@
    "The Fellowship of the Ring, Book I",
    "The Lord of the Rings, Prologue"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Chetwood"
+   ]
+  }
  },
  {
   "id": "FO006",
@@ -114,7 +126,13 @@
   "sources": [
    "The Lord of the Rings, map of Middle-earth"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Eryn_Vorn"
+   ]
+  }
  },
  {
   "id": "FO012",
@@ -149,13 +167,13 @@
   "kind": "Oak wood of Gondor",
   "tier": 3,
   "blurb": "An oak wood on the slopes of Halifirien, on the border of Rohan and Gondor.",
-  "book": "Firienholt, also called Firienwood, grows on the slopes of Halifirien, a hill on the border between Gondor and Rohan. Its oaks surround the Tomb of Elendil. The beacon on Halifirien, one of the warning beacons, is guarded by wardens. Rohirrim call it the Whispering Wood.",
+  "book": "Firienholt, also called Firienwood, grows on the slopes of Halifirien, a hill on the border between Gondor and Rohan. Its oaks grow below the summit, where Isildur made the tomb of Elendil. The beacon on Halifirien, one of the warning beacons, is guarded by wardens. In the Common Speech the wood is called the Whispering Wood.",
   "film": "",
   "series": "",
   "facts": {
    "Realm": "Border of Gondor and Rohan",
    "People": "Beacon-wardens",
-   "Other names": "Firien Wood, Whispering Wood"
+   "Other names": "Firien Wood, Whispering Wood (Common Speech)"
   },
   "related": [
    "GR021",
@@ -165,7 +183,14 @@
    "The Return of the King, Book V",
    "Unfinished Tales"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Halifirien",
+    "https://www.encyclopedia-of-arda.com/f/firienholt.html"
+   ]
+  }
  },
  {
   "id": "FO016",
@@ -173,7 +198,7 @@
   "kind": "Wood in Anórien",
   "tier": 3,
   "blurb": "A small wood in Anórien near the Drúadan Forest, avoided by Men.",
-  "book": "The Grey Wood lies in Anórien, close to the Drúadan Forest and the Stonewain Valley. Like the larger forest, it is avoided by the Men of Gondor and Rohan because the Woses live nearby. In T.A. 3019 the Rohirrim passed this region on their ride to Minas Tirith.",
+  "book": "The Grey Wood lies in Anórien, close to the Drúadan Forest and the Stonewain Valley, between Mount Mindolluin and Amon Dîn. In T.A. 3019 Théoden and the Rohirrim passed through it on their ride to relieve Minas Tirith. The Drúedain showed them the way through the valley.",
   "film": "",
   "series": "",
   "facts": {
@@ -187,7 +212,13 @@
   "sources": [
    "The Return of the King, Book V"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Grey_Wood"
+   ]
+  }
  },
  {
   "id": "FO017",
@@ -273,13 +304,13 @@
   "kind": "Ent-planted grove",
   "tier": 2,
   "blurb": "A grove planted by the Ents around Orthanc after Isengard fell.",
-  "book": "After the fall of Isengard in T.A. 3019, the Ents stayed in Nan Curunír and kept the flooded ring under watch. Over the following years they planted trees around Orthanc, forming the Treegarth, also called the Watchwood. The tower stood at its centre. Treebeard and the Ents guarded it as Aragorn gave Orthanc to them. Saruman was released from imprisonment there in T.A. 3019.",
+  "book": "After the fall of Isengard in T.A. 3019, the Ents stayed in Nan Curunír and kept the flooded ring under watch. Within a few months they planted trees around Orthanc, forming the Treegarth, also called the Watchwood. The tower stood at its centre. Treebeard and the Ents guarded it as Aragorn gave Orthanc to them. Saruman was released from imprisonment there in T.A. 3019.",
   "film": "",
   "series": "",
   "facts": {
    "Realm": "Nan Curunír (Isengard)",
    "People": "Ents, trees",
-   "Founded": "After T.A. 3019",
+   "Founded": "T.A. 3019",
    "Other names": "Watchwood"
   },
   "related": [
@@ -291,7 +322,13 @@
    "The Return of the King, Book VI",
    "The Lord of the Rings, Appendix B"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Treegarth_of_Orthanc"
+   ]
+  }
  },
  {
   "id": "FO033",
@@ -373,8 +410,8 @@
   "title": "Swanfleet",
   "kind": "Marsh in Eriador",
   "tier": 3,
-  "blurb": "A wide marsh in Eriador where the river Glanduin joins the Greyflood, home to swans.",
-  "book": "The Swanfleet is the marshy land in Eriador where the Glanduin meets the Gwathló, near Tharbad. Swans live there. Its Elvish name means Water-lands of the Swans.",
+  "blurb": "A wide marsh in Eriador on the lower Glanduin, before it joins the Hoarwell, home to swans.",
+  "book": "The Swanfleet is the marshy land in Eriador on the lower Glanduin, before that river joins the Mitheithel, near Tharbad. Swans live there. Its Elvish name means Water-lands of the Swans.",
   "film": "",
   "series": "",
   "facts": {
@@ -391,21 +428,27 @@
    "The Lord of the Rings, Appendix A",
    "Unfinished Tales"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Swanfleet"
+   ]
+  }
  },
  {
   "id": "SW013",
   "title": "Rushock Bog",
   "kind": "Bog in the Shire",
   "tier": 3,
-  "blurb": "A small swamp in the Shire near Bywater and Hobbiton.",
-  "book": "Rushock Bog is a small swampy area in the Shire. It appears on the map of the Shire as a patch of low, wet land. Its old hobbit name is Ryscuc.",
+  "blurb": "A swamp on the Water in the Westfarthing of the Shire, north-west of Hobbiton.",
+  "book": "Rushock Bog is a small swampy area on the Water in the Westfarthing of the Shire, north-west of Hobbiton. It appears on the map of the Shire as a patch of low, wet land. Scholars suggest an Old English form, Ryscuc, as the source of its name.",
   "film": "",
   "series": "",
   "facts": {
-   "Realm": "The Shire",
+   "Realm": "The Shire, Westfarthing",
    "People": "Hobbits nearby",
-   "Other names": "Ryscuc"
+   "Other names": "Ryscuc (suggested Old English form)"
   },
   "related": [
    "TO016",
@@ -414,7 +457,13 @@
   "sources": [
    "The Lord of the Rings, map of the Shire"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Rushock_Bog"
+   ]
+  }
  },
  {
   "id": "SW012",
@@ -436,7 +485,13 @@
   "sources": [
    "The Lord of the Rings, map of the Shire"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Overbourn_Marshes"
+   ]
+  }
  },
  {
   "id": "SW011",
@@ -463,7 +518,13 @@
    "The Two Towers, Book IV",
    "The Lord of the Rings, Appendix A"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Nindalf"
+   ]
+  }
  },
  {
   "id": "SW010",
@@ -509,15 +570,21 @@
    "The Fellowship of the Ring, Book I",
    "The Lord of the Rings, Prologue"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Marish"
+   ]
+  }
  },
  {
   "id": "SW007",
   "title": "Long Marshes",
   "kind": "Marsh near Lonely Mountain",
   "tier": 3,
-  "blurb": "A marsh at the northern end of Mirkwood, near the Lonely Mountain.",
-  "book": "The Long Marshes lie between the Lonely Mountain and the northern end of Mirkwood. They appear on the map of Rhovanion in The Hobbit. They lie in the wild lands between Mirkwood and the Lonely Mountain.",
+  "blurb": "A marsh along the Forest River, between the eastern edge of Mirkwood and the Long Lake.",
+  "book": "The Long Marshes lie in Rhovanion, along the Forest River. They stretch from the eastern edge of Mirkwood nearly to the Long Lake. They appear on the map of Rhovanion in The Hobbit.",
   "film": "",
   "series": "",
   "facts": {
@@ -532,7 +599,13 @@
   "sources": [
    "The Hobbit, map of Wilderland"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Long_Marshes"
+   ]
+  }
  },
  {
   "id": "SW006",
@@ -580,7 +653,13 @@
   "sources": [
    "The Return of the King, Book V"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Fenmark"
+   ]
+  }
  },
  {
   "id": "FI009",
@@ -663,12 +742,11 @@
   "kind": "Ash plain of Mordor",
   "tier": 3,
   "blurb": "A vast plain in eastern Mordor, called the Ash Plain.",
-  "book": "Lithlad is the great plain in the east of Mordor. Its name means Ash Plain. It lies beyond the Ered Lithui, and the Orcs of Sauron dwell there. It appears on maps of Mordor, with few details in the tales.",
+  "book": "Lithlad is a plain in the east of Mordor, south of the Ered Lithui and east of the Plateau of Gorgoroth. Its name means Ash Plain. The Two Towers names it once, and early maps show it, but the tales give few details.",
   "film": "",
   "series": "",
   "facts": {
    "Realm": "Mordor",
-   "People": "Orcs",
    "Meaning": "Ash Plain"
   },
   "related": [
@@ -678,19 +756,25 @@
   "sources": [
    "The Lord of the Rings, map of Middle-earth"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Lithlad"
+   ]
+  }
  },
  {
   "id": "FI017",
   "title": "Desert of Lostladen",
   "kind": "Desert of Mordor",
   "tier": 3,
-  "blurb": "A desert in the south of Mordor, shown on the map.",
-  "book": "The Desert of Lostladen appears on maps of the Mordor region. It is not part of the main story, and I have little detail about it.",
+  "blurb": "A desert south of Mordor, between Nurn and Near Harad, known only from an early map.",
+  "book": "The Desert of Lostladen lies just south of Mordor, between Nurn and Near Harad. Its name is pencilled on an early map of The Lord of the Rings. The text of the books never mentions it.",
   "film": "",
   "series": "",
   "facts": {
-   "Realm": "Mordor (south)"
+   "Realm": "South of Mordor"
   },
   "related": [
    "MT014",
@@ -699,7 +783,13 @@
   "sources": [
    "The Lord of the Rings, map of Middle-earth"
   ],
-  "confidence": "low"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Lostladen"
+   ]
+  }
  },
  {
   "id": "FI021",
@@ -784,7 +874,7 @@
   "kind": "Hollow in Fangorn",
   "tier": 2,
   "blurb": "A hidden hollow in Fangorn where the Ents held the Entmoot.",
-  "book": "Derndingle is a sheltered hollow on the edge of Fangorn Forest, near the source of the Entwash. Its name means secret dale. Here the Ents held the Entmoot in T.A. 3019. Merry and Pippin attended, and Treebeard explained Saruman's crimes to the gathering. After three days, the Ents decided to march against Isengard. Their march began at Derndingle, and the Huorns followed them.",
+  "book": "Derndingle is a sheltered hollow in the south of Fangorn Forest, near the source of the Entwash. Its name means secret dale. Here the Ents held the Entmoot in T.A. 3019. Merry and Pippin attended, and Treebeard explained Saruman's crimes to the gathering. After three days, the Ents decided to march against Isengard. Their march began at Derndingle, and the Huorns followed them.",
   "film": "The films show the Entmoot in a clearing in Fangorn. The Ents refuse to fight until Pippin's trick shows them the destruction near Isengard.",
   "series": "",
   "facts": {
@@ -800,7 +890,13 @@
   "sources": [
    "The Two Towers, Book III"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Derndingle"
+   ]
+  }
  },
  {
   "id": "FI010",
@@ -824,7 +920,13 @@
   "sources": [
    "The Return of the King, Book VI"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Cormallen"
+   ]
+  }
  },
  {
   "id": "FI006",
@@ -871,7 +973,13 @@
   "sources": [
    "The Fellowship of the Ring, Book I"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Bonfire_Glade"
+   ]
+  }
  },
  {
   "id": "FI004",
@@ -905,7 +1013,7 @@
   "kind": "Upland plain of Rohan",
   "tier": 3,
   "blurb": "A deserted upland plain east of Fangorn, in the north of Rohan.",
-  "book": "The Wold is an upland plain in the north-east of Rohan, east of Fangorn Forest. It is largely deserted. In T.A. 3019 Aragorn's company crossed the uplands near here while chasing the Uruk-hai, and the Riders of Éomer patrolled the region.",
+  "book": "The Wold is an upland plain in the north-east of Rohan, east of Fangorn Forest. It is largely deserted. In T.A. 3019 Aragorn's company skirted its western edge while chasing the Uruk-hai, and the three hunters met Éomer and his Riders in this region.",
   "film": "",
   "series": "",
   "facts": {
@@ -919,6 +1027,12 @@
   "sources": [
    "The Two Towers, Book III"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "check": {
+   "d": "2026-12",
+   "refs": [
+    "https://tolkiengateway.net/wiki/Wold"
+   ]
+  }
  }
 ]
