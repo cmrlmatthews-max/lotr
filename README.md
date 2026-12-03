@@ -154,7 +154,7 @@ Select **Ask the loremaster** to ask a question in your own words, for example "
 
 ## Art and setting
 
-- **Card pictures.** 119 cards have a picture at the top. 61 are places, regions, and realms (35 on the Middle-earth sheet, 11 in Beleriand, 8 in Númenor, 7 in Aman). 24 are things, for example the One Ring, the Arkenstone, Sting, and the Silmarils. 16 are peoples, for example Hobbits, Rohirrim, Dwarves, Ents, Noldor, and Sindar. 18 are battles and other events, for example the Hornburg, the Pelennor Fields, the Battle of Five Armies, and the Fall of Gondolin.
+- **Card pictures.** 122 cards have a picture at the top. 64 are places, regions, and realms (35 on the Middle-earth sheet, 11 in Beleriand, 9 in Númenor, 9 in Aman). 24 are things, for example the One Ring, the Arkenstone, Sting, and the Silmarils. 16 are peoples, for example Hobbits, Rohirrim, Dwarves, Ents, Noldor, and Sindar. 18 are battles and other events, for example the Hornburg, the Pelennor Fields, the Battle of Five Armies, and the Fall of Gondolin.
 - **Landmark drawings.** The 30 places with a picture also show a small sepia drawing on the map. 16 show at all distances. The other 14 show only when the view is near. The checkbox **Landmark drawings** hides them.
 - **3D landmarks.** 14 strongholds have a small 3D model: Minas Tirith, Orthanc, Barad-dûr, Minas Morgul, the Black Gate, the Hornburg, Edoras, the Argonath, Weathertop, Dol Guldur, Gondolin, Armenelos, Tirion, and the Two Trees. The model takes the place of the drawing when the view is near. Code builds each model from plain shapes in the colors of the map. The checkbox **3D landmarks** hides them. `source/models.js` holds them.
 - **Atmosphere.** Smoke and a red glow rise from Mount Doom. A red light burns on Barad-dûr and a dark shadow lies on Mordor. Mist lies on the Dead Marshes and smoke rises from Thangorodrim. The Two Trees give light in Aman. The sea has a faint moving light, and faint cloud shadows move over the land. The checkbox **Atmosphere** stops all of these. A phone shows fewer of them, and the setting "reduce motion" of the device stops the movement. `source/fx.js` holds them.
@@ -208,7 +208,7 @@ An AI model wrote the card text in its own words. A second model then examined e
 - The data set stops at straight lines in the east, the north, and the south-east. The map shows plain paper there.
 - The data set has borders for Gondor, Rohan, and Mordor only. Other realms show a name at their centre.
 - Some names in the data set do not come from the books. Their cards say this.
-- Card pictures exist for 119 of the 1533 cards. Named persons have no picture.
+- Card pictures exist for 122 of the 1533 cards. Named persons have no picture.
 - 75 of the 321 person and thing cards have medium confidence. Check these against the books before you rely on them.
 - Film and series text is empty on many person and thing cards. The writers left it empty when they were not sure.
 - 173 of the 353 knowledge entries have medium confidence, and 1 have low confidence. The writers and the reviewers worked from their knowledge of the books, not from the book text. Check dates and chapter details against the books before you rely on them.
